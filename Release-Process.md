@@ -4,7 +4,7 @@ There are a lot of assumptions being made (e.g., it's safe to build docs from `m
 
 ## Prerequisites
 
-I'm going to assume you have nothing checked out. That's probably not true, but bare with me.
+I'm going to assume you have nothing checked out. That's probably not true, but bear with me.
 
 ```sh
 git clone git@github.com:facebook/react.git
