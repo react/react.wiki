@@ -3,7 +3,7 @@ Here's a rough outline of our upcoming release plans. Nothing is  final and we'l
 
 ## React v0.4 (mid-June?)
 
-The biggest thing for this is going to be syncing down the changes we have made inter	nally since releasing publicly. In order to have a stable release we cut from a relatively safe point on May 23rd. Since then we've made some significant changes.
+The biggest thing for this is going to be syncing down the changes we have made internally since releasing publicly. In order to have a stable release we cut from a relatively safe point on May 23rd. Since then we've made some significant changes.
 
 ### React Core
 
