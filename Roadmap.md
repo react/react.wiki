@@ -10,6 +10,7 @@ The biggest thing for this is going to be syncing down the changes we have made 
 * Improvements to children (keys, arrays)
 * Prop validation
 * RequireJS solution (this could go out in a 0.3.x)
+* Supported server rendering API
 
 ### JSX
 
