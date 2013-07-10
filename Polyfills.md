@@ -3,7 +3,7 @@ At Facebook, we support older browsers, including IE8. We've had polyfills in pl
 In addition to that philosphy, we've also taken the stance that we, as authors of a JS library, should not be shipping polyfills as a part of our library. If every library did this, there's a good chance you'd be sending down the same polyfill multiple times, which could be a sizable chunk of dead code. If your product needs to support older browsers, chances are you're already using something like [es5-shim](https://github.com/kriskowal/es5-shim).
 
 
-## Polyfills Needed
+## Polyfills Needed to Support Older Browsers
 
 ### React 0.3
 
