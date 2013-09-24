@@ -1,6 +1,16 @@
-Let's cook.
+## Ideas
 
-## Section
-* Incomplete Topic
-* [Link to Complete Topic](http://link-to-PR-or-gist-or-whatever.com)
-* [Inline Styles](http://facebook.github.io/react/docs/inline-styles)
+- Cookbook general format: https://gist.github.com/chenglou/6431330. Not definitive. I prefer only three sections: problem, solution, and notes. Cookbook entries should be short and concise. 
+
+- Code snippet format: it's easily copy-pastable if every code snippet is standalone and includes the jsx pragma and the `renderComponent(<Component/>, mountNode)`. Shouldn't be too much of an overhead since the snippets stay small.
+
+- Snippet editor: same syntax highlighting than the docs pages. Live. Would be nice to have a reset button?
+
+- Comment section: is there gonna be one for each cookbook entry? Initially I'm imagining each entry as a separate doc page.
+
+- There are also "did you know that…" entries that are just overly formal to be put into cookbook format. We either ignore that or (really gutsy here) write everything that way and screw the Q&A format. Personally I tend toward the "did you know" format simply because not all tips are questions, but all questions can be tips. Will try with a few more entries before going further on this.
+
+## Entries
+
+- inline style (see up) √
+- etc.
