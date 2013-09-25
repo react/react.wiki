@@ -12,5 +12,7 @@
 
 ## Entries
 
+Like the previous idea mentioned, currently each entry will have the QA format _and_ the tip format for comparison purposes.
+
 - inline style (see up) √
 - etc.
