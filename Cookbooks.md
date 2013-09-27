@@ -10,11 +10,16 @@
 
 - There are also "did you know that…" entries that are just overly formal to be put into cookbook format. We either ignore that or (really gutsy here) write everything that way and screw the Q&A format. Personally I tend toward the "did you know" format simply because not all tips are questions, but all questions can be tips. Will try with a few more entries before going further on this.
 
+## Jekyll-related
+
+- (Not for now) currently, the markdown entries contain the Jekyll header. In the future, maybe dynamically generate them since the entries would be cleaner.
+
+- When generating the HTML result from the mds, it'd be nice to extract the script blocks right from the mds and turn them into live editors. Currently the js source used by the editor is separated from the entries for easier HTML generation, but this makes reading offline extremely inconvenient, as the reader would need to juggle between files.
+
 ## Entries
 
 Like the previous idea mentioned, currently each entry will have the QA format _and_ the tip format for comparison purposes.
 
-- inline style (see up) √
 - inline style √
 - ternary expression in jsx √
 - self-closing tag √
