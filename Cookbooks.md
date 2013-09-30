@@ -30,3 +30,4 @@ Like the previous idea mentioned, currently each entry will have the QA format _
 - nested `{}` in JSX √
 - controlled form `value` of `undefined` treated as uncontrolled
 - `componentWillReceiveProps` not triggered after mounting.
+- using `this.props` in `getInitialState` as anti-pattern.
