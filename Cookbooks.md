@@ -25,8 +25,8 @@ Like the previous idea mentioned, currently each entry will have the QA format _
 - self-closing tag √
 - connecting react to libraries which modify the dom
 - `render` can only return one node √
-- `style` prop values can directly use numbers instead of postfixing them with 'px'
-- `props.children` not returning an array for a single child (misleading length access)
+- `style` prop values can directly use numbers instead of postfixing them with 'px' √
+- `props.children` not returning an array for a single child (misleading length access) √
 - nested `{}` in JSX √
 - controlled form `value` of `undefined` treated as uncontrolled
 - `componentWillReceiveProps` not triggered after mounting.
