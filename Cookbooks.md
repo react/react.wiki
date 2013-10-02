@@ -20,15 +20,15 @@
 
 Like the previous idea mentioned, currently each entry will have the QA format _and_ the tip format for comparison purposes.
 
-- inline style √
-- ternary expression in jsx √
-- self-closing tag √
-- connecting react to libraries which modify the dom
-- `render` can only return one node √
-- `style` prop values can directly use numbers instead of postfixing them with 'px' √
-- `props.children` not returning an array for a single child (misleading length access) √
-- nested `{}` in JSX √
-- controlled form `value` of `undefined` treated as uncontrolled
-- `componentWillReceiveProps` not triggered after mounting.
-- using `this.props` in `getInitialState` as anti-pattern.
+- √ inline style 
+- √ ternary expression in jsx 
+- √ self-closing tag 
+- √ nested `{}` in JSX 
+- √ `render` can only return one node 
+- √ `style` prop values can directly use numbers instead of postfixing them with 'px' 
+- √ `props.children` not returning an array for a single child (misleading length ac cess) 
+- √ controlled form `value` of `undefined` treated as uncontrolled 
+- √ `componentWillReceiveProps` not triggered after mounting 
+- using `this.props` in `getInitialState` as anti-pattern
 - load initial data via ajax
+- connecting react to libraries which modify the dom
