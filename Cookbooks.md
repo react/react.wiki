@@ -32,3 +32,4 @@ Like the previous idea mentioned, currently each entry will have the QA format _
 - using `this.props` in `getInitialState` as anti-pattern
 - load initial data via ajax
 - connecting react to libraries which modify the dom
+- JSX {false} behaviour, etc.
