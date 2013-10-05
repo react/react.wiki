@@ -33,7 +33,7 @@ Like the previous idea mentioned, currently each entry will have the QA format _
 - √ nested `{}` in JSX 
 - √ `render` can only return one node 
 - √ `style` prop values can directly use numbers instead of postfixing them with 'px' 
-- √ `props.children` not returning an array for a single child (misleading length ac cess) 
+- √ `props.children` not returning an array for a single child (misleading length access) 
 - √ controlled form `value` of `undefined` treated as uncontrolled 
 - √ `componentWillReceiveProps` not triggered after mounting 
 - √ using `this.props` in `getInitialState` as anti-pattern
