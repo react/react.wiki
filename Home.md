@@ -1,1 +1,1 @@
-Welcome to the react wiki!
+Welcome to the React wiki! Check out the [pages](_pages) section.
