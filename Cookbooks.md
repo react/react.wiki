@@ -1,10 +1,12 @@
 ## Ideas
 
-- Cookbook general format: https://gist.github.com/chenglou/6431330. Not definitive. I prefer only three sections: problem, solution, and notes. Cookbook entries should be short and concise. 
+- Cookbook general format: https://gist.github.com/chenglou/6431330. Not definitive. I prefer only three sections: problem, solution, and notes. Cookbook entries should be short and concise.
 
-- Code snippet format: it's easily copy-pastable if every code snippet is standalone and includes the jsx pragma and the `renderComponent(<Component/>, mountNode)`. Shouldn't be too much of an overhead since the snippets stay small.
+- Github-flavored markdown. Soft line break, except in code snippets, where the limit should be at 80 chars.
 
-- Snippet editor: same syntax highlighting than the docs pages. Live. Would be nice to have a reset button?
+- Code snippet format: it's easily copy-pastable if every code snippet is standalone and includes the jsx pragma and the `renderComponent(<Component/>, mountNode)`. Shouldn't be too much of an overhead since the snippets stay small. `mountNode`, just like on the front page, is the agreed upon DOM node on which to mount the example snippets.
+
+- Snippet editor: same syntax highlighting than the docs pages. Live. Would be nice to have a reset button.
 
 - Comment section: is there gonna be one for each cookbook entry? Initially I'm imagining each entry as a separate doc page.
 
@@ -12,7 +14,12 @@
 
 ## Jekyll-related
 
-- (Not for now) currently, the markdown entries contain the Jekyll header. In the future, maybe dynamically generate them since the entries would be cleaner.
+- (Not for now) currently, the markdown entries contain the Jekyll header. In the future, maybe dynamically generate them since the entries would be cleaner. The header entries to take care of are:
+  - ID. Could be generated using file name.
+  - Title.
+  - Layout. It'll always be `docs` (?).
+  - Permalink. Use ID.
+  - Prev/Next article link: can be generated dynamically.
 
 - When generating the HTML result from the mds, it'd be nice to extract the script blocks right from the mds and turn them into live editors. Currently the js source used by the editor is separated from the entries for easier HTML generation, but this makes reading offline extremely inconvenient, as the reader would need to juggle between files.
 
@@ -29,7 +36,7 @@ Like the previous idea mentioned, currently each entry will have the QA format _
 - √ `props.children` not returning an array for a single child (misleading length ac cess) 
 - √ controlled form `value` of `undefined` treated as uncontrolled 
 - √ `componentWillReceiveProps` not triggered after mounting 
-- using `this.props` in `getInitialState` as anti-pattern
+- √ using `this.props` in `getInitialState` as anti-pattern
 - load initial data via ajax
 - connecting react to libraries which modify the dom
 - JSX {false} behaviour, etc.
