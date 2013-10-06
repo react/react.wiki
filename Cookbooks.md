@@ -12,6 +12,8 @@
 
 - There are also "did you know that…" entries that are just overly formal to be put into cookbook format. We either ignore that or (really gutsy here) write everything that way and screw the Q&A format. Personally I tend toward the "did you know" format simply because not all tips are questions, but all questions can be tips. Will try with a few more entries before going further on this.
 
+- Versioning: each entry should have a React version attached to it to indicate to the reader whether the tip still applies or not. Deleting them isn't much of an option.
+
 ## Jekyll-related
 
 - (Not for now) currently, the markdown entries contain the Jekyll header. In the future, maybe dynamically generate them since the entries would be cleaner. The header entries to take care of are:
