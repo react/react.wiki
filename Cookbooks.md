@@ -29,6 +29,8 @@
 
 Like the previous idea mentioned, currently each entry will have the QA format _and_ the tip format for comparison purposes.
 
+https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbook
+
 - √ inline style 
 - √ ternary expression in jsx 
 - √ self-closing tag 
