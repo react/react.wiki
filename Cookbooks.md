@@ -41,4 +41,5 @@ Like the previous idea mentioned, currently each entry will have the QA format _
 - √ using `this.props` in `getInitialState` as anti-pattern
 - load initial data via ajax
 - connecting react to libraries which modify the dom
+- [re-render on browser resize](http://stackoverflow.com/questions/19014250/reactjs-rerender-on-browser-resize)
 - JSX {false} behaviour, etc.
