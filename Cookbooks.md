@@ -55,6 +55,6 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - √ `componentWillReceiveProps` not triggered after mounting 
 - √ using `this.props` in `getInitialState` as anti-pattern
 - √ integrate DOM events
-- load initial data via ajax
+- √ load initial data via ajax
 - connecting React to libraries which modify the DOM
 - JSX {false} behaviour, etc.
