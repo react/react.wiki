@@ -41,7 +41,7 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - √ controlled form `value` of `undefined` treated as uncontrolled 
 - √ `componentWillReceiveProps` not triggered after mounting 
 - √ using `this.props` in `getInitialState` as anti-pattern
+- √ integrate DOM events
 - load initial data via ajax
-- connecting react to libraries which modify the dom
-- [re-render on browser resize](http://stackoverflow.com/questions/19014250/reactjs-rerender-on-browser-resize)
+- connecting React to libraries which modify the DOM
 - JSX {false} behaviour, etc.
