@@ -25,6 +25,19 @@
 
 - When generating the HTML result from the mds, it'd be nice to extract the script blocks right from the mds and turn them into live editors. Currently the js source used by the editor is separated from the entries for easier HTML generation, but this makes reading offline extremely inconvenient, as the reader would need to juggle between files.
 
+## (Almost) final thoughts on the Q&A vs tip format
+Here's the [Q&A format](https://github.com/mcsheffrey/react/blob/feat-documentation-cookbook/docs/cookbook/cb-04-self-closing-tag.md) and its [tip](https://github.com/mcsheffrey/react/blob/feat-documentation-cookbook/docs/cookbook/cb-04-self-closing-tag%20tip.md) counterpart.
+
+@mcsheffrey and I have been testing both format in parallel for each entry since the beginning. Surprisingly, the question-solution-discussion format lost to the tip format. Here are the reasons.
+
+First, lots of times, it's actually hard to come up with a suitable problem to ask. For example, the above entry's problem was "You're getting a parsing error (unexpected token) from JSX". This formulation really doesn't describe anything and defeats the initial purpose of having a concise problem to present. Additionally, some entries don't actually start with a problem. They belong to the category "did you know you could do that?". This doesn't fit the problem-solution-discussion format, and starting a whole new category of docs entries just for these feels heavy.
+
+Second, the entries are, without exception, shorter in the tip format. The one above is so short and concise that it fits into a tweet. This opens up whole new possibilities; the entries can be flipped through within a few minutes, thus saving a ton of googling and stackoverflowing. @spicyj had the great idea of incorporating cookbook urls into React console warnings. A new work flow would thus be: write `render`, see invariant error in console, follow the link and arrive at the tip, see the one-line explanation, then go back coding. Very neat in our opinion.
+
+Third, we list the entries using their title, which happens to describe the problem really well already, and the latter is often just a repetition of the title for the sake of respecting the format. Don't get us wrong: there's still a question-answer flow in cookbook tips; it's just implicit and less constrained.
+
+Both formats are in the cookbook. Before merging them in, we'd like to settle down on a single one.
+
 ## Entries
 
 Like the previous idea mentioned, currently each entry will have the QA format _and_ the tip format for comparison purposes.
