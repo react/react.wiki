@@ -56,6 +56,5 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - √ using `this.props` in `getInitialState` as anti-pattern
 - √ integrate DOM events
 - √ load initial data via ajax
-- random space after elements
 - connecting React to libraries which modify the DOM
 - JSX {false} behaviour, etc.
