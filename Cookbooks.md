@@ -23,7 +23,7 @@
   - Permalink. Use ID.
   - Prev/Next article link: can be generated dynamically.
 
-- When generating the HTML result from the mds, it'd be nice to extract the script blocks right from the mds and turn them into live editors. Currently the js source used by the editor is separated from the entries for easier HTML generation, but this makes reading offline extremely inconvenient, as the reader would need to juggle between files.
+- When generating the HTML result from the mds, it'd be nice to extract the script blocks right from the mds and turn them into live editors. Currently the js source used by the editor is separated from the entries for easier HTML generation, but this makes reading offline extremely inconvenient, as the reader would need to juggle between files. ([Grunt task in progress for this](https://github.com/mcsheffrey/react/tree/feat-generate-live-examples))
 
 ## (Almost) final thoughts on the Q&A vs tip format
 Here's the [Q&A format](https://github.com/mcsheffrey/react/blob/feat-documentation-cookbook/docs/cookbook/cb-04-self-closing-tag.md) and its [tip](https://github.com/mcsheffrey/react/blob/feat-documentation-cookbook/docs/cookbook/cb-04-self-closing-tag%20tip.md) counterpart.
