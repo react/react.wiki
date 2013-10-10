@@ -44,6 +44,7 @@ Like the previous idea mentioned, currently each entry will have the QA format _
 
 https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbook
 
+- √ Introduction (needs review)
 - √ inline style 
 - √ ternary expression in jsx 
 - √ self-closing tag 
