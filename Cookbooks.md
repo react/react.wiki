@@ -57,5 +57,5 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - √ using `this.props` in `getInitialState` as anti-pattern
 - √ integrate DOM events
 - √ load initial data via ajax
+- √ JSX {false} behaviour
 - connecting React to libraries which modify the DOM (we considered a jQuery fadeIn example but that didn't make sense because we want people to use React-transitions)
-- JSX {false} behaviour, etc.
