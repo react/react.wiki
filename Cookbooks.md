@@ -58,4 +58,5 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - √ integrate DOM events
 - √ load initial data via ajax
 - √ JSX {false} behaviour
+- post on dangerouslySetInnerHTML (In progress @mcsheffrey)
 - connecting React to libraries which modify the DOM (we considered a jQuery fadeIn example but that didn't make sense because we want people to use React-transitions)
