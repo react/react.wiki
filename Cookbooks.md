@@ -49,7 +49,6 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - √ ternary expression in jsx 
 - √ self-closing tag 
 - √ nested `{}` in JSX 
-- √ `render` can only return one node 
 - √ `style` prop values can directly use numbers instead of postfixing them with 'px' 
 - √ `props.children` not returning an array for a single child (misleading length access) 
 - √ controlled form `value` of `undefined` treated as uncontrolled 
@@ -59,4 +58,5 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - √ load initial data via ajax
 - √ JSX {false} behaviour
 - post on dangerouslySetInnerHTML (In progress @mcsheffrey)
+- `render` can only return one node (counter examples and how to solve them)
 - connecting React to libraries which modify the DOM (we considered a jQuery fadeIn example but that didn't make sense because we want people to use React-transitions)
