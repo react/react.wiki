@@ -61,3 +61,5 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - `render` can only return one node (counter examples and how to solve them)
 - connecting React to libraries which modify the DOM (we considered a jQuery fadeIn example but that didn't make sense because we want people to use React-transitions)
 - break up `render` in multiple parts (@chenglou)
+- new white space rule
+
