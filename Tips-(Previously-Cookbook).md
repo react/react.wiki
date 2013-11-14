@@ -66,3 +66,4 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - `ReactTransitionGroup` only animates direct children
 - scroll position (@vjeux)
 - adding properties directly on the component (e.g. `this.interval`)
+- bind/curry arguments in `render` (https://github.com/facebook/react/issues/542)
