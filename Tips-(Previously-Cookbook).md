@@ -67,3 +67,4 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - scroll position (@vjeux)
 - adding properties directly on the component (e.g. `this.interval`)
 - bind/curry arguments in `render` (https://github.com/facebook/react/issues/542)
+- mixing shared object when initially declared (@chenglou)
