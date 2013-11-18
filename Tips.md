@@ -57,12 +57,11 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - √ integrate DOM events
 - √ load initial data via ajax
 - √ JSX {false} behaviour
+- √ difference between blank `setState()` and `forceUpdate()` (latter skips `shouldComponentUpdate`)
 - post on dangerouslySetInnerHTML (In progress @mcsheffrey)
 - `render` can only return one node (counter examples and how to solve them)
 - connecting React to libraries which modify the DOM (we considered a jQuery fadeIn example but that didn't make sense because we want people to use React-transitions)
-- break up `render` in multiple parts (@chenglou)
 - new white space rule
-- difference between blank `setState()` and `forceUpdate()` (latter skips `shouldComponentUpdate`)
 - `ReactTransitionGroup` only animates direct children
 - scroll position (@vjeux)
 - adding properties directly on the component (e.g. `this.interval`)
