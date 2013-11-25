@@ -54,3 +54,4 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - bind/curry arguments in `render` (https://github.com/facebook/react/issues/542)
 - mixing shared object when initially declared (@chenglou)
 - `className` and `htmlFor`
+- `console.log(event)` from event handler shows all properties are set to null — describe why is that
