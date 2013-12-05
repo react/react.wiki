@@ -56,3 +56,4 @@ https://github.com/mcsheffrey/react/tree/feat-documentation-cookbook/docs/cookbo
 - mixing shared object when initially declared (@chenglou)
 - `className` and `htmlFor`
 - `console.log(event)` from event handler shows all properties are set to null — describe why is that
+- difference between passed-in children and others
