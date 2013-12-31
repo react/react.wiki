@@ -11,7 +11,7 @@
 var MessageBox = React.createClass({
   getInitialState: function() {
     // try to cut down the line count so that the tip fits on one page
-    return {nameWithQualifier: "Mr. " + this.props.name};
+    return {nameWithQualifier: 'Mr. ' + this.props.name};
   },
 
   // leave an empty line between methods
