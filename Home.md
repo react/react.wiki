@@ -1,1 +1,0 @@
-Welcome to the React wiki! Check out the [pages](wiki/_pages) section.
