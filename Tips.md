@@ -2,7 +2,27 @@
 
 - Github-flavored markdown. Soft line break, except in code snippets, where the limit should be at 80 chars.
 - As concise as possible. Bite-sized description optionally followed by a code snippet.
-- Code snippet: will be run inline in a near future, so should be standalone. Use the front page's snippets' format (including `renderComponent(<Component/>, mountNode)`).
+- Code snippet format: will be run inline in a near future, so should be standalone.
+
+```js
+/** @jsx React.DOM */
+// don't forget the JSX pragma
+
+var MessageBox = React.createClass({
+  getInitialState: function() {
+    // try to cut down the line count so that the tip fits on one page
+    return {nameWithQualifier: "Mr. " + this.props.name};
+  },
+
+  // leave an empty line between methods
+  render: function() {
+    return <div>{this.state.nameWithQualifier}</div>;
+  }
+});
+
+// always use `mountNode`
+React.renderComponent(<MessageBox name="Rogers"/>, mountNode);
+```
 
 ## Ideas
 - Snippet editor: same syntax highlighting than the docs pages. Live. Would be nice to have a reset button.
