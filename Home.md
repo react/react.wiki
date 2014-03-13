@@ -1,1 +1,1 @@
-Welcome to the React wiki. Please use the links on the right to get around.
+[[react-logo-1000-transparent.png|align=center]]
