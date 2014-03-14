@@ -129,7 +129,7 @@ Migrate React to use the same test runner we have internally. The goal here is t
 
 - - -
 
-# Website Revamp
+### Website Revamp
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
@@ -139,7 +139,7 @@ We had updated designs and interactions for the home page months ago but didn’
 
 - - -
 
-# Auto-generated API
+### Auto-generated API
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
@@ -149,7 +149,7 @@ Related to finalized API, it would be great to have auto-generated  API docs. Th
 
 - - -
 
-# Better Project Distinction
+### Better Project Distinction
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
@@ -160,7 +160,7 @@ With multiple interdependent projects in the same repo, we have a bit of a mess.
 
 - - -
 
-# Performance Testing
+### Performance Testing
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
@@ -170,7 +170,7 @@ We have a bunch of tests being run for this, but we’re not doing anything with
 
 - - -
 
-# Representative Tests
+### Representative Tests
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
@@ -187,4 +187,3 @@ Occasionally we’ll make a change in open source that breaks things internally 
 [#74]: https://github.com/facebook/react/issues/74
 [#760]: https://github.com/facebook/react/pull/760
 [#1221]: https://github.com/facebook/react/pull/1221
-
