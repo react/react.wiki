@@ -54,6 +54,16 @@ On the surface refs are simple, but there are lots of problems once you get past
 
 - - -
 
+### Ship the Profiler
+
+Status | Owner | Issues | Target Version
+-------|-------|--------|---------------
+ | [@petehunt][] | | 0.10
+
+It's pretty much done. We should just expose it in addons.
+
+- - -
+
 ### Deprecate `transferPropsTo`
 
 Status | Owner | Issues | Target Version
@@ -92,7 +102,7 @@ Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
  | | | 0.12
 
-`setState` currently takes a callback which gets called at some point. Sometimes it’s async, sometimes it’s not. We need a consistent way to expose pending state to be able to reason about things properly.
+`setState` currently takes a callback which gets called at some point. Sometimes it’s async, sometimes it’s not. We need a consistent way to expose pending state to be able to reason about things properly. We could perhaps use ES6 microtasks to implement this.
 
 - - -
 
