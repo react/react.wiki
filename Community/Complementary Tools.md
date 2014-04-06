@@ -15,6 +15,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[react-meteor](https://github.com/benjamn/react-meteor):** [Meteor](http://www.meteor.com/) plugin.
   * **[pyReact](https://github.com/facebook/react-python):** [Python](http://www.python.org/) bridge to JSX.
   * **[react-rails](https://github.com/facebook/react-rails):** Ruby gem for using JSX with [Ruby on Rails](http://rubyonrails.org/).
+  * **[ReactJS.NET](http://reactjs.net/):** .NET library for React and JSX.
 
 ## Full-stack starter kits
 
