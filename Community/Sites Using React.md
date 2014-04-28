@@ -11,3 +11,5 @@
 * [Recurly](http://recurly.com/)
 * [Swipely](https://www.swipely.com/)
 * [TvTag](http://tvtag.com/)
+* [Venmo](https://venmo.com/)
+* [SberBank](http://www.sberbank.ru/)
