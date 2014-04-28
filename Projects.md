@@ -143,7 +143,7 @@ Migrate React to use the same test runner we have internally. The goal here is t
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
- | | | 1.0
+ | [@jgebhardt][] | | 1.0
 
 We had updated designs and interactions for the home page months ago but didn’t do anything with them. We’ve also discussed moving off of GitHub pages and allowing for dynamic content. Some other things that could go on the site: nightly builds, performance test results, custom builds, component library.
 
@@ -194,6 +194,7 @@ Occasionally we’ll make a change in open source that breaks things internally 
 [@jeffmo]: https://github.com/jeffmo
 [@chenglou]: https://github.com/chenglou
 [@zpao]: https://github.com/zpao
+[@jgebhardt]: https://github.com/jgebhardt
 [#74]: https://github.com/facebook/react/issues/74
 [#760]: https://github.com/facebook/react/pull/760
 [#1221]: https://github.com/facebook/react/pull/1221
