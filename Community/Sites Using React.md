@@ -4,7 +4,7 @@
 * [The New York Times](http://www.nytimes.com/)
 * [AirBnB](https://www.airbnb.com/)
 * [AnyList](https://www.anylistapp.com/)
-* [EMEXPower](https://energymarketexchange.com/)
+* [EMEX](https://energymarketexchange.com/)
 * [Itele](http://www.itele.fr/)
 * [NoRedLink](https://www.noredink.com/)
 * [QuizUp](https://quizup.com/en)
