@@ -2,9 +2,21 @@ React is a small library that does one thing well. Here's a list of tools we've 
 
 If you want your project on this list, or think one of these projects should be removed, [feel free to edit this page](https://github.com/facebook/react/wiki/Complementary-Tools/_edit).
 
+## Debugging
+
+  * **[React Developer Tools](https://github.com/facebook/react-devtools):** a [Chrome extension](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) that allows you to inspect the React component hierarchy in the Chrome Developer Tools.
+
 ## JSX integrations
 
-  * **[jsxhint](https://npmjs.org/package/jsxhint):** [JSHint](http://jshint.com/) (linting) support.
+### Editor Integration
+
+  * Many editors already include reasonable support for JSX (Vim, Emacs js2-mode).
+  * **[JSX.tmLanguage](https://github.com/yungsters/sublime/blob/master/tmLanguage/JavaScript%20\(JSX\).tmLanguage):** JSX syntax highlighting for Sublime Text and other editors that support `*.tmLanguage`.
+  * **[web-mode.el](http://web-mode.org):** An autonomous emacs major mode that indents and highlights JSX
+
+### Build Tools
+
+  * **[jsxhint](https://npmjs.org/package/jsxhint):** [JSHint](http://jshint.com/) (linting) support. (JSX compilation doesn't affect line numbers so lint can also be run directly on the compiled JS.)
   * **[reactify](https://npmjs.org/package/reactify):** [Browserify](http://browserify.org/) transform.
   * **[node-jsx](https://npmjs.org/package/node-jsx):** Native [Node](http://nodejs.org/) support.
   * **[jsx-loader](https://npmjs.org/package/jsx-loader):** Loader for [webpack](http://webpack.github.io/).
