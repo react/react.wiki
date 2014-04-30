@@ -6,7 +6,7 @@
 * [AnyList](https://www.anylistapp.com/)
 * [EMEX](https://energymarketexchange.com/)
 * [Itele](http://www.itele.fr/)
-* [NoRedLink](https://www.noredink.com/)
+* [NoRedInk](https://www.noredink.com/)
 * [QuizUp](https://quizup.com/en)
 * [Recurly](http://recurly.com/)
 * [Swipely](https://www.swipely.com/)
