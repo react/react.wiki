@@ -1,9 +1,9 @@
-
 **Reusable Component Design**
  - [Advanced Input Validation Component (video 5min)](http://youtu.be/Mjcou3UCiBM) ([code](http://jsbin.com/fecedise/19/edit))
 
 **Architecture**
  - [Rethinking Web App Development at Facebook with Flux (video 45min)](http://youtu.be/nYkdrAPrdcw)
+ - [Flux: An Application Architecture for React](http://facebook.github.io/react/blog/2014/05/06/flux.html)
 
 **General and React Internals**
 
