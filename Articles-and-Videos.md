@@ -4,6 +4,8 @@
 **Architecture**
  - [Rethinking Web App Development at Facebook with Flux (video 45min)](http://youtu.be/nYkdrAPrdcw)
  - [Flux: An Application Architecture for React](http://facebook.github.io/react/blog/2014/05/06/flux.html)
+ - [YUI Open Roundtable with Pete Hunt on React (55min)](https://www.youtube.com/watch?v=ZLfe0i2RDtY)
+   - mostly discusses flux and server-side rendering
 
 **General and React Internals**
 
