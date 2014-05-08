@@ -1,5 +1,5 @@
 * Community
   * [[Sites Using React]]
   * [[Complementary Tools]]
-  * [[Articles]]
+  * [[Articles and Videos]]
 * [[Projects]]
