@@ -49,7 +49,7 @@ If you want your project on this list, or think one of these projects should be 
 
 ## Model management
 
-  * **[react.backbone](https://github.com/usepropeller/react.backbone):** Use [Backbone](http://backbonejs.org) models with React.
+  * **[react.backbone](https://github.com/usepropeller/react.backbone):** A suite of [Backbone](http://backbonejs.org)-related mixins for [ReactJS](http://facebook.github.io/react/) to provide seamless integration.
   * **[backbone-react-component](https://github.com/magalhas/backbone-react-component):** Use multiple [Backbone](http://backbonejs.org) models and collections with React components both on the client and server sides.
   * **[cortex](https://github.com/mquan/cortex/):** A JavaScript library for centrally managing data with React.
   * **[avers](https://github.com/wereHamster/avers):** A modern client-side model abstraction library.
