@@ -76,3 +76,4 @@ If you want your project on this list, or think one of these projects should be 
 ## Miscellaneous
 
   * **[react-bacon](https://github.com/jamesmacaulay/react-bacon):** provides a mixin for using [Bacon.js](https://github.com/baconjs/bacon.js) with React components.
+  * **[react-mixin-manager](https://github.com/jhudson8/react-mixin-manager):** A manager for named mixins which allows for defined dependencies (and auto-inclusion of those dependencies), overrideable mixins (3rd party mixins can expose core functionality to be overrideable), and mixin groupings (use a single name to represent a set of mixins)
