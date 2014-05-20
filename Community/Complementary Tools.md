@@ -54,7 +54,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[cortex](https://github.com/mquan/cortex/):** A JavaScript library for centrally managing data with React.
   * **[avers](https://github.com/wereHamster/avers):** A modern client-side model abstraction library.
   * **[imvvm](https://github.com/entrendipity/imvvm):** Immutable Model-View-ViewModel for React.
-  * **[Fluxbox](http://fluxbox.io/):** Fluxbox is a set of tools to facilitate building JavaScript data layers using the Flux architecture by reifying many of the core Flux concepts.
+  * **[Fluxxor](http://fluxxor.com/):** Fluxxor is a set of tools to facilitate building JavaScript data layers using the Flux architecture by reifying many of the core Flux concepts.
 
 ## Data fetching
 
