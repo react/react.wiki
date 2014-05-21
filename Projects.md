@@ -48,7 +48,7 @@ Internal methods (like `mountComponent` and `receiveComponent`) will move off th
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
-in progress | [@petehunt][] | [#1554][] | 0.11
+in progress | [@spicyj][] | [#1373][] , [#1554][]  | 0.11
 
 On the surface refs are simple, but there are lots of problems once you get past the simple cases, namely the dependency on being mounted leads to inconsistent state. We may be able to solve this with callbacks and moving management to the owner.
 
