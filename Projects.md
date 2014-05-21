@@ -48,7 +48,7 @@ Internal methods (like `mountComponent` and `receiveComponent`) will move off th
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
-in progress | [@petehunt][] | [#1554][] | 0.11
+in progress | [@petehunt][] | [#1221][] | 0.11
 
 On the surface refs are simple, but there are lots of problems once you get past the simple cases, namely the dependency on being mounted leads to inconsistent state. We may be able to solve this with callbacks and moving management to the owner.
 
@@ -88,7 +88,7 @@ This is tightly coupled to the other projects here. We’ll see how it shakes ou
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
-in progress | [@jeffmo][] | [#74][], [#760][], [#1221][] | 0.11
+in progress | [@jeffmo][] | [#74][], [#760][], [#1554][] | 0.11
 
 Make it possible to transform into functions that aren’t in immediate scope. eg. `<Namespace.Component />`
 
@@ -198,3 +198,4 @@ Occasionally we’ll make a change in open source that breaks things internally 
 [#74]: https://github.com/facebook/react/issues/74
 [#760]: https://github.com/facebook/react/pull/760
 [#1221]: https://github.com/facebook/react/pull/1221
+[#1554]: https://github.com/facebook/react/pull/1554
