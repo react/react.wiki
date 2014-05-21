@@ -189,13 +189,15 @@ Status | Owner | Issues | Target Version
 Occasionally we’ll make a change in open source that breaks things internally at Facebook. This is because somebody wrote code in a way we didn’t clearly say wasn’t supported, and it worked. We should make sure we have tests for the way we want things to work. We should also make sure we have tests for the way things actually work so we can have more confidence in our test coverage.
 
 
-[@sebmarkbage]: https://github.com/sebmarkbage
-[@petehunt]: https://github.com/petehunt
-[@jeffmo]: https://github.com/jeffmo
 [@chenglou]: https://github.com/chenglou
-[@zpao]: https://github.com/zpao
+[@jeffmo]: https://github.com/jeffmo
 [@jgebhardt]: https://github.com/jgebhardt
+[@petehunt]: https://github.com/petehunt
+[@sebmarkbage]: https://github.com/sebmarkbage
+[@spicyj]: https://github.com/spicyj
+[@zpao]: https://github.com/zpao
 [#74]: https://github.com/facebook/react/issues/74
 [#760]: https://github.com/facebook/react/pull/760
 [#1221]: https://github.com/facebook/react/pull/1221
+[#1373]: https://github.com/facebook/react/pull/1373
 [#1554]: https://github.com/facebook/react/pull/1554
