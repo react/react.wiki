@@ -55,6 +55,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[avers](https://github.com/wereHamster/avers):** A modern client-side model abstraction library.
   * **[imvvm](https://github.com/entrendipity/imvvm):** Immutable Model-View-ViewModel for React.
   * **[Fluxxor](http://fluxxor.com/):** Fluxxor is a set of tools to facilitate building JavaScript data layers using the Flux architecture by reifying many of the core Flux concepts.
+* **[Capacitor](https://github.com/capacitorjs/capacitor):** A stream-based alternative to MVC - the gulpjs of web application development.
 
 ## Data fetching
 
