@@ -88,7 +88,7 @@ This is tightly coupled to the other projects here. We’ll see how it shakes ou
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
-in progress | [@jeffmo][] | [#74][], [#760][], [#1554][] | 0.11
+complete | [@jeffmo][] | [#74][], [#760][], [#1554][] | 0.11
 
 Make it possible to transform into functions that aren’t in immediate scope. eg. `<Namespace.Component />`
 
