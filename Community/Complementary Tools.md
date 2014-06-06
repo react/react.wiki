@@ -37,6 +37,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[react-starter-template](https://github.com/johnthethird/react-starter-template):** Starter template with Gulp, Webpack and Bootstrap.
   * **[react-brunch](https://npmjs.org/package/react-brunch):** [Brunch](http://brunch.io/) plugin.
   * **[react-browserify-template](https://github.com/petehunt/react-browserify-template):** Quick-start with Browserify.
+  * **[react-seed](https://github.com/fizerkhan/react-seed):** Starter template with Browserify, Gulp.
 
 ## Routing
 
