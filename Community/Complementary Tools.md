@@ -74,6 +74,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[react-translate-component](https://github.com/martinandert/react-translate-component):** React component for i18n.
   * **[newforms](http://newforms.readthedocs.org/en/latest/):** Form-handling library which renders to `React.DOM` components on the client and the server.
   * **[react-chosen](https://github.com/chenglou/react-chosen):** React wrapper for Chosen jQuery.
+  * **[react-ladda](https://github.com/jsdir/react-ladda):** React wrapper for Ladda buttons.
   * **[react-scroll-components](https://github.com/jeroencoumans/react-scroll-components):** A set of components and mixins that react to page scrolling.
   * **[react-forms](http://prometheusresearch.github.io/react-forms/):** Form rendering and validation for React
 
