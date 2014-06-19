@@ -5,6 +5,7 @@
 * [AirBnB](https://www.airbnb.com/)
 * [Venmo](https://venmo.com/)
 * [Zendesk](http://www.zendesk.com/)
+* [Atlassian](https://www.atlassian.com/)
 * [AnyList](https://www.anylistapp.com/)
 * [EMEX](https://energymarketexchange.com/)
 * [Itele](http://www.itele.fr/)
