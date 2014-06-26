@@ -78,6 +78,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[react-ladda](https://github.com/jsdir/react-ladda):** React wrapper for Ladda buttons.
   * **[react-scroll-components](https://github.com/jeroencoumans/react-scroll-components):** A set of components and mixins that react to page scrolling.
   * **[react-forms](http://prometheusresearch.github.io/react-forms/):** Form rendering and validation for React
+  * **[react-treeview](https://github.com/chenglou/react-treeview):** Easy, light, flexible tree view.
 
 ## Miscellaneous
 
