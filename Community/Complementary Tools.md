@@ -16,6 +16,7 @@ If you want your project on this list, or think one of these projects should be 
 
 ### Build Tools
 
+  * **[coffee-react](https://github.com/jsdf/coffee-react):** Write JSX code within Coffeescript!
   * **[jsxhint](https://npmjs.org/package/jsxhint):** [JSHint](http://jshint.com/) (linting) support. (JSX compilation doesn't affect line numbers so lint can also be run directly on the compiled JS.)
   * **[reactify](https://npmjs.org/package/reactify):** [Browserify](http://browserify.org/) transform.
   * **[node-jsx](https://npmjs.org/package/node-jsx):** Native [Node](http://nodejs.org/) support.
