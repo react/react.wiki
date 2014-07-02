@@ -41,6 +41,9 @@ If you want your project on this list, or think one of these projects should be 
   * **[react-seed](https://github.com/fizerkhan/react-seed):** Starter template with Browserify, Gulp.
   * **[KriaSoft React Seed](https://github.com/kriasoft/React-Seed):** Starter Kit with React, jQuery, Bootstrap; Webpack, Gulp...
   * **[React Starter Kit for Visual Studio](http://visualstudiogallery.msdn.microsoft.com/d65d6b29-6dd7-4100-81b1-609e5afce356)**: React.js, jQuery, Bootstrap; Webpack, Gulp...
+  * **[React Phonegap Starter](https://github.com/stample/gulp-browserify-react-phonegap-starter)**:
+Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
+
 
 ## Routing
 
