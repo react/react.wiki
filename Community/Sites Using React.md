@@ -22,6 +22,10 @@
 * [Storehouse](https://www.storehouse.co/)
 * [C5/mail](https://www.c5mail.com/)
 * [SmugMug](http://www.smugmug.com/)
+* [Social Progress Index](http://www.socialprogressimperative.org/data/spi)
+* [Thumbtack Small Business Friendliness Survey](http://www.thumbtack.com/survey)
+* [GemeinwohlAtlas](http://www.gemeinwohl.ch/atlas)
+* [Weltenbrand – Chronik des Ersten Weltkriegs](http://www.nzz.ch/international/weltkrieg/weltenbrand-chronik-des-ersten-weltkriegs-1.18331813)
 
 ## Apps
 
