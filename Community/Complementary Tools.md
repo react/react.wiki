@@ -44,7 +44,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[React Starter Kit for Visual Studio](http://visualstudiogallery.msdn.microsoft.com/d65d6b29-6dd7-4100-81b1-609e5afce356)**: React.js, jQuery, Bootstrap; Webpack, Gulp...
   * **[React Phonegap Starter](https://github.com/stample/gulp-browserify-react-phonegap-starter)**:
 Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
-
+  * **[Este.js](https://github.com/steida/este)**: Robust and comfortable dev stack for isomorphic web apps. Gulp, Closure Library and Compiler, React.js. Mocha configured for TDD. Clean code. 
 
 ## Routing
 
