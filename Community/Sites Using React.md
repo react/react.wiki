@@ -34,4 +34,5 @@
 * [Thumbtack Small Business Friendliness Survey](http://www.thumbtack.com/survey)
 * [GemeinwohlAtlas](http://www.gemeinwohl.ch/atlas)
 * [Weltenbrand – Chronik des Ersten Weltkriegs](http://www.nzz.ch/international/weltkrieg/weltenbrand-chronik-des-ersten-weltkriegs-1.18331813)
+
 If you use React, don't be shy, [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
