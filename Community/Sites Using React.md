@@ -4,6 +4,7 @@
 * [The New York Times](http://www.nytimes.com/)
 * [AirBnB](https://www.airbnb.com/)
 * [Venmo](https://venmo.com/)
+* [GitHub](https://www.github.com/)
 * [Zendesk](http://www.zendesk.com/)
 * [Atlassian](https://www.atlassian.com/)
 * [AnyList](https://www.anylistapp.com/)
