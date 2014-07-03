@@ -23,3 +23,5 @@
 * [Storehouse](https://www.storehouse.co/)
 * [C5/mail](https://www.c5mail.com/)
 * [SmugMug](http://www.smugmug.com/)
+
+If you use React, don't be shy, [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
