@@ -24,7 +24,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Storehouse](https://www.storehouse.co/)
 * [C5/mail](https://www.c5mail.com/)
 * [SmugMug](http://www.smugmug.com/)
-
+* [GetStack](http://getstack.io/)
 ## Apps
 
 * [Atom Editor](https://atom.io/)
