@@ -1,4 +1,4 @@
-If you use React, don't be shy, [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
+If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
 
 * [Facebook](https://facebook.com/)
 * [Instagram](http://instagram.com/)
