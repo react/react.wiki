@@ -1,3 +1,5 @@
+If you use React, don't be shy, [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
+
 * [Facebook](https://facebook.com/)
 * [Instagram](http://instagram.com/)
 * [Khan Academy](http://khanacademy.org)
@@ -26,7 +28,7 @@
 ## Apps
 
 * [Atom Editor](https://atom.io/)
-* MobileIron Insight [Google Play](https://play.google.com/store/apps/details?id=com.mobileiron.insight&hl=en) [App Store](https://itunes.apple.com/us/app/mobileiron-insight/id890667964)
+* MobileIron Insight ([Google Play](https://play.google.com/store/apps/details?id=com.mobileiron.insight&hl=en), [App Store](https://itunes.apple.com/us/app/mobileiron-insight/id890667964))
 
 ## Data Visualizations
 
@@ -34,5 +36,3 @@
 * [Thumbtack Small Business Friendliness Survey](http://www.thumbtack.com/survey)
 * [GemeinwohlAtlas](http://www.gemeinwohl.ch/atlas)
 * [Weltenbrand – Chronik des Ersten Weltkriegs](http://www.nzz.ch/international/weltkrieg/weltenbrand-chronik-des-ersten-weltkriegs-1.18331813)
-
-If you use React, don't be shy, [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
