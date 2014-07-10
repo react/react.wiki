@@ -8,6 +8,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Venmo](https://venmo.com/)
 * [Zendesk](http://www.zendesk.com/)
 * [Atlassian](https://www.atlassian.com/)
+* [CloudFlare](http://www.cloudflare.com/)
 * [AnyList](https://www.anylistapp.com/)
 * [EMEX](https://energymarketexchange.com/)
 * [Itele](http://www.itele.fr/)
