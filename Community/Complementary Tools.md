@@ -35,7 +35,6 @@ If you want your project on this list, or think one of these projects should be 
 
 ## Full-stack starter kits
 
-  * **[react-quickstart](https://github.com/andreypopp/react-quickstart):** Quick-start template for `express`, `browserify`, `react-router-component` and `react-async` (**includes "isomorphic" server rendering**).
   * **[generator-react-webpack](https://github.com/newtriks/generator-react-webpack):** [Yeoman](http://yeoman.io/) generator for React and Webpack.
   * **[Genesis Skeleton](http://genesis-skeleton.com/):** Modern, opinionated, full-stack starter kit for rapid, streamlined application development (supports React).
   * **[react-starter-template](https://github.com/johnthethird/react-starter-template):** Starter template with Gulp, Webpack and Bootstrap.
@@ -54,7 +53,6 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Backbone](http://backbonejs.org/):** (For an example see [github-issues-viewer](https://github.com/jaredly/github-issues-viewer)).
   * **[react-nested-router](https://github.com/rpflorence/react-nested-router)**
   * **[react-router](https://github.com/jaredly/react-router):** (Example coming soon).
-  * **[react-router-component](http://andreypopp.viewdocs.io/react-router-component)**
   * **[Aviator](https://github.com/swipely/aviator)** ([Example](https://gist.github.com/hojberg/9549330)).
   * **[Finch](http://stoodder.github.io/finchjs/)**
   * **[flux-router-component](https://github.com/yahoo/flux-router-component)** React components and mixins for router related features that work for applications with Flux architecture
@@ -72,7 +70,6 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
 
 ## Data fetching
 
-  * **[react-async](http://andreypopp.viewdocs.io/react-async):** Adds a `getInitialStateAsync(cb)` method suitable for data fetching on both the client and the server.
   * **[superagent](http://visionmedia.github.io/superagent/):** A lightweight "isomorphic" library for AJAX requests.
 
 ## UI components
