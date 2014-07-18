@@ -93,3 +93,4 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-events](https://github.com/jhudson8/react-events):** A mixin which gives component for managed declaritive event bindings (similar to [Backbone](http://backbonejs.org/) Views).  It has default support for window, refs and DOM.
   * **[dispatchr](https://github.com/ouchtown/dispatchr):** A Flux dispatcher for applications that run on the server and the client.
   * **[HTML2React](http://html2react.alhur.es/):** A tool that helps reusing HTML code and migrating projects to React by compiling pure HTML to _Coffeescript_ React code [like this](http://blog.vjeux.com/2013/javascript/react-coffeescript.html).
+  * **[React-Prefixr](https://github.com/naman34/react-stylePrefixr):** A simple utility for handling vendor prefixes in React. It's a simple function that takes and object of styles and returns a properly prefixed version. `npm install react-prefixr
