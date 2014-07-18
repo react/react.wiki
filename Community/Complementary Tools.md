@@ -31,6 +31,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[pyReact](https://github.com/facebook/react-python):** [Python](http://www.python.org/) bridge to JSX.
   * **[react-rails](https://github.com/facebook/react-rails):** Ruby gem for using JSX with [Ruby on Rails](http://rubyonrails.org/).
   * **[ReactJS.NET](http://reactjs.net/):** .NET library for React and JSX.
+  * **[sbt-reactjs](https://github.com/ddispaltro/sbt-reactjs)** SBT/Play/Scala JSX compiler plugin
 
 ## Full-stack starter kits
 
