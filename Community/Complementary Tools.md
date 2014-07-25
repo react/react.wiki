@@ -51,8 +51,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
 
   * **[director](https://github.com/flatiron/director):** (For an example see [TodoMVC](https://github.com/tastejs/todomvc/blob/gh-pages/architecture-examples/react/js/app.jsx#L29)).
   * **[Backbone](http://backbonejs.org/):** (For an example see [github-issues-viewer](https://github.com/jaredly/github-issues-viewer)).
-  * **[react-nested-router](https://github.com/rpflorence/react-nested-router)**
-  * **[react-router](https://github.com/jaredly/react-router):** (Example coming soon).
+  * **[react-router](https://github.com/rackt/react-router)**
   * **[Aviator](https://github.com/swipely/aviator)** ([Example](https://gist.github.com/hojberg/9549330)).
   * **[Finch](http://stoodder.github.io/finchjs/)**
   * **[flux-router-component](https://github.com/yahoo/flux-router-component)** React components and mixins for router related features that work for applications with Flux architecture
