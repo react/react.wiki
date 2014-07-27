@@ -24,7 +24,6 @@ If you want your project on this list, or think one of these projects should be 
   * **[reactify](https://npmjs.org/package/reactify):** [Browserify](http://browserify.org/) transform.
   * **[node-jsx](https://npmjs.org/package/node-jsx):** Native [Node](http://nodejs.org/) support.
   * **[jsx-loader](https://npmjs.org/package/jsx-loader):** Loader for [webpack](http://webpack.github.io/).
-  * **[react-hot-loader](http://gaearon.github.io/react-hot-loader/):** Loader for [webpack](http://webpack.github.io/) that lets you edit JSX and have changes appear immediately in the browser without reloading the page.
   * **[grunt-react](https://npmjs.org/package/grunt-react):** [GruntJS](http://gruntjs.com/) task.
   * **[gulp-react](https://npmjs.org/package/gulp-react):** [GulpJS](http://gulpjs.com/) plugin.
   * **[brunch-react](https://www.npmjs.org/package/react-brunch):** [Brunch](http://brunch.io/) plugin.
@@ -48,3 +47,51 @@ If you want your project on this list, or think one of these projects should be 
   * **[React Phonegap Starter](https://github.com/stample/gulp-browserify-react-phonegap-starter)**:
 Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Este.js](https://github.com/steida/este)**: Robust and comfortable dev stack for isomorphic web apps. Gulp, Closure Library and Compiler, React.js. Mocha configured for TDD. Clean code. 
+
+## Routing
+
+  * **[director](https://github.com/flatiron/director):** (For an example see [TodoMVC](https://github.com/tastejs/todomvc/blob/gh-pages/architecture-examples/react/js/app.jsx#L29)).
+  * **[Backbone](http://backbonejs.org/):** (For an example see [github-issues-viewer](https://github.com/jaredly/github-issues-viewer)).
+  * **[react-router](https://github.com/rackt/react-router)**
+  * **[Aviator](https://github.com/swipely/aviator)** ([Example](https://gist.github.com/hojberg/9549330)).
+  * **[Finch](http://stoodder.github.io/finchjs/)**
+  * **[flux-router-component](https://github.com/yahoo/flux-router-component)** React components and mixins for router related features that work for applications with Flux architecture
+
+## Model management
+
+  * **[react.backbone](https://github.com/usepropeller/react.backbone):** A suite of [Backbone](http://backbonejs.org)-related mixins for [ReactJS](http://facebook.github.io/react/) to provide seamless integration.
+  * **[backbone-react-component](https://github.com/magalhas/backbone-react-component):** Use multiple [Backbone](http://backbonejs.org) models and collections with React components both on the client and server sides.
+  * **[cortex](https://github.com/mquan/cortex/):** A JavaScript library for centrally managing data with React.
+  * **[avers](https://github.com/wereHamster/avers):** A modern client-side model abstraction library.
+  * **[imvvm](https://github.com/entrendipity/imvvm):** Immutable Model-View-ViewModel for React.
+  * **[Fluxxor](http://fluxxor.com/):** Fluxxor is a set of tools to facilitate building JavaScript data layers using the Flux architecture by reifying many of the core Flux concepts.
+  * **[Ancient Oak](http://github.com/brainshave/ancient-oak):** Immutable data structures library in plain JavaScript.
+  * **[mori](https://github.com/swannodette/mori):** Immutable data structures from Clojure ported to JavaScript.
+
+## Data fetching
+
+  * **[superagent](http://visionmedia.github.io/superagent/):** A lightweight "isomorphic" library for AJAX requests.
+
+## UI components
+
+  * **[react-bootstrap](https://github.com/stevoland/react-bootstrap):** Bootstrap 3 components built with React.
+  * **[react-topcoat](https://github.com/plaxdan/react-topcoat):** Topcoat components built with React.
+  * **[react-lorem-component](https://github.com/martinandert/react-lorem-component):** Lorem Ipsum placeholder component.
+  * **[wingspan-forms](https://github.com/wingspan/wingspan-forms):** React library for dynamic forms & grids; widgets provided by KendoUI.
+  * **[react-translate-component](https://github.com/martinandert/react-translate-component):** React component for i18n.
+  * **[newforms](http://newforms.readthedocs.org/en/latest/):** Form-handling library which renders to `React.DOM` components on the client and the server.
+  * **[react-chosen](https://github.com/chenglou/react-chosen):** React wrapper for Chosen jQuery.
+  * **[react-ladda](https://github.com/jsdir/react-ladda):** React wrapper for Ladda buttons.
+  * **[react-scroll-components](https://github.com/jeroencoumans/react-scroll-components):** A set of components and mixins that react to page scrolling.
+  * **[react-forms](http://prometheusresearch.github.io/react-forms/):** Form rendering and validation for React
+  * **[react-treeview](https://github.com/chenglou/react-treeview):** Easy, light, flexible tree view.
+
+## Miscellaneous
+
+  * **[react-bacon](https://github.com/jamesmacaulay/react-bacon):** provides a mixin for using [Bacon.js](https://github.com/baconjs/bacon.js) with React components.
+  * **[react-mixin-manager](https://github.com/jhudson8/react-mixin-manager):** A manager for named mixins which allows for defined dependencies (and auto-inclusion of those dependencies), overrideable mixins (3rd party mixins can expose core functionality to be overrideable), and mixin groupings (use a single name to represent a set of mixins)
+  * **[react-events](https://github.com/jhudson8/react-events):** A mixin which gives component for managed declaritive event bindings (similar to [Backbone](http://backbonejs.org/) Views).  It has default support for window, refs and DOM.
+  * **[dispatchr](https://github.com/ouchtown/dispatchr):** A Flux dispatcher for applications that run on the server and the client.
+  * **[HTML2React](http://html2react.alhur.es/):** A tool that helps reusing HTML code and migrating projects to React by compiling pure HTML to _Coffeescript_ React code [like this](http://blog.vjeux.com/2013/javascript/react-coffeescript.html).
+  * **[React-Prefixr](https://github.com/naman34/react-stylePrefixr):** A simple utility for handling vendor prefixes in React. It's a simple function that takes and object of styles and returns a properly prefixed version. `npm install react-prefixr
+  * **[shivie8](https://github.com/syranide/shivie8):** Minimal HTML5 element shiv for IE8. Enables safe use of the new semantic HTML5 elements in React, without the unnecessary overhead associated with html5shiv.
