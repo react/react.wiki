@@ -86,7 +86,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-scroll-components](https://github.com/jeroencoumans/react-scroll-components):** A set of components and mixins that react to page scrolling.
   * **[react-forms](http://prometheusresearch.github.io/react-forms/):** Form rendering and validation for React
   * **[react-treeview](https://github.com/chenglou/react-treeview):** Easy, light, flexible tree view.
-  * **[react-date-picker](https://github.com/Hacker0x01/react-datepicker): ** A simple and reusable datepicker component for React.
+  * **[react-date-picker](https://github.com/Hacker0x01/react-datepicker):** A simple and reusable datepicker component for React.
 
 ## Miscellaneous
 
