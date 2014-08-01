@@ -30,6 +30,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Kupibilet](https://www.kupibilet.ru/)
 * [Factlink](https://factlink.com/)
 * [HackerOne](https://hackerone.com/)
+* [PaddleGuru](https://paddleguru.com/)
 
 ## Apps
 
