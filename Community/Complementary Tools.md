@@ -98,3 +98,6 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[React-Prefixr](https://github.com/naman34/react-stylePrefixr):** A simple utility for handling vendor prefixes in React. It's a simple function that takes and object of styles and returns a properly prefixed version. `npm install react-prefixr
   * **[react-unmount-listener-mixin](https://github.com/syranide/react-unmount-listener-mixin):** React mixin for listenable componentWillUnmount
   * **[shivie8](https://github.com/syranide/shivie8):** Minimal HTML5 element shiv for IE8. Enables safe use of the new semantic HTML5 elements in React, without the unnecessary overhead associated with html5shiv.
+  * **[jreact](https://github.com/KnisterPeter/jreact):** Rendering react server-side withing a JVM (Java 7 or Java 8)
+
+
