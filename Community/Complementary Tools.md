@@ -57,6 +57,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Aviator](https://github.com/swipely/aviator)** ([Example](https://gist.github.com/hojberg/9549330)).
   * **[Finch](http://stoodder.github.io/finchjs/)**
   * **[flux-router-component](https://github.com/yahoo/flux-router-component)** React components and mixins for router related features that work for applications with Flux architecture
+  * **[react-mini-router](https://github.com/larrymyers/react-mini-router)** A minimal URL router mixin.
 
 ## Model management
 
