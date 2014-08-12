@@ -76,6 +76,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
 
 ## UI components
 
+  * **[Khan Academy's component library](http://khan.github.io/react-components/)**
   * **[react-bootstrap](https://github.com/stevoland/react-bootstrap):** Bootstrap 3 components built with React.
   * **[react-topcoat](https://github.com/plaxdan/react-topcoat):** Topcoat components built with React.
   * **[react-lorem-component](https://github.com/martinandert/react-lorem-component):** Lorem Ipsum placeholder component.
