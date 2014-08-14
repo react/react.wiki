@@ -89,6 +89,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-forms](http://prometheusresearch.github.io/react-forms/):** Form rendering and validation for React
   * **[react-treeview](https://github.com/chenglou/react-treeview):** Easy, light, flexible tree view.
   * **[react-date-picker](https://github.com/Hacker0x01/react-datepicker):** A simple and reusable datepicker component for React.
+  * **[react-textarea-autosize](https://github.com/andreypopp/react-textarea-autosize):** Like `<textarea />` but resizes automatically to fit all its content.
 
 ## Miscellaneous
 
@@ -102,5 +103,4 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[shivie8](https://github.com/syranide/shivie8):** Minimal HTML5 element shiv for IE8. Enables safe use of the new semantic HTML5 elements in React, without the unnecessary overhead associated with html5shiv.
   * **[jreact](https://github.com/KnisterPeter/jreact):** Rendering react server-side within a JVM (Java 7 or Java 8)
   * **[React Component Library](https://leesalminen.github.io):** A community maintained list of React Components to help other developers find pre-built components.
-
 
