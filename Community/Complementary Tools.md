@@ -73,6 +73,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[mori](https://github.com/swannodette/mori):** Immutable data structures from Clojure ported to JavaScript.
   * **[Immutable](https://github.com/facebook/immutable-js):** Immutable data structures designed to be more JavaScript-y than Mori
   * **[Morearty.js](https://github.com/Tvaroh/moreartyjs):** Features similar to Om but for plain ol' Javascript. Built on Immutable.
+  * **[Reflux](https://github.com/spoike/refluxjs):** An event-based implementation of the Flux architecture that integrates with React components.
 
 ## Data fetching
 
@@ -107,4 +108,3 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[shivie8](https://github.com/syranide/shivie8):** Minimal HTML5 element shiv for IE8. Enables safe use of the new semantic HTML5 elements in React, without the unnecessary overhead associated with html5shiv.
   * **[jreact](https://github.com/KnisterPeter/jreact):** Rendering react server-side within a JVM (Java 7 or Java 8)
   * **[React Component Library](https://leesalminen.github.io):** A community maintained list of React Components to help other developers find pre-built components.
-
