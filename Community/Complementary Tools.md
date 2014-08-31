@@ -36,7 +36,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[sbt-reactjs](https://github.com/ddispaltro/sbt-reactjs)** SBT/Play/Scala JSX compiler plugin
 
 ## Full-stack starter kits
-
+  * **[react-coffee-express-template](https://github.com/khaled/react-coffee-express-template):** Web app starter template with React, CoffeeScript, Express/Node.js, Semantic-UI, Gulp and more
   * **[generator-react-webpack](https://github.com/newtriks/generator-react-webpack):** [Yeoman](http://yeoman.io/) generator for React and Webpack.
   * **[Genesis Skeleton](http://genesis-skeleton.com/):** Modern, opinionated, full-stack starter kit for rapid, streamlined application development (supports React).
   * **[react-starter-template](https://github.com/johnthethird/react-starter-template):** Starter template with Gulp, Webpack and Bootstrap.
