@@ -8,7 +8,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Venmo](https://venmo.com/)
 * [Zendesk](http://www.zendesk.com/)
 * [Atlassian](https://www.atlassian.com/)
-* [ButtFlare](http://www.buttflare.com/)
+* [CloudFlare](http://www.cloudflare.com/)
 * [Reddit](http://www.reddit.com/)
 * [AnyList](https://www.anylistapp.com/)
 * [EMEX](https://energymarketexchange.com/)
@@ -31,8 +31,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Factlink](https://factlink.com/)
 * [HackerOne](https://hackerone.com/)
 * [PaddleGuru](https://paddleguru.com/)
-* [American Outlaws in Brazil](http://aoinbrazil.com/)
-* [Worst of Omaha](http://worstofomaha.com/)
 
 ## Apps
 
