@@ -1,0 +1,112 @@
+React is a small library that does one thing well. Here's a list of tools we've found that work really well with React when building applications.
+
+If you want your project on this list, or think one of these projects should be removed, [feel free to edit this page](https://github.com/facebook/react/wiki/Complementary-Tools/_edit).
+
+## Debugging
+
+  * **[React Developer Tools](https://github.com/facebook/react-devtools):** a [Chrome extension](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) that allows you to inspect the React component hierarchy in the Chrome Developer Tools.
+
+## JSX integrations
+
+### Editor Integration
+
+  * Many editors already include reasonable support for JSX (Vim, Emacs js2-mode).
+  * **[sublime-react](https://github.com/reactjs/sublime-react):** Snippets and syntax highlighting for React.js / JSX
+  * **[javascript-react.tmbundle](https://github.com/jjeising/javascript-react.tmbundle)** Syntax and build on save for Textmate
+  * **[web-mode.el](http://web-mode.org):** An autonomous emacs major mode that indents and highlights JSX
+  * **[Atom React.js Support](https://atom.io/packages/react)**
+  * **[vim-jsx](https://github.com/mxw/vim-jsx):** Syntax highlighting and indenting for JSX
+
+### Build Tools
+
+  * **[coffee-react](https://github.com/jsdf/coffee-react):** Write JSX code within Coffeescript!
+  * **[jsxhint](https://npmjs.org/package/jsxhint):** [JSHint](http://jshint.com/) (linting) support. (JSX compilation doesn't affect line numbers so lint can also be run directly on the compiled JS.)
+  * **[reactify](https://npmjs.org/package/reactify):** [Browserify](http://browserify.org/) transform.
+  * **[node-jsx](https://npmjs.org/package/node-jsx):** Native [Node](http://nodejs.org/) support.
+  * **[react-hot-loader](http://gaearon.github.io/react-hot-loader/):** Loader for [webpack](http://webpack.github.io/) that lets you edit JSX and have changes appear immediately in the browser without reloading the page.
+  * **[jsx-loader](https://npmjs.org/package/jsx-loader):** Loader for [webpack](http://webpack.github.io/).
+  * **[grunt-react](https://npmjs.org/package/grunt-react):** [GruntJS](http://gruntjs.com/) task.
+  * **[gulp-react](https://npmjs.org/package/gulp-react):** [GulpJS](http://gulpjs.com/) plugin.
+  * **[brunch-react](https://www.npmjs.org/package/react-brunch):** [Brunch](http://brunch.io/) plugin.
+  * **[jsx-requirejs-plugin](https://github.com/philix/jsx-requirejs-plugin):** [RequireJS](http://requirejs.org/) plugin.
+  * **[react-meteor](https://github.com/benjamn/react-meteor):** [Meteor](http://www.meteor.com/) plugin.
+  * **[pyReact](https://github.com/facebook/react-python):** [Python](http://www.python.org/) bridge to JSX.
+  * **[react-rails](https://github.com/facebook/react-rails):** Ruby gem for using JSX with [Ruby on Rails](http://rubyonrails.org/).
+  * **[ReactJS.NET](http://reactjs.net/):** .NET library for React and JSX.
+  * **[sbt-reactjs](https://github.com/ddispaltro/sbt-reactjs)** SBT/Play/Scala JSX compiler plugin
+
+## Full-stack starter kits
+  * **[react-coffee-express-template](https://github.com/khaled/react-coffee-express-template):** Web app starter template with React, React Router, CoffeeScript, Express/Node.js, Semantic-UI, Gulp and more
+  * **[generator-react-webpack](https://github.com/newtriks/generator-react-webpack):** [Yeoman](http://yeoman.io/) generator for React and Webpack.
+  * **[Genesis Skeleton](http://genesis-skeleton.com/):** Modern, opinionated, full-stack starter kit for rapid, streamlined application development (supports React).
+  * **[react-starter-template](https://github.com/johnthethird/react-starter-template):** Starter template with Gulp, Webpack and Bootstrap.
+  * **[react-brunch](https://npmjs.org/package/react-brunch):** [Brunch](http://brunch.io/) plugin.
+  * **[react-browserify-template](https://github.com/petehunt/react-browserify-template):** Quick-start with Browserify.
+  * **[react-seed](https://github.com/fizerkhan/react-seed):** Starter template with Browserify, Gulp.
+  * **[KriaSoft React Seed](https://github.com/kriasoft/React-Seed):** Starter Kit with React, jQuery, Bootstrap; Webpack, Gulp...
+  * **[React Starter Kit for Visual Studio](http://visualstudiogallery.msdn.microsoft.com/d65d6b29-6dd7-4100-81b1-609e5afce356)**: React.js, jQuery, Bootstrap; Webpack, Gulp...
+  * **[React Phonegap Starter](https://github.com/stample/gulp-browserify-react-phonegap-starter)**:
+Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
+  * **[Este.js](https://github.com/steida/este)**: Robust and comfortable dev stack for isomorphic web apps. Gulp, Closure Library and Compiler, React.js. Mocha configured for TDD. Clean code. 
+  * **[generator-react-gulp-browserify](https://github.com/randylien/generator-react-gulp-browserify)** [Yeoman](http://yeoman.io/) generator for React, Gulp, Browserify and Twitter Bootstrap Sass official.
+
+
+## Routing
+
+  * **[director](https://github.com/flatiron/director):** (For an example see [TodoMVC](https://github.com/tastejs/todomvc/blob/gh-pages/architecture-examples/react/js/app.jsx#L29)).
+  * **[Backbone](http://backbonejs.org/):** (For an example see [github-issues-viewer](https://github.com/jaredly/github-issues-viewer)).
+  * **[react-router](https://github.com/rackt/react-router)**
+  * **[Aviator](https://github.com/swipely/aviator)** ([Example](https://gist.github.com/hojberg/9549330)).
+  * **[Finch](http://stoodder.github.io/finchjs/)**
+  * **[flux-router-component](https://github.com/yahoo/flux-router-component)** React components and mixins for router related features that work for applications with Flux architecture
+  * **[react-mini-router](https://github.com/larrymyers/react-mini-router)** A minimal URL router mixin.
+  * **[YARR](https://www.npmjs.org/package/yarr.js)** ‘Yet Another React Router’ - a minimal router for react (~1200 bytes) with an express.js like API - forked from page.js
+
+## Model management
+
+  * **[react.backbone](https://github.com/usepropeller/react.backbone):** A suite of [Backbone](http://backbonejs.org)-related mixins for [ReactJS](http://facebook.github.io/react/) to provide seamless integration.
+  * **[backbone-react-component](https://github.com/magalhas/backbone-react-component):** Use multiple [Backbone](http://backbonejs.org) models and collections with React components both on the client and server sides.
+  * **[cortex](https://github.com/mquan/cortex/):** A JavaScript library for centrally managing data with React.
+  * **[avers](https://github.com/wereHamster/avers):** A modern client-side model abstraction library.
+  * **[astarisx](https://github.com/entrendipity/astarisx):** Highly Composable Application Architecture with built-in  __pushState router__ and __Media Query__ notifications for responsive UI design using JavaScript.
+  * **[Fluxxor](http://fluxxor.com/):** Fluxxor is a set of tools to facilitate building JavaScript data layers using the Flux architecture by reifying many of the core Flux concepts.
+  * **[Ancient Oak](http://github.com/brainshave/ancient-oak):** Immutable data structures library in plain JavaScript.
+  * **[mori](https://github.com/swannodette/mori):** Immutable data structures from Clojure ported to JavaScript.
+  * **[Immutable](https://github.com/facebook/immutable-js):** Immutable data structures designed to be more JavaScript-y than Mori
+  * **[Morearty.js](https://github.com/Tvaroh/moreartyjs):** Features similar to Om but for plain ol' Javascript. Built on Immutable.
+  * **[Reflux](https://github.com/spoike/refluxjs):** An event-based implementation of the Flux architecture that integrates with React components.
+
+## Data fetching
+
+  * **[superagent](http://visionmedia.github.io/superagent/):** A lightweight "isomorphic" library for AJAX requests.
+
+## UI components
+
+  * **[Khan Academy's component library](http://khan.github.io/react-components/)**
+  * **[react-bootstrap](https://github.com/stevoland/react-bootstrap):** Bootstrap 3 components built with React.
+  * **[react-topcoat](https://github.com/plaxdan/react-topcoat):** Topcoat components built with React.
+  * **[react-lorem-component](https://github.com/martinandert/react-lorem-component):** Lorem Ipsum placeholder component.
+  * **[wingspan-forms](https://github.com/wingspan/wingspan-forms):** React library for dynamic forms & grids; widgets provided by KendoUI.
+  * **[react-translate-component](https://github.com/martinandert/react-translate-component):** React component for i18n.
+  * **[newforms](http://newforms.readthedocs.org/en/latest/):** Form-handling library which renders to `React.DOM` components on the client and the server.
+  * **[react-chosen](https://github.com/chenglou/react-chosen):** React wrapper for Chosen jQuery.
+  * **[react-ladda](https://github.com/jsdir/react-ladda):** React wrapper for Ladda buttons.
+  * **[react-scroll-components](https://github.com/jeroencoumans/react-scroll-components):** A set of components and mixins that react to page scrolling.
+  * **[react-forms](http://prometheusresearch.github.io/react-forms/):** Form rendering and validation for React
+  * **[react-treeview](https://github.com/chenglou/react-treeview):** Easy, light, flexible tree view.
+  * **[react-date-picker](https://github.com/Hacker0x01/react-datepicker):** A simple and reusable datepicker component for React.
+  * **[react-textarea-autosize](https://github.com/andreypopp/react-textarea-autosize):** Like `<textarea />` but resizes automatically to fit all its content.
+  * **[React-TimeAgo](https://www.npmjs.org/package/react-timeago)** A minimal live updating Time Ago component that smartly converts any time to a ‘ago’ or ‘from now’ format and keeps it updated.
+
+## Miscellaneous
+
+  * **[react-bacon](https://github.com/jamesmacaulay/react-bacon):** provides a mixin for using [Bacon.js](https://github.com/baconjs/bacon.js) with React components.
+  * **[react-mixin-manager](https://github.com/jhudson8/react-mixin-manager):** A manager for named mixins which allows for defined dependencies (and auto-inclusion of those dependencies), overrideable mixins (3rd party mixins can expose core functionality to be overrideable), and mixin groupings (use a single name to represent a set of mixins)
+  * **[react-events](https://github.com/jhudson8/react-events):** A mixin which gives component for managed declaritive event bindings (similar to [Backbone](http://backbonejs.org/) Views).  It has default support for window, refs and DOM.
+  * **[dispatchr](https://github.com/ouchtown/dispatchr):** A Flux dispatcher for applications that run on the server and the client.
+  * **[HTML2React](http://html2react.alhur.es/):** A tool that helps reusing HTML code and migrating projects to React by compiling pure HTML to _Coffeescript_ React code [like this](http://blog.vjeux.com/2013/javascript/react-coffeescript.html).
+  * **[React-Prefixr](https://github.com/naman34/react-stylePrefixr):** A simple utility for handling vendor prefixes in React. It's a simple function that takes and object of styles and returns a properly prefixed version. `npm install react-prefixr
+  * **[react-unmount-listener-mixin](https://github.com/syranide/react-unmount-listener-mixin):** React mixin for listenable componentWillUnmount
+  * **[shivie8](https://github.com/syranide/shivie8):** Minimal HTML5 element shiv for IE8. Enables safe use of the new semantic HTML5 elements in React, without the unnecessary overhead associated with html5shiv.
+  * **[jreact](https://github.com/KnisterPeter/jreact):** Rendering react server-side within a JVM (Java 7 or Java 8)
+  * **[React Component Library](https://leesalminen.github.io):** A community maintained list of React Components to help other developers find pre-built components.
