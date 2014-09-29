@@ -1,5 +1,6 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
 
+* [Posiq](http://www.posiq.net/)
 * [Facebook](https://facebook.com/)
 * [Instagram](http://instagram.com/)
 * [Khan Academy](http://khanacademy.org)
