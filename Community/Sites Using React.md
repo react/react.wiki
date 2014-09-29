@@ -6,6 +6,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Khan Academy](http://khanacademy.org)
 * [The New York Times](http://www.nytimes.com/)
 * [AirBnB](https://www.airbnb.com/)
+* [Flipkart](https://www.flipkart.com/)
 * [Venmo](https://venmo.com/)
 * [Zendesk](http://www.zendesk.com/)
 * [Atlassian](https://www.atlassian.com/)
