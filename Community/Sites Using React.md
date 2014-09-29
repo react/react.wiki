@@ -26,6 +26,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [NoRedInk](https://www.noredink.com/)
 * [Orobix](http://www.orobix.com)
 * [PaddleGuru](https://paddleguru.com/)
+* [Palo Alto Software](https://paloalto.com/)
 * [PivotalTracker](https://www.pivotaltracker.com/)
 * [Planning Center Online](http://get.planningcenteronline.com/)
 * [Podio](https://podio.com/)
