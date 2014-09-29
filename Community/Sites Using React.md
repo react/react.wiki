@@ -65,3 +65,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Social Progress Index](http://www.socialprogressimperative.org/data/spi)
 * [Thumbtack Small Business Friendliness Survey](http://www.thumbtack.com/survey)
 * [Weltenbrand – Chronik des Ersten Weltkriegs](http://www.nzz.ch/international/weltkrieg/weltenbrand-chronik-des-ersten-weltkriegs-1.18331813)
+
+## Agencies/Consultancies using React
+
+* [Red Badger](http://red-badger.com) - Currently building three £1m-£2m websites for clients using React, including the worlds largest online grocery store.
