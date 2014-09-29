@@ -23,6 +23,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [mPATH](http://mpath.com)
 * [NoRedInk](http://noredink.com)
 * [NoRedInk](https://www.noredink.com/)
+* [Orobix](http://www.orobix.com)
 * [PaddleGuru](https://paddleguru.com/)
 * [PivotalTracker](https://www.pivotaltracker.com/)
 * [Podio](https://podio.com/)
