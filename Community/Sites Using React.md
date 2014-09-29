@@ -37,6 +37,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Quizlet](http://quizlet.com/)
 * [CMN.com](http://www.cmn.com/)
 * [mPATH](http://mpath.com)
+* [Instructure](http://instructure.com)
 
 ## Apps
 
