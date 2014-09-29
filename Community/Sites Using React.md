@@ -34,6 +34,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [QuizUp](https://quizup.com/en)
 * [Recurly](http://recurly.com/)
 * [Reddit](http://www.reddit.com/)
+* [Rotaville Rota Software](https://rotaville.com/)
 * [rtbl](http://rtbl.co/)
 * [Rushmore](https://rushmore.fm)
 * [Sauspiel](https://www.sauspiel.de/)
