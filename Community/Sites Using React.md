@@ -40,6 +40,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [CMN.com](http://www.cmn.com/)
 * [mPATH](http://mpath.com)
 * [Instructure](http://instructure.com)
+* [NoRedInk](http://noredink.com)
 
 ## Apps
 
