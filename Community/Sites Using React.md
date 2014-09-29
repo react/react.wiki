@@ -11,6 +11,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [CustomInk](http://www.customink.com/)
 * [Distiller](http://distiller.io/)
 * [EMEX](https://energymarketexchange.com/)
+* [Iodine](http://www.iodine.com/)
 * [Facebook](https://facebook.com/)
 * [Factlink](https://factlink.com/)
 * [Flipkart](https://www.flipkart.com/)
