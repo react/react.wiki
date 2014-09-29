@@ -24,6 +24,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [NoRedInk](http://noredink.com)
 * [NoRedInk](https://www.noredink.com/)
 * [PaddleGuru](https://paddleguru.com/)
+* [Podio](https://podio.com/)
 * [Posiq](http://www.posiq.net/)
 * [Quizlet](http://quizlet.com/)
 * [QuizUp](https://quizup.com/en)
