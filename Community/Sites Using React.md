@@ -21,6 +21,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Itele](http://www.itele.fr/)
 * [Khan Academy](http://khanacademy.org)
 * [Kupibilet](https://www.kupibilet.ru/)
+* [LockedOn](http://www.lockedon.com/)
 * [mPATH](http://mpath.com)
 * [NoRedInk](https://www.noredink.com/)
 * [Orobix](http://www.orobix.com)
