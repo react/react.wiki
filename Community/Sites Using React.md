@@ -56,6 +56,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [The Scribbler](http://scribbler.co)
 * [Timerepublik](https://www.timerepublik.com/)
 * [TvTag](http://tvtag.com/)
+* [Uniregistry] (http://uniregistry.com)
 * [Venmo](https://venmo.com/)
 * [Versal](https://versal.com/)
 * [Zendesk](http://www.zendesk.com/)
