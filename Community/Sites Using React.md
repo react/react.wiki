@@ -25,6 +25,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Kupibilet](https://www.kupibilet.ru/)
 * [LockedOn](http://www.lockedon.com/)
 * [mPATH](http://mpath.com)
+* [Netflix](http://netflix.com/)
 * [NoRedInk](https://www.noredink.com/)
 * [Orobix](http://www.orobix.com)
 * [PaddleGuru](https://paddleguru.com/)
