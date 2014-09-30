@@ -40,6 +40,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Posiq](http://www.posiq.net/)
 * [Quizlet](http://quizlet.com/)
 * [QuizUp](https://quizup.com/en)
+* [Rally Software](http://www.rallydev.com/)
 * [Recurly](http://recurly.com/)
 * [Reddit](http://www.reddit.com/)
 * [Rotaville Rota Software](https://rotaville.com/)
