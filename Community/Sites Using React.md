@@ -15,6 +15,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Iodine](http://www.iodine.com/)
 * [Facebook](https://facebook.com/)
 * [Factlink](https://factlink.com/)
+* [FiftyThree/Mix](https://mix.fiftythree.com)
 * [Flipkart](https://www.flipkart.com/)
 * [GetStack](http://getstack.io/)
 * [HackerOne](https://hackerone.com/)
