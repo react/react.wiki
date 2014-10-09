@@ -95,6 +95,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-ladda](https://github.com/jsdir/react-ladda):** React wrapper for Ladda buttons.
   * **[react-scroll-components](https://github.com/jeroencoumans/react-scroll-components):** A set of components and mixins that react to page scrolling.
   * **[react-forms](http://prometheusresearch.github.io/react-forms/):** Form rendering and validation for React
+  * **[tcomb-form](https://github.com/gcanti/tcomb-form):** Automatically generate form markup, automatic labels and inline validation from a domain model
   * **[react-treeview](https://github.com/chenglou/react-treeview):** Easy, light, flexible tree view.
   * **[react-date-picker](https://github.com/Hacker0x01/react-datepicker):** A simple and reusable datepicker component for React.
   * **[react-textarea-autosize](https://github.com/andreypopp/react-textarea-autosize):** Like `<textarea />` but resizes automatically to fit all its content.
@@ -115,4 +116,3 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[React Component Library](https://leesalminen.github.io):** A community maintained list of React Components 
 to help other developers find pre-built components.
   * **[ReactDebugMixin](http://tryspace.github.io/ReactDebugMixin):** Debug mixin, for creating a nested visual representation of your components in your developer console.
-
