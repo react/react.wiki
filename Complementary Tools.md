@@ -50,7 +50,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[generator-react-gulp-browserify](https://github.com/randylien/generator-react-gulp-browserify)** [Yeoman](http://yeoman.io/) generator for React, Gulp, Browserify and Twitter Bootstrap Sass official.
   * **[generator-react-boilerplate](https://github.com/mitchbox/generator-react-boilerplate)** [Yeoman](http://yeoman.io/) generator for React, Gulp, Browserify, Bootstrap and Fluxxor.
   * **[react-starterify](https://github.com/Granze/react-starterify):** React JS application skeleton using Browserify and other awesome tools 
-  * **[fluxury](https://github.com/jim-y/fluxury):** A React - Flux starter kit with Grunt, JSX-Transforms and JSX-Hinting.
+  * **[fluxury](https://github.com/jim-y/fluxury):** A React - Flux starter kit with Grunt,Browserify, JSX-Transforms and JSX-Hinting.
 
 ## Routing
 
