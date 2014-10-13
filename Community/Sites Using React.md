@@ -21,6 +21,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Flipkart](https://www.flipkart.com/)
 * [GetStack](http://getstack.io/)
 * [HackerOne](https://hackerone.com/)
+* [Html2CoffeeReact](http://html2coffee-react.domachine.de)
 * [Instagram](http://instagram.com/)
 * [Instructure](http://instructure.com)
 * [Itele](http://www.itele.fr/)
