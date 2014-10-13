@@ -65,6 +65,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Uniregistry] (http://uniregistry.com)
 * [Venmo](https://venmo.com/)
 * [Versal](https://versal.com/)
+* [WordPress.com](https://wordpress.com/)
 * [Zendesk](http://www.zendesk.com/)
 
 ## Apps
