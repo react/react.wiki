@@ -105,6 +105,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
 
 ## Miscellaneous
 
+  * **[este-dispatcher](https://github.com/steida/este-dispatcher):** Isomorphic Facebook Flux like dispatcher with promises support.
   * **[react-bacon](https://github.com/jamesmacaulay/react-bacon):** provides a mixin for using [Bacon.js](https://github.com/baconjs/bacon.js) with React components.
   * **[react-mixin-manager](https://github.com/jhudson8/react-mixin-manager):** A manager for named mixins which allows for defined dependencies (and auto-inclusion of those dependencies), overrideable mixins (3rd party mixins can expose core functionality to be overrideable), and mixin groupings (use a single name to represent a set of mixins)
   * **[react-events](https://github.com/jhudson8/react-events):** A mixin which gives component for managed declaritive event bindings (similar to [Backbone](http://backbonejs.org/) Views).  It has default support for window, refs and DOM.
