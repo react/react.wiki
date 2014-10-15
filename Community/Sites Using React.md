@@ -39,6 +39,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Palo Alto Software](https://paloalto.com/)
 * [Patience](http://www.patience.io/)
 * [PivotalTracker](https://www.pivotaltracker.com/)
+* [Pixate](https://app.pixate.com/)
 * [Planning Center Online](http://get.planningcenteronline.com/)
 * [Podio](https://podio.com/)
 * [Posiq](http://www.posiq.net/)
