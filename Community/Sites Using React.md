@@ -29,6 +29,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Kupibilet](https://www.kupibilet.ru/)
 * [LockedOn](http://www.lockedon.com/)
 * [Madrone Software & Analytcs](http://madroneco.com/)
+* [Maxwell Health](http://www.maxwellhealth.com)
 * [Minerva Project](http://www.minervaproject.com)
 * [mPATH](http://mpath.com)
 * [Netflix](http://netflix.com/)
