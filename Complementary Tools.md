@@ -1,6 +1,6 @@
 React is a small library that does one thing well. Here's a list of tools we've found that work really well with React when building applications.
 
-If you want your project on this list, or think one of these projects should be removed, [feel free to edit thmis page](https://github.com/facebook/react/wiki/Complementary-Tools/_edit).
+If you want your project on this list, or think one of these projects should be removed, [feel free to edit this page](https://github.com/facebook/react/wiki/Complementary-Tools/_edit).
 
 ## Debugging
 
