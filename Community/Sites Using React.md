@@ -13,6 +13,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Distiller](http://distiller.io/)
 * [EMEX](https://energymarketexchange.com/)
 * [ENCODE: Encyclopedia of DNA Elements](https://www.encodeproject.org/) ([source code](https://github.com/ENCODE-DCC/encoded))
+* [ICX](https://i.cx/)
 * [Iodine](http://www.iodine.com/)
 * [Facebook](https://facebook.com/)
 * [Factlink](https://factlink.com/)
