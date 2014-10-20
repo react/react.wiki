@@ -82,7 +82,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
 
 ## Data fetching
 
-  * **[superagent](http://visionmedia.github.io/superagent/):** A lightweight "isomorphic" library for AJAX requests.
+  * **[superagent](https://tj.github.io/superagent/):** A lightweight "isomorphic" library for AJAX requests.
 
 ## UI components
 
