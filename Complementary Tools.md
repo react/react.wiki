@@ -16,7 +16,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[web-mode.el](http://web-mode.org):** An autonomous emacs major mode that indents and highlights JSX
   * **[Atom React.js Support](https://atom.io/packages/react)**
   * **[vim-jsx](https://github.com/mxw/vim-jsx):** Syntax highlighting and indenting for JSX
-  * **[JetBRAINS WebStorm](http://www.jetbrains.com/webstorm/):** Syntax highlighting, code completion and error detection for JSX
+  * **[JetBRAINS WebStorm](http://www.jetbrains.com/webstorm/):** Syntax highlighting, code completion, error detection for JSX
 
 ### Build Tools
 
