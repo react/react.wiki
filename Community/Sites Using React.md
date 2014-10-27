@@ -66,6 +66,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Timerepublik](https://www.timerepublik.com/)
 * [TvTag](http://tvtag.com/)
 * [Uniregistry] (http://uniregistry.com)
+* [University of Cincinnati] (http://www.uc.edu/catalyst)
 * [Venmo](https://venmo.com/)
 * [Versal](https://versal.com/)
 * [Vida Digital](https://vidadigital.com.mx/)
