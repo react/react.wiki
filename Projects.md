@@ -8,17 +8,17 @@ These are projects related to core functionality of React.
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
-complete | [@sebmarkbage][] | | 0.10
+complete | [@sebmarkbage][] | |
 
 Make it so that components are cloned on mount, which ensures internal state and methods are being executed on the instance that we control. Methods calls can be forward to allow code working today to continue but with warnings.
 
 - - -
 
-### Descriptors
+### ~~Descriptors~~ Elements
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
-in progress | [@sebmarkbage][] | | 0.11
+complete | [@sebmarkbage][] | |
 
 Return value of `render` will be a descriptor and not an actual instance.
 
@@ -28,7 +28,7 @@ Return value of `render` will be a descriptor and not an actual instance.
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
- | [@sebmarkbage][] | | 0.12
+ | [@sebmarkbage][] | |
 
 Class instances will be decoupled from React core. You can use any custom abstraction for creating classes including ES6 classes. We'll provide recommended helpers for use with ES6 classes as the default way.
 
@@ -38,7 +38,7 @@ Class instances will be decoupled from React core. You can use any custom abstra
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
- | [@sebmarkbage][] | | 0.12
+ | [@sebmarkbage][] | |
 
 Internal methods (like `mountComponent` and `receiveComponent`) will move off the classes instances themselves and will part of the React mount runtime. The public class instances don't drive the runtime, they're passive. This makes it easier to make custom runtimes and support multi-environments beyond just DOM trees. Public API remains the same.
 
@@ -48,7 +48,7 @@ Internal methods (like `mountComponent` and `receiveComponent`) will move off th
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
-in progress | [@spicyj][] | [#1373][] , [#1554][]  | 0.11
+in progress | [@spicyj][] | [#1373][] , [#1554][]  |
 
 On the surface refs are simple, but there are lots of problems once you get past the simple cases, namely the dependency on being mounted leads to inconsistent state. We may be able to solve this with callbacks and moving management to the owner.
 
@@ -58,7 +58,7 @@ On the surface refs are simple, but there are lots of problems once you get past
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
- | [@petehunt][] | | 0.10
+complete | [@petehunt][] | |
 
 It's pretty much done. We should just expose it in addons.
 
@@ -68,7 +68,7 @@ It's pretty much done. We should just expose it in addons.
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
- | | | 0.11
+ | | |
 
 It has its uses but it’s often not the right hammer for the job. We need finer grained control of prop merging. We may not be able to completely remove the use case for it, but the goal is to make it easier to do the common case.
 
@@ -100,7 +100,7 @@ This isn't actually related to core functionality of React, but has a large impa
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
- | | | 0.12
+ | | |
 
 `setState` currently takes a callback which gets called at some point. Sometimes it’s async, sometimes it’s not. We need a consistent way to expose pending state to be able to reason about things properly. We could perhaps use ES6 microtasks to implement this.
 
@@ -110,7 +110,7 @@ Status | Owner | Issues | Target Version
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
- | | | 0.12
+ | | |
 
 Right now we have a separate build due to the way we package things. Ideally we’ll get to a point with the public API that we can ship addons as standalone files / npm packages.
 
@@ -120,7 +120,7 @@ Right now we have a separate build due to the way we package things. Ideally we�
 
 Status | Owner | Issues | Target Version
 -------|-------|--------|---------------
- | [@chenglou][] | | >1.0
+ | [@chenglou][] | |
 
 This is a hard problem and we’re doing some experimentation here. `React.addons.CSSTransitionGroup` solves the most basic problems, but anything complicated is still unsolved.
 
