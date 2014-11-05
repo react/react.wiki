@@ -6,7 +6,7 @@
 
 ## Open-Source Demos
 
-* **[TodoMVC](https://github.com/tastejs/todomvc/tree/gh-pages/architecture-examples/react/js)**
+* **[TodoMVC](http://facebook.github.io/flux/docs/todo-list.html)**
 * **[Khan Academy question editor](https://github.com/khan/perseus)** (Browse their GitHub account for many more production apps!)
 * **[github-issue-viewer](https://github.com/jaredly/github-issues-viewer)**
 * **[hn-react](https://github.com/prabirshrestha/hn-react)** Dead-simple Hacker News client.
