@@ -64,7 +64,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [The New York Times](http://www.nytimes.com/)
 * [The Scribbler](http://scribbler.co)
 * [Timerepublik](https://www.timerepublik.com/)
-* [Trabian](https://www.trabian.com/)
 * [TvTag](http://tvtag.com/)
 * [Uniregistry] (http://uniregistry.com)
 * [University of Cincinnati] (http://www.uc.edu/catalyst)
@@ -93,3 +92,4 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 ## Agencies/Consultancies using React
 
 * [Red Badger](http://red-badger.com) - Currently building three £1m-£2m websites for clients using React, including the worlds largest online grocery store.
+* [Trabian](https://www.trabian.com/) - Online banking for credit unions
