@@ -70,6 +70,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Venmo](https://venmo.com/)
 * [Versal](https://versal.com/)
 * [Vida Digital](https://vidadigital.com.mx/)
+* [Yahoo](https://www.yahoo.com/)
 * [Zendesk](http://www.zendesk.com/)
 
 ## Apps
