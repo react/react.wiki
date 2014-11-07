@@ -49,6 +49,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Rally Software](http://www.rallydev.com/)
 * [Recurly](http://recurly.com/)
 * [Reddit](http://www.reddit.com/)
+* [Redfin](https://www.redfin.com/)
 * [Room & Board](http://www.roomandboard.com/)
 * [Rotaville Rota Software](https://rotaville.com/)
 * [rtbl](http://rtbl.co/)
