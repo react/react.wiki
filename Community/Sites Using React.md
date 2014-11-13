@@ -60,6 +60,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [SellerCrowd](http://www.sellercrowd.com/)
 * [SmugMug](http://www.smugmug.com/)
 * [Sonian](http://sonian.com/)
+* [Stampsy](http://stampsy.com/)
 * [Storehouse](https://www.storehouse.co/)
 * [Swipely](https://www.swipely.com/)
 * [The New York Times](http://www.nytimes.com/)
