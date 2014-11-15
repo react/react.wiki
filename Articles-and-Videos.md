@@ -1,6 +1,11 @@
 **Introduction to React**
 - [Introduction to React JS(video 5 min)](http://videos.bigbinary.com/react/introduction-to-react.html)([code](http://jsbin.com/lujugo/2/edit))
 
+**Life cycle methods**
+- [React Lifecycle Methods, and creating a Clock-Tick using it (video 6 min)](http://videos.bigbinary.com/react/clock-tick-using-react-life-cycle-method.html)([code](http://jsbin.com/vasuxu/3/edit))
+- [React Life cycle methods - In Depth (video 10 min)](http://videos.bigbinary.com/react/react-life-cycle-methods-in-depth.html)([code](http://jsbin.com/tijeco/1/edit))
+
+
 **Reusable Component Design**
  - [Advanced Input Validation Component (video 5min)](http://youtu.be/Mjcou3UCiBM) ([code](http://jsbin.com/fecedise/19/edit))
 
