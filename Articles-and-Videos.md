@@ -1,4 +1,4 @@
-** Introduction to React **
+**Introduction to React**
 - [Introduction to React JS(video 5 min)](http://videos.bigbinary.com/react/introduction-to-react.html)([code](http://jsbin.com/lujugo/2/edit))
 
 **Reusable Component Design**
