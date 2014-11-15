@@ -1,3 +1,6 @@
+** Introduction to React **
+- [Introduction to React JS(video 5 min)](http://videos.bigbinary.com/react/introduction-to-react.html)([code](http://jsbin.com/lujugo/2/edit))
+
 **Reusable Component Design**
  - [Advanced Input Validation Component (video 5min)](http://youtu.be/Mjcou3UCiBM) ([code](http://jsbin.com/fecedise/19/edit))
 
