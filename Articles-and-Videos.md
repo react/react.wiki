@@ -8,6 +8,7 @@
 
 **Reusable Component Design**
  - [Advanced Input Validation Component (video 5min)](http://youtu.be/Mjcou3UCiBM) ([code](http://jsbin.com/fecedise/19/edit))
+ - [Using multiple components in React JS (video 3min)](http://videos.bigbinary.com/react/using-multiple-components-in-react.html) ([code](http://jsbin.com/viwihi/12/edit))
 
 **Architecture**
  - [Rethinking Web App Development at Facebook with Flux (video 45min)](http://youtu.be/nYkdrAPrdcw)
