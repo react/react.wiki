@@ -87,6 +87,7 @@ You did write this, right? Hopefully before you did any of this. Now that all of
 * Use files from `react-bower` to create pull requests to cdnjs and jsdelivr.
 * Get JSFiddle, JSBin to update to latest release.
 * Update the FB page, Twitter. Call you mom. etc.
+* Add release notes to GitHub based on the changelog: https://github.com/facebook/react/tags
 
 
 ## New `X.Y.Z` Release
