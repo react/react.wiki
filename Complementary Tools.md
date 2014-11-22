@@ -98,6 +98,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-translate-component](https://github.com/martinandert/react-translate-component):** React component for i18n.
   * **[newforms](http://newforms.readthedocs.org/en/latest/):** Form-handling library which renders to `React.DOM` components on the client and the server.
   * **[react-chosen](https://github.com/chenglou/react-chosen):** React wrapper for Chosen jQuery.
+  * **[react-select](https://github.com/JedWatson/react-select):** Native React Select / Multiselect input field, similar to Selectize / Chosen / Select2
   * **[react-ladda](https://github.com/jsdir/react-ladda):** React wrapper for Ladda buttons.
   * **[react-scroll-components](https://github.com/jeroencoumans/react-scroll-components):** A set of components and mixins that react to page scrolling.
   * **[react-forms](http://prometheusresearch.github.io/react-forms/):** Form rendering and validation for React
@@ -106,9 +107,11 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-multiselect](https://github.com/neodon/react-multiselect):** Filter and select from a list of items.
   * **[react-date-picker](https://github.com/Hacker0x01/react-datepicker):** A simple and reusable datepicker component for React.
   * **[react-textarea-autosize](https://github.com/andreypopp/react-textarea-autosize):** Like `<textarea />` but resizes automatically to fit all its content.
+  * **[react-input-autosize](https://github.com/JedWatson/react-input-autosize):** Like `<input />` but resizes automatically to fit all its content.
   * **[React-TimeAgo](https://www.npmjs.org/package/react-timeago)** A minimal live updating Time Ago component that smartly converts any time to a ‘ago’ or ‘from now’ format and keeps it updated.
   * **[react-maps](http://iamdanfox.github.io/react-maps/)** Embed Google Maps. Supports markers, polylines and programmatic mutation.
   * **[material-ui](http://material-ui.com)** A set of React Components that implement Google's Material Design.
+  * **[react-tappable](https://github.com/JedWatson/react-tappable)** A Tappable React Component that provides native-feeling onTap events for mobile React apps
 
 ## Miscellaneous
 
