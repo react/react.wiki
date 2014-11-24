@@ -17,6 +17,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Factlink](https://factlink.com/)
 * [FiftyThree/Mix](https://mix.fiftythree.com)
 * [FINN](http://www.finn.no/)
+* [FlightYogurt](http://flightyogurt.haohcraft.com)
 * [Flipkart](https://www.flipkart.com/)
 * [GetStack](http://getstack.io/)
 * [HackerOne](https://hackerone.com/)
