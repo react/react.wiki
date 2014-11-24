@@ -12,3 +12,4 @@
 * **[hn-react](https://github.com/prabirshrestha/hn-react)** Dead-simple Hacker News client.
 * **[2048-react](https://github.com/IvanVergiliev/2048-react)** A clone of the 2048 game.
 * **[Git-Trash](https://github.com/kureikain/git-trash/)** A way to remove junk/dead/fork repository on Github quickly.
+* **[Backbone-React-Component Tutorial](http://www.openmindedinnovations.com/blogs/backbone-react-component-with-middleman)** A simple tutorial showing off how to use backbone with react.
