@@ -11,7 +11,7 @@
  - [Using multiple components in React JS (video 3min)](http://videos.bigbinary.com/react/using-multiple-components-in-react.html) ([code](http://jsbin.com/viwihi/12/edit))
  - [Creating a Bootstrap modal in React JS (video 3min)](http://videos.bigbinary.com/react/creating-a-bootstrap-modal-from-react-js.html) ([code](http://jsbin.com/qayayu/27/edit))
 
-** Addons **
+**Addons**
  - [Animation in React JS (video 7min)](http://videos.bigbinary.com/react/animation-in-react-js.html) ([code](http://jsbin.com/yimede/87/edit))
 
 
