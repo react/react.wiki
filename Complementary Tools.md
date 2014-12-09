@@ -134,3 +134,4 @@ to help other developers find pre-built components.
   * **[ReactDebugMixin](http://tryspace.github.io/ReactDebugMixin):** Debug mixin, for creating a nested visual representation of your components in your developer console.
   * **[react-htmlparser2](https://github.com/browniefed/htmlparser2-react):** Parse an HTML string to a React renderable component.
   * **[rx-react](https://github.com/fdecampredon/rx-react):** Provides mixins and helpers for using [RxJS](https://github.com/Reactive-Extensions/RxJS/) with React components.
+  * **[JSnoX](https://github.com/af/JSnoX):** A concise, expressive way to build React DOM in pure JavaScript.
