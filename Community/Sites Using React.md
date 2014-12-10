@@ -35,6 +35,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Maxwell Health](http://www.maxwellhealth.com)
 * [Minerva Project](http://www.minervaproject.com)
 * [mPATH](http://mpath.com)
+* [Musixmatch](https://www.musixmatch.com)
 * [Netflix](http://netflix.com/)
 * [NoRedInk](https://www.noredink.com/)
 * [Orobix](http://www.orobix.com)
