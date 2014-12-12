@@ -52,6 +52,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Quizlet](http://quizlet.com/)
 * [QuizUp](https://quizup.com/en)
 * [Rally Software](http://www.rallydev.com/)
+* [Rockefeller Center](http://rockefellercenter.com/)
 * [Recurly](http://recurly.com/)
 * [Reddit](http://www.reddit.com/)
 * [Redfin](https://www.redfin.com/)
