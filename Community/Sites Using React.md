@@ -64,6 +64,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [SberBank](http://www.sberbank.ru/)
 * [*the* Scribbler](https://scribbler.co)
 * [SellerCrowd](http://www.sellercrowd.com/)
+* [Sift Science](https://siftscience.com/)
 * [SmugMug](http://www.smugmug.com/)
 * [Sonian](http://sonian.com/)
 * [Stampsy](http://stampsy.com/)
