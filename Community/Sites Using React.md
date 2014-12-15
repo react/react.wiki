@@ -78,6 +78,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Uniregistry] (http://uniregistry.com)
 * [University of Cincinnati] (http://www.uc.edu/catalyst)
 * [Venmo](https://venmo.com/)
+* [Verbling](https://www.verbling.com/)
 * [Versal](https://versal.com/)
 * [Vida Digital](https://vidadigital.com.mx/)
 * [Yahoo](https://www.yahoo.com/)
