@@ -97,6 +97,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Khan Academy's component library](http://khan.github.io/react-components/)**
   * **[react-bootstrap](https://github.com/stevoland/react-bootstrap):** Bootstrap 3 components built with React.
   * **[react-foundation-apps](https://github.com/akiran/react-foundation-apps):** Foundation Apps components built with React
+  * **[orb](http://nnajm.github.io/orb/):** React pivot grid.
   * **[react-topcoat](https://github.com/plaxdan/react-topcoat):** Topcoat components built with React.
   * **[react-lorem-component](https://github.com/martinandert/react-lorem-component):** Lorem Ipsum placeholder component.
   * **[wingspan-forms](https://github.com/wingspan/wingspan-forms):** React library for dynamic forms & grids; widgets provided by KendoUI.
