@@ -104,7 +104,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-translate-component](https://github.com/martinandert/react-translate-component):** React component for i18n.
   * **[newforms](http://newforms.readthedocs.org/en/latest/):** Form-handling library which renders to `React.DOM` components on the client and the server.
   * **[react-highlight](https://github.com/akiran/react-highlight):** React component for syntax highlighting
-  * **[react-responsive-mixin](https://github.com/akiran/react-responsive-mixin): ** Mixin to develop responsive react components
+  * **[react-responsive-mixin](https://github.com/akiran/react-responsive-mixin):** Mixin to develop responsive react components
   * **[react-chosen](https://github.com/chenglou/react-chosen):** React wrapper for Chosen jQuery.
   * **[react-select](https://github.com/JedWatson/react-select):** Native React Select / Multiselect input field, similar to Selectize / Chosen / Select2
   * **[react-ladda](https://github.com/jsdir/react-ladda):** React wrapper for Ladda buttons.
