@@ -49,6 +49,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Planning Center Online](http://get.planningcenteronline.com/)
 * [Podio](https://podio.com/)
 * [Posiq](http://www.posiq.net/)
+* [Prism Skylabs](https://prism.com/)
 * [Quizlet](http://quizlet.com/)
 * [QuizUp](https://quizup.com/en)
 * [Rally Software](http://www.rallydev.com/)
