@@ -78,7 +78,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[backbone-react-component](https://github.com/magalhas/backbone-react-component):** Use multiple [Backbone](http://backbonejs.org) models and collections with React components both on the client and server sides.
   * **[cortex](https://github.com/mquan/cortex/):** A JavaScript library for centrally managing data with React.
   * **[avers](https://github.com/wereHamster/avers):** A modern client-side model abstraction library.
-  * **[astarisx](https://github.com/entrendipity/astarisx):** Highly Composable Application Architecture with built-in  __pushState router__ and __Media Query__ notifications for responsive UI design using JavaScript.
+  * **[astarisx](http://entrendipity.github.io/astarisx/):** Highly Composable Application Architecture for React with built-in  __pushState router__.
   * **[Fluxxor](http://fluxxor.com/):** Fluxxor is a set of tools to facilitate building JavaScript data layers using the Flux architecture by reifying many of the core Flux concepts.
   * **[Ancient Oak](http://github.com/brainshave/ancient-oak):** Immutable data structures library in plain JavaScript.
   * **[mori](https://github.com/swannodette/mori):** Immutable data structures from Clojure ported to JavaScript.
