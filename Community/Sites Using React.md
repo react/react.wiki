@@ -75,6 +75,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [The Scribbler](http://scribbler.co)
 * [Tilt](https://www.tilt.com)
 * [Timerepublik](https://www.timerepublik.com/)
+* [Trunk Club](https://www.trunkclub.com/)
 * [TvTag](http://tvtag.com/)
 * [Uniregistry] (http://uniregistry.com)
 * [University of Cincinnati] (http://www.uc.edu/catalyst)
