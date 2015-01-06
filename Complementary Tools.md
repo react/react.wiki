@@ -71,6 +71,8 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-mini-router](https://github.com/larrymyers/react-mini-router)** A minimal URL router mixin.
   * **[YARR](https://www.npmjs.org/package/yarr.js)** ‘Yet Another React Router’ - a minimal router for react (~1200 bytes) with an express.js like API - forked from page.js
   * **[react-router-component](https://github.com/andreypopp/react-router-component)** Declarative routing.
+  * **[page.js](http://visionmedia.github.io/page.js/)** Tiny ~1200 byte Express-inspired client-side router.
+
 
 ## Model management
 
