@@ -60,6 +60,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[fluxury](https://github.com/jim-y/fluxury):** A React - Flux starter kit with Grunt, Browserify, JSX-Transforms and JSX-Hinting.
   * **[react-app-boilerplate](https://github.com/christianalfoni/react-app-boilerplate):** Browserify workflow with automatic JSX transformation, dependency handling for fast builds and jasmine test environment.
   * **[nuts](https://github.com/micahlmartin/nuts):** A fully-featured starter kit that uses webpack, react, flux, backbone, mongo, and kue. Includes server-side and client-side rendering.
+  * **[generator-rc](https://github.com/react-component/generator-rc):** A scaffold to develop react component quickly.
 
 ## Routing
 
@@ -147,3 +148,4 @@ to help other developers find pre-built components.
   * **[rx-react](https://github.com/fdecampredon/rx-react):** Provides mixins and helpers for using [RxJS](https://github.com/Reactive-Extensions/RxJS/) with React components.
   * **[JSnoX](https://github.com/af/JSnoX):** A concise, expressive way to build React DOM in pure JavaScript.
   * **[react-styl](https://github.com/nick/react-styl):** Keep your component CSS and JS in the same file
+  * **[react-component](https://github.com/react-component/):** A collection of react components maintained by Alibaba/Alipay employee
