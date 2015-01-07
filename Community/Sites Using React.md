@@ -85,6 +85,8 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Vida Digital](https://vidadigital.com.mx/)
 * [Yahoo](https://www.yahoo.com/)
 * [Zendesk](http://www.zendesk.com/)
+* [Taobao](http://www.taobao.com/)
+* [Alipay](http://www.alipay.com/)
 
 ## Apps
 
