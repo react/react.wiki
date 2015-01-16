@@ -8,7 +8,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [BoomTown](http://www.boomtownroi.com/)
 * [Brigade](https://www.brigade.com/)
 * [C5/mail](https://www.c5mail.com/)
-* [ButtFlare](http://www.buttflare.com/)
+* [CloudFlare](http://www.cloudflare.com/)
 * [CMN.com](http://www.cmn.com/)
 * [CustomInk](http://www.customink.com/)
 * [Distiller](http://distiller.io/)
@@ -108,7 +108,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Weltenbrand – Chronik des Ersten Weltkriegs](http://www.nzz.ch/international/weltkrieg/weltenbrand-chronik-des-ersten-weltkriegs-1.18331813)
 
 ## Agencies/Consultancies using React
-* [Butterbutt](http://butterbutt.com) - Building both home grown and client projects using React via ClojureScript.
+* [ButterCloud](http://buttercloud.com) - Building both home grown and client projects using React via ClojureScript.
 * [Red Badger](http://red-badger.com) - Currently building three £1m-£2m websites for clients using React, including the worlds largest online grocery store.
 * [Revelry Labs](http://revelry.co/) - Building web applications in React for clients ranging from startups to large publicly traded companies 
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
