@@ -42,7 +42,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[mimosa-react](https://github.com/dbashford/mimosa-react):** [Mimosa](http://mimosa.io) plugin.
 
 ## Full-stack starter kits
-
+  * **[React-Phonegap App](https://github.com/kjda/ReactJs-Phonegap):** Phonegap App built with react using Flux.
   * **[Kriasoft React Starter Kit](https://github.com/kriasoft/react-starter-kit):** Gulp, Webpack, BrowserSync, React-Router + [React Starter Kit for Visual Studio](http://visualstudiogallery.msdn.microsoft.com/d65d6b29-6dd7-4100-81b1-609e5afce356)
   * **[react-coffee-express-template](https://github.com/khaled/react-coffee-express-template):** Web app starter template with React, React Router, CoffeeScript, Express/Node.js, Semantic-UI, Gulp and more
   * **[generator-react-webpack](https://github.com/newtriks/generator-react-webpack):** [Yeoman](http://yeoman.io/) generator for React and Webpack.
@@ -53,7 +53,6 @@ If you want your project on this list, or think one of these projects should be 
   * **[react-brunch](https://npmjs.org/package/react-brunch):** [Brunch](http://brunch.io/) plugin.
   * **[react-browserify-template](https://github.com/petehunt/react-browserify-template):** Quick-start with Browserify.
   * **[react-seed](https://github.com/fizerkhan/react-seed):** Starter template with Browserify, Gulp.
-  * ** [React-Phonegap App] (https://github.com/kjda/ReactJs-Phonegap):** Phonegap App built with react using Flux
   * **[React Phonegap Starter](https://github.com/stample/gulp-browserify-react-phonegap-starter)**:
 Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Este.js](https://github.com/steida/este)**: Robust and comfortable dev stack for isomorphic web apps. Gulp, Closure Library and Compiler, React.js. Mocha configured for TDD. Clean code. 
@@ -85,9 +84,9 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react.backbone](https://github.com/usepropeller/react.backbone):** A suite of [Backbone](http://backbonejs.org)-related mixins for [ReactJS](http://facebook.github.io/react/) to provide seamless integration.
   * **[backbone-react-component](https://github.com/magalhas/backbone-react-component):** Use multiple [Backbone](http://backbonejs.org) models and collections with React components both on the client and server sides.
   * **[cortex](https://github.com/mquan/cortex/):** A JavaScript library for centrally managing data with React.
+  * **[ReactFlux](https://github.com/kjda/ReactFlux):** A library for implementing Flux data flow + Code Generation.
   * **[avers](https://github.com/wereHamster/avers):** A modern client-side model abstraction library.
   * **[astarisx](http://entrendipity.github.io/astarisx/):** Highly Composable Application Architecture for React with built-in  __pushState router__.
-  * ** [ReactFlux](https://github.com/kjda/ReactFlux):** A library for implementing Flux data flow + Code Generation.
   * **[Fluxxor](http://fluxxor.com/):** Fluxxor is a set of tools to facilitate building JavaScript data layers using the Flux architecture by reifying many of the core Flux concepts.
   * **[Ancient Oak](http://github.com/brainshave/ancient-oak):** Immutable data structures library in plain JavaScript.
   * **[mori](https://github.com/swannodette/mori):** Immutable data structures from Clojure ported to JavaScript.
