@@ -31,6 +31,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Iodine](http://www.iodine.com/)
 * [Itele](http://www.itele.fr/)
 * [Khan Academy](http://khanacademy.org)
+* [KISSmetrics](http://www.kissmetrics.com)
 * [Kupibilet](https://www.kupibilet.ru/)
 * [LockedOn](http://www.lockedon.com/)
 * [Madrone Software & Analytcs](http://madroneco.com/)
