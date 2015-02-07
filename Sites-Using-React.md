@@ -106,6 +106,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * ctlmngr - [Live](https://ctlmngr.herokuapp.com/), [Source](https://github.com/passy/ctlmngr)
 * [Brackets Editor](https://brackets.io)
 * [Between for PC](http://between.us/pc/)
+* [Vivaldi Browser](http://www.vivaldi.com)
 
 ## Data Visualizations
 
