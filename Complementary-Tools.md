@@ -42,6 +42,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[mimosa-react](https://github.com/dbashford/mimosa-react):** [Mimosa](http://mimosa.io) plugin.
 
 ## Full-stack starter kits
+  * **[react-flux-coffeescript-browserify-gulp-demo](https://github.com/dqdinh/react-flux-coffeescript-browserify-gulp-demo):** React, Flux, Coffeescript, Browserify, Watchify, Gulp
   * **[React-Phonegap App](https://github.com/kjda/ReactJs-Phonegap):** Phonegap App built with react using Flux.
   * **[Kriasoft React Starter Kit](https://github.com/kriasoft/react-starter-kit):** Gulp, Webpack, BrowserSync, React-Router + [React Starter Kit for Visual Studio](http://visualstudiogallery.msdn.microsoft.com/d65d6b29-6dd7-4100-81b1-609e5afce356)
   * **[react-coffee-express-template](https://github.com/khaled/react-coffee-express-template):** Web app starter template with React, React Router, CoffeeScript, Express/Node.js, Semantic-UI, Gulp and more
