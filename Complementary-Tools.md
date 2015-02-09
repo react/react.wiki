@@ -95,6 +95,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Immutable](https://github.com/facebook/immutable-js):** Immutable data structures designed to be more JavaScript-y than Mori
   * **[Morearty.js](https://github.com/Tvaroh/moreartyjs):** Features similar to Om but for plain ol' Javascript. Built on Immutable.
   * **[Reflux](https://github.com/spoike/refluxjs):** An event-based implementation of the Flux architecture that integrates with React components.
+  * **[Marty](https://github.com/jhollingworth/marty):** An implementation of the Flux architecture.
   * **[DeLorean](https://github.com/deloreanjs/delorean):** A completely agnostic JavaScript framework to apply Flux concepts into your interfaces easily.
   * **[McFly](https://github.com/kenwheeler/mcfly):** A lightweight Flux library that adds factories for Stores & Actions.
 
