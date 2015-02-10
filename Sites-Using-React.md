@@ -20,6 +20,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [FiftyThree/Mix](https://mix.fiftythree.com)
 * [FINN](http://www.finn.no/)
 * [FlightYogurt](http://flightyogurt.haohcraft.com)
+* [Flipboard](https://flipboard.com)
 * [Flipkart](https://www.flipkart.com/)
 * [GetStack](http://getstack.io/)
 * [Guidebook](http://guidebook.com/ "Guidebook (in 2015 version of their CMS)")
