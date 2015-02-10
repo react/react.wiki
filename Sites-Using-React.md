@@ -76,6 +76,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Stampsy](http://stampsy.com/)
 * [Storehouse](https://www.storehouse.co/)
 * [Swipely](https://www.swipely.com/)
+* [Talk by Teambition](https://talk.ai)
 * [The New York Times](http://www.nytimes.com/)
 * [The Scribbler](http://scribbler.co)
 * [Tilt](https://www.tilt.com)
