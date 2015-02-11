@@ -160,3 +160,4 @@ to help other developers find pre-built components.
   * **[JSnoX](https://github.com/af/JSnoX):** A concise, expressive way to build React DOM in pure JavaScript.
   * **[react-styl](https://github.com/nick/react-styl):** Keep your component CSS and JS in the same file
   * **[react-component](https://github.com/react-component/):** A collection of react components maintained by Alibaba/Alipay employee
+  * **[react-canvas](https://github.com/Flipboard/react-canvas):** High performance <canvas> rendering for React components by Flipboard
