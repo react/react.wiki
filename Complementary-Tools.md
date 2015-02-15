@@ -41,6 +41,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[sbt-reactjs](https://github.com/ddispaltro/sbt-reactjs)** SBT/Play/Scala JSX compiler plugin
   * **[mimosa-react](https://github.com/dbashford/mimosa-react):** [Mimosa](http://mimosa.io) plugin.
   * **[jsx-typescript](https://github.com/fdecampredon/jsx-typescript):** A [TypeScript](http://www.typescriptlang.org/) fork with jsx support.
+  * **[react-grails-asset-pipeline](https://github.com/peh/react-grails-asset-pipeline):** Assets for react and precompilation of jsx files in [Grails](http://grails.org/).
 
 ## Full-stack starter kits
   * **[react-flux-coffeescript-browserify-gulp-demo](https://github.com/dqdinh/react-flux-coffeescript-browserify-gulp-demo):** React, Flux, Coffeescript, Browserify, Watchify, Gulp
