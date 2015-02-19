@@ -24,7 +24,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[coffee-react](https://github.com/jsdf/coffee-react):** Write JSX code within Coffeescript!
   * **[jsxhint](https://npmjs.org/package/jsxhint):** [JSHint](http://jshint.com/) (linting) support. (JSX compilation doesn't affect line numbers so lint can also be run directly on the compiled JS.)
   * **[reactify](https://npmjs.org/package/reactify):** [Browserify](http://browserify.org/) transform.
-  * **[6to5](https://6to5.github.io/):** Standalone & [Browserify](http://browserify.org/) transform.
+  * **[Babel](https://babeljs.io/):** Standalone & [Browserify](http://browserify.org/) transform (formerly known as **6to5**).
   * **[node-jsx](https://npmjs.org/package/node-jsx):** Native [Node](http://nodejs.org/) support.
   * **[react-hot-loader](http://gaearon.github.io/react-hot-loader/):** Loader for [webpack](http://webpack.github.io/) that lets you edit JSX and have changes appear immediately in the browser without reloading the page.
   * **[jsx-loader](https://npmjs.org/package/jsx-loader):** Loader for [webpack](http://webpack.github.io/).
