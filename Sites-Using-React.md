@@ -11,6 +11,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Brigade](https://www.brigade.com/)
 * [C5/mail](https://www.c5mail.com/)
 * [CloudFlare](http://www.cloudflare.com/)
+* [Codecademy](http://www.codecademy.com/)
 * [CMN.com](http://www.cmn.com/)
 * [CustomInk](http://www.customink.com/)
 * [Distiller](http://distiller.io/)
