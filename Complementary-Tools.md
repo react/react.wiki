@@ -147,8 +147,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-document-title](https://github.com/gaearon/react-document-title)** Declarative, nested, stateful, isomorphic document.title for React
   * **[react-image](https://github.com/yuanyan/react-image):** Enhanced Image Component for React.
   * **[react-mq](https://github.com/yuanyan/react-mq):** Media Query Component for React.
-  * **[react-signals](https://github.com/yuanyan/react-signals):** Signals Component for React.
-
+ 
 ## Miscellaneous
 
   * **[react-bacon](https://github.com/jamesmacaulay/react-bacon):** provides a mixin for using [Bacon.js](https://github.com/baconjs/bacon.js) with React components.
@@ -169,3 +168,4 @@ to help other developers find pre-built components.
   * **[react-styl](https://github.com/nick/react-styl):** Keep your component CSS and JS in the same file
   * **[react-component](https://github.com/react-component/):** A collection of react components maintained by Alibaba/Alipay employee
   * **[react-canvas](https://github.com/Flipboard/react-canvas):** High performance <canvas> rendering for React components by Flipboard
+  * **[react-signals](https://github.com/yuanyan/react-signals):** Signals Component for React.
