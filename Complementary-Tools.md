@@ -110,6 +110,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[superagent](https://visionmedia.github.io/superagent/):** A lightweight "isomorphic" library for AJAX requests.
   * **[reqwest](https://github.com/ded/reqwest):** AJAX all over again. Includes support for xmlHttpRequest, JSONP, CORS, and CommonJS Promises A. Browser support stretches back to IE6.
   * **[react-ajax](https://github.com/yuanyan/react-ajax):** Ajax Request Component for React.
+
 ## UI components
 
   * **[Khan Academy's component library](http://khan.github.io/react-components/)**
@@ -147,6 +148,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-image](https://github.com/yuanyan/react-image):** Enhanced Image Component for React.
   * **[react-mq](https://github.com/yuanyan/react-mq):** Media Query Component for React.
   * **[react-signals](https://github.com/yuanyan/react-signals):** Signals Component for React.
+
 ## Miscellaneous
 
   * **[react-bacon](https://github.com/jamesmacaulay/react-bacon):** provides a mixin for using [Bacon.js](https://github.com/baconjs/bacon.js) with React components.
