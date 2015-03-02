@@ -98,6 +98,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Vida Digital](https://vidadigital.com.mx/)
 * [Wagon](http://www.wagonhq.com/)
 * [WhatsApp](https://web.whatsapp.com/)
+* [Wired](http://www.wired.com)
 * [Yahoo](https://www.yahoo.com/)
 * [Zendesk](http://www.zendesk.com/)
 * [Taobao](http://www.taobao.com/)
