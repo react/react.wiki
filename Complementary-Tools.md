@@ -58,6 +58,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[react-brunch](https://npmjs.org/package/react-brunch):** [Brunch](http://brunch.io/) plugin.
   * **[react-browserify-template](https://github.com/petehunt/react-browserify-template):** Quick-start with Browserify.
   * **[react-seed](https://github.com/fizerkhan/react-seed):** Starter template with Browserify, Gulp.
+  * **[react-router-bootstrap-seed](https://github.com/okigan/react-router-bootstrap-seed):** Starter template with react-router, react-bootstrap and react-bootstrap-router (build with Gulp).
   * **[React Phonegap Starter](https://github.com/stample/gulp-browserify-react-phonegap-starter)**:
 Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Este.js](https://github.com/steida/este-todomvc)**: ES6 React Flux webpack gulp om-like isomorphic immutable k̶i̶t̶c̶h̶e̶n̶s̶i̶n̶k̶ t̶w̶e̶e̶t̶y̶b̶i̶r̶d̶s̶ TodoMVC example.
