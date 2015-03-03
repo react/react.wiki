@@ -146,7 +146,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-contentEditable](https://github.com/liamzebedee/reactjs-contenteditable)** Example component for contentEditable elements
   * **[react-dnd](https://github.com/gaearon/react-dnd)** Flexible HTML5 drag-and-drop mixin for React with full DOM control
   * **[react-document-title](https://github.com/gaearon/react-document-title)** Declarative, nested, stateful, isomorphic document.title for React
-  * **[react-image](https://github.com/yuanyan/react-image):** Enhanced Image Component for React.
+  * **[react-image](https://github.com/yuanyan/react-image):** Like `<img />` and Enhanced Image Component for React.
   * **[react-mq](https://github.com/yuanyan/react-mq):** Media Query Component for React.
   * **[react-timesheet](https://github.com/yuanyan/react-timesheet):** Visualize your data and events with sexy time sheet component.
  
