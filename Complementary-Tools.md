@@ -171,3 +171,4 @@ to help other developers find pre-built components.
   * **[react-component](https://github.com/react-component/):** A collection of react components maintained by Alibaba/Alipay employee
   * **[react-canvas](https://github.com/Flipboard/react-canvas):** High performance <canvas> rendering for React components by Flipboard
   * **[react-signals](https://github.com/yuanyan/react-signals):** Signals Component for React.
+  * **[react-storage](https://github.com/yuanyan/react-storage):** Local Storage Component for React.
