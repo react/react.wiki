@@ -3,6 +3,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Aha!](http://www.aha.io/)
 * [AirBnB](https://www.airbnb.com/)
 * [AnyList](https://www.anylistapp.com/)
+* [Asana](https://www.asana.com/)
 * [Atlassian](https://www.atlassian.com/)
 * [BBC](http://www.bbc.co.uk/)
 * [Beyondpad](http://www.beyondpad.com/)
