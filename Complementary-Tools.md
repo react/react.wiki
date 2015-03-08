@@ -100,6 +100,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[mori](https://github.com/swannodette/mori):** Immutable data structures from Clojure ported to JavaScript.
   * **[Immutable](https://github.com/facebook/immutable-js):** Immutable data structures designed to be more JavaScript-y than Mori
   * **[Morearty.js](https://github.com/Tvaroh/moreartyjs):** Features similar to Om but for plain ol' Javascript. Built on Immutable.
+  * **[FFlux](https://github.com/Kureev/fflux):** Flux-based architecture library with immutable data support
   * **[Reflux](https://github.com/spoike/refluxjs):** An event-based implementation of the Flux architecture that integrates with React components.
   * **[Marty](https://github.com/jhollingworth/marty):** A JavaScript library for state management in React applications (Implementing Flux)
   * **[DeLorean](https://github.com/deloreanjs/delorean):** A completely agnostic JavaScript framework to apply Flux concepts into your interfaces easily.
