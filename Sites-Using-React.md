@@ -41,6 +41,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Khan Academy](http://khanacademy.org)
 * [KISSmetrics](http://www.kissmetrics.com)
 * [Kupibilet](https://www.kupibilet.ru/)
+* [Layer](https://layer.com/)
 * [LeFigaro](http://www.lefigaro.fr/)
 * [LockedOn](http://www.lockedon.com/)
 * [Madrone Software & Analytcs](http://madroneco.com/)
