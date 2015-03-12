@@ -149,7 +149,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-dnd](https://github.com/gaearon/react-dnd)** Flexible HTML5 drag-and-drop mixin for React with full DOM control
   * **[react-document-title](https://github.com/gaearon/react-document-title)** Declarative, nested, stateful, isomorphic document.title for React
   * **[react-image](https://github.com/yuanyan/react-image):** Like `<img />` and Enhanced Image Component for React.
-  * **[react-mq](https://github.com/yuanyan/react-mq):** Media Query Component for React.
+  * **[react-mq](https://github.com/yuanyan/react-mq):** Easy Media Query Helper for React.
   * **[react-timesheet](https://github.com/yuanyan/react-timesheet):** Visualize your data and events with sexy time sheet component.
  
 ## Miscellaneous
@@ -176,3 +176,4 @@ to help other developers find pre-built components.
   * **[react-styl](https://github.com/nick/react-styl):** Keep your component CSS and JS in the same file
   * **[react-style](https://github.com/js-next/react-style):** Maintainable styling for React.js components
   * **[react-zeroclipboard-mixin](https://github.com/wizardzloy/react-zeroclipboard-mixin):** React mixin for automatic binding of the ZeroClipboard client to the clipboard action DOM elements
+  * **[react-stylist](https://github.com/yuanyan/react-stylist):** Easy styling with React components.
