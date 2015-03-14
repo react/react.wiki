@@ -6,6 +6,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Asana](https://www.asana.com/)
 * [Atlassian](https://www.atlassian.com/)
 * [BBC](http://www.bbc.co.uk/)
+* [BigRentz](http://www.bigrentz.com/)
 * [Beyondpad](http://www.beyondpad.com/)
 * [BoomTown](http://www.boomtownroi.com/)
 * [Brigade](https://www.brigade.com/)
