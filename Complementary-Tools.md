@@ -22,7 +22,7 @@ If you want your project on this list, or think one of these projects should be 
 
 ### Build Tools
 
-  * **[react-jsx](https://github.com/bigpipe/react-jsx):** Compile and use JSX as stand alone templates that can run server-side and client side!
+  * **[react-jsx](https://github.com/bigpipe/react-jsx):** Compile and use JSX as stand-alone templates that can run server-side and client side!
   * **[coffee-react](https://github.com/jsdf/coffee-react):** Write JSX code within Coffeescript!
   * **[jsxhint](https://npmjs.org/package/jsxhint):** [JSHint](http://jshint.com/) (linting) support. (JSX compilation doesn't affect line numbers so lint can also be run directly on the compiled JS.)
   * **[reactify](https://npmjs.org/package/reactify):** [Browserify](http://browserify.org/) transform.
@@ -151,6 +151,8 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-image](https://github.com/yuanyan/react-image):** Like `<img />` and Enhanced Image Component for React.
   * **[react-mq](https://github.com/yuanyan/react-mq):** Easy Media Query Helper for React.
   * **[react-timesheet](https://github.com/yuanyan/react-timesheet):** Visualize your data and events with sexy time sheet component.
+  * **[react-switch-button](https://github.com/gfazioli/react-switch-button):** Beautiful React Switch button component
+  * **[react-amiga-guru-meditation](https://github.com/gfazioli/react-amiga-guru-meditation):** React JS Class to display a Amiga Guru Meditation Tribute
  
 ## Miscellaneous
 
