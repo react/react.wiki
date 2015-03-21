@@ -145,6 +145,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-maps](http://iamdanfox.github.io/react-maps/)** Embed Google Maps. Supports markers, polylines and programmatic mutation.
   * **[material-ui](http://material-ui.com)** A set of React Components that implement Google's Material Design.
   * **[react-tappable](https://github.com/JedWatson/react-tappable)** A Tappable React Component that provides native-feeling onTap events for mobile React apps
+  * **[react-tour-guide](https://github.com/jakemmarsh/react-tour-guide)**A ReactJS mixin to give new users a popup-based tour of your application
   * **[react-contentEditable](https://github.com/liamzebedee/reactjs-contenteditable)** Example component for contentEditable elements
   * **[react-dnd](https://github.com/gaearon/react-dnd)** Flexible HTML5 drag-and-drop mixin for React with full DOM control
   * **[react-document-title](https://github.com/gaearon/react-document-title)** Declarative, nested, stateful, isomorphic document.title for React
