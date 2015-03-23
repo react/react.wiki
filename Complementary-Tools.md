@@ -181,3 +181,4 @@ to help other developers find pre-built components.
   * **[react-zeroclipboard-mixin](https://github.com/wizardzloy/react-zeroclipboard-mixin):** React mixin for automatic binding of the ZeroClipboard client to the clipboard action DOM elements
   * **[react-stylist](https://github.com/yuanyan/react-stylist):** Easy styling with React components.
   * **[react-mask-mixin](https://github.com/borbit/react-mask-mixin):** Input mask for text input.
+  * **[django-react](https://github.com/markfinger/django-react):** Server-side rendering of React components for django apps.
