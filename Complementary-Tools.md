@@ -180,3 +180,4 @@ to help other developers find pre-built components.
   * **[react-style](https://github.com/js-next/react-style):** Maintainable styling for React.js components
   * **[react-zeroclipboard-mixin](https://github.com/wizardzloy/react-zeroclipboard-mixin):** React mixin for automatic binding of the ZeroClipboard client to the clipboard action DOM elements
   * **[react-stylist](https://github.com/yuanyan/react-stylist):** Easy styling with React components.
+  * **[react-mask-mixin](https://github.com/borbit/react-mask-mixin):** Input mask for text input.
