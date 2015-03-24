@@ -89,6 +89,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Talk by Teambition](https://talk.ai)
 * [The New York Times](http://www.nytimes.com/)
 * [The Scribbler](http://scribbler.co)
+* [Teradek](http://core.teradek.com)
 * [Tilt](https://www.tilt.com)
 * [Timerepublik](https://www.timerepublik.com/)
 * [TMdict](http://tmdict.com/app/)
