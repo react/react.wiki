@@ -56,6 +56,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[generator-react-component](https://github.com/JedWatson/generator-react-component):** [Yeoman](http://yeoman.io/) generator React Component projects with Gulp, Browserify, Live Reload and publishing to GitHub Pages.
   * **[Genesis Skeleton](http://genesis-skeleton.com/):** Modern, opinionated, full-stack starter kit for rapid, streamlined application development (supports React).
   * **[react-starter-template](https://github.com/johnthethird/react-starter-template):** Starter template with Gulp, Webpack and Bootstrap.
+  * **[react-reflux-boilerplate-with-webpack](https://github.com/iroy2000/react-reflux-boilerplate-with-webpack):** React Reflux Workflow Boilerplate with Gulp, Webpack, Stylus and CoffeeScript. Example included.
   * **[react-brunch](https://npmjs.org/package/react-brunch):** [Brunch](http://brunch.io/) plugin.
   * **[react-browserify-template](https://github.com/petehunt/react-browserify-template):** Quick-start with Browserify.
   * **[react-seed](https://github.com/fizerkhan/react-seed):** Starter template with Browserify, Gulp.
