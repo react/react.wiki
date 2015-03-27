@@ -24,6 +24,7 @@ If you want your project on this list, or think one of these projects should be 
 
   * **[react-jsx](https://github.com/bigpipe/react-jsx):** Compile and use JSX as stand-alone templates that can run server-side and client side!
   * **[coffee-react](https://github.com/jsdf/coffee-react):** Write JSX code within Coffeescript!
+  * **[ESLint](http://eslint.org):** A pluggable JavaScript linter that natively supports JSX syntax. Be sure to download [eslint-plugin-react](https://npmjs.com/package/eslint-plugin-react) for React-specific rules.
   * **[jsxhint](https://npmjs.org/package/jsxhint):** [JSHint](http://jshint.com/) (linting) support. (JSX compilation doesn't affect line numbers so lint can also be run directly on the compiled JS.)
   * **[reactify](https://npmjs.org/package/reactify):** [Browserify](http://browserify.org/) transform.
   * **[Babel](https://babeljs.io/):** Standalone & [Browserify](http://browserify.org/) transform (formerly known as **6to5**).
