@@ -17,7 +17,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[javascript-react.tmbundle](https://github.com/jjeising/javascript-react.tmbundle)** Syntax and build on save for Textmate
   * **[web-mode.el](http://web-mode.org):** An autonomous emacs major mode that indents and highlights JSX
   * **[Atom React.js Support](https://atom.io/packages/react)**
-  * **[Brackets](https://github.com/globexdesigns/brackets-jsxhint)**  Adds JSHint support for JSX
+  * **[Brackets-jsxHint](https://github.com/globexdesigns/brackets-jsxhint)** Adds error detection for JSX to Brackets 
   * **[vim-jsx](https://github.com/mxw/vim-jsx):** Syntax highlighting and indenting for JSX
   * **[JetBRAINS WebStorm](http://www.jetbrains.com/webstorm/):** Syntax highlighting, code completion, error detection for JSX
 
