@@ -82,11 +82,12 @@ You did write this, right? Hopefully before you did any of this. Now that all of
 
 ### Misc
 
-* Get @vjeux to update the base JSFiddle we link to on the site.
+* Update REACT_WEBSITE_BRANCH at https://travis-ci.org/facebook/react/settings/env_vars
+* Update the base JSFiddle we link to on the site.
 * Probably make sure the site & examples all work. Preferably *before* publishing
 * Use files from `react-bower` to create pull requests to cdnjs and jsdelivr.
 * Get JSFiddle, JSBin to update to latest release.
-* Update the FB page, Twitter. Call you mom. etc.
+* Update the FB page, Twitter. Call your mom. etc.
 * Add release notes to GitHub based on the changelog: https://github.com/facebook/react/tags
 
 
