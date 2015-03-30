@@ -92,7 +92,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Teradek](http://core.teradek.com)
 * [Tilt](https://www.tilt.com)
 * [Timerepublik](https://www.timerepublik.com/)
-* [TMdict](http://tmdict.com/app/)
+* [TMdict](http://tmdict.com/en/)
 * [Traitify Developer Portal](http://developer.traitify.com/)
 * [Trunk Club](https://www.trunkclub.com/)
 * [TvTag](http://tvtag.com/)
