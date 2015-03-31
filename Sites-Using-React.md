@@ -111,6 +111,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Taobao](http://www.taobao.com/)
 * [Alipay](http://www.alipay.com/)
 * [RevUP](http://www.revup.io)
+* [Twitter](http://www.twitter.com/)
 
 ## Apps
 
