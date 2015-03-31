@@ -80,7 +80,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
 
 ## Routing
 
-  * **[director](https://github.com/flatiron/director):** (For an example see [TodoMVC](https://github.com/tastejs/todomvc/blob/gh-pages/architecture-examples/react/js/app.jsx#L29)).
+  * **[director](https://github.com/flatiron/director):** (For an example see [TodoMVC](https://github.com/tastejs/todomvc/blob/gh-pages/examples/react/js/app.jsx#L29)).
   * **[Backbone](http://backbonejs.org/):** (For an example see [github-issues-viewer](https://github.com/jaredly/github-issues-viewer)).
   * **[react-router](https://github.com/rackt/react-router)**
   * **[Aviator](https://github.com/swipely/aviator)** ([Example](https://gist.github.com/hojberg/9549330)).
