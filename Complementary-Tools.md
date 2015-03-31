@@ -95,6 +95,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
 
   * **[react.backbone](https://github.com/usepropeller/react.backbone):** A suite of [Backbone](http://backbonejs.org)-related mixins for [ReactJS](http://facebook.github.io/react/) to provide seamless integration.
   * **[backbone-react-component](https://github.com/magalhas/backbone-react-component):** Use multiple [Backbone](http://backbonejs.org) models and collections with React components both on the client and server sides.
+  * **[flux-stores](https://github.com/ksnabb/flux-stores):** Models and Collections for data storage. Inspired by Backbone Models and Collections.
   * **[cortex](https://github.com/mquan/cortex/):** A JavaScript library for centrally managing data with React.
   * **[caplet](https://github.com/mojo-js/caplet.js/):** A client/server-side model library.
   * **[ReactFlux](https://github.com/kjda/ReactFlux):** A library for implementing Flux data flow + Code Generation.
