@@ -114,6 +114,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [RevUP](http://www.revup.io)
 * [Twitter](http://www.twitter.com/)
 * [R7 Esportes - Automobilismo](http://esportes.r7.com/automobilismo/f1/2015/agenda)
+* [GLSL.io](https://glsl.io/)
 
 ## Apps
 
@@ -127,7 +128,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Brackets Editor](https://brackets.io)
 * [Between for PC](http://between.us/pc/)
 * [Vivaldi Browser](http://www.vivaldi.com)
-* [GLSL.io](https://glsl.io/)
+* [Diaporama Maker](https://github.com/gre/diaporama-maker)
 
 ## Data Visualizations
 
