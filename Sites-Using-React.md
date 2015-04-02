@@ -140,6 +140,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 
 ## Agencies/Consultancies using React
 * [ButterCloud](http://buttercloud.com) - Building both home grown and client projects using React via ClojureScript.
+* [Formidable Labs](http://formidablelabs.com) - Building applications in React for Fortune 5 companies and startups alike. Also contributing to React OSS with [Radium](https://github.com/FormidableLabs/radium) and [Biff](https://github.com/FormidableLabs/biff)
 * [Red Badger](http://red-badger.com) - Currently building three £1m-£2m websites for clients using React, including the worlds largest online grocery store.
 * [Revelry Labs](http://revelry.co/) - Building web applications in React for clients ranging from startups to large publicly traded companies 
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
