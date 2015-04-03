@@ -120,8 +120,9 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-ajax](https://github.com/yuanyan/react-ajax):** Ajax Request Component for React.
 
 ## UI components
-
+  
   * **[Khan Academy's component library](http://khan.github.io/react-components/)**
+  * **[Halogen](http://maadscript.com/halogen):** A collection of highly customizable loading spinner animations with React.
   * **[react-bootstrap](https://github.com/stevoland/react-bootstrap):** Bootstrap 3 components built with React.
   * **[Topcoat UI Components](https://github.com/kjda/react-topui):** Topcoat UI Components built with react.
   * **[react-foundation-apps](https://github.com/akiran/react-foundation-apps):** Foundation Apps components built with React
@@ -160,7 +161,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-switch-button](https://github.com/gfazioli/react-switch-button):** Beautiful React Switch button component
   * **[react-amiga-guru-meditation](https://github.com/gfazioli/react-amiga-guru-meditation):** React JS Class to display a Amiga Guru Meditation Tribute
   * **[react-notification](https://github.com/pburtchaell/react-notification):** Snackbar style notifications
- 
+
 ## Miscellaneous
 
   * **[react-bacon](https://github.com/jamesmacaulay/react-bacon):** provides a mixin for using [Bacon.js](https://github.com/baconjs/bacon.js) with React components.
