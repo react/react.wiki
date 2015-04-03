@@ -159,6 +159,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-timesheet](https://github.com/yuanyan/react-timesheet):** Visualize your data and events with sexy time sheet component.
   * **[react-switch-button](https://github.com/gfazioli/react-switch-button):** Beautiful React Switch button component
   * **[react-amiga-guru-meditation](https://github.com/gfazioli/react-amiga-guru-meditation):** React JS Class to display a Amiga Guru Meditation Tribute
+  * **[react-notification](https://github.com/pburtchaell/react-notification):** Snackbar style notifications
  
 ## Miscellaneous
 
