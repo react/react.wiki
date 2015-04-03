@@ -122,7 +122,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
 ## UI components
   
   * **[Khan Academy's component library](http://khan.github.io/react-components/)**
-  * **[Halogen](http://maadscript.com/halogen):** A collection of highly customizable loading spinner animations with React.
+  * **[Halogen](http://madscript.com/halogen):** A collection of highly customizable loading spinner animations with React.
   * **[react-bootstrap](https://github.com/stevoland/react-bootstrap):** Bootstrap 3 components built with React.
   * **[Topcoat UI Components](https://github.com/kjda/react-topui):** Topcoat UI Components built with react.
   * **[react-foundation-apps](https://github.com/akiran/react-foundation-apps):** Foundation Apps components built with React
