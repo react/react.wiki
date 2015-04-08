@@ -6,6 +6,7 @@
 * **[React tutorials and sample code for starter](https://github.com/yiminghe/learning-react)** Include some articles and sample code for starter.
 ## Open-Source Demos
 
+* **[React Demos](https://github.com/ruanyf/react-demos)** a collection of simple demos of React.js
 * **[TodoMVC](http://facebook.github.io/flux/docs/todo-list.html)**
 * **[Khan Academy question editor](https://github.com/khan/perseus)** (Browse their GitHub account for many more production apps!)
 * **[github-issue-viewer](https://github.com/jaredly/github-issues-viewer)**
