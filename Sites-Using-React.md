@@ -109,6 +109,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [WhatsApp](https://web.whatsapp.com/)
 * [Wired](http://www.wired.com)
 * [Yahoo](https://www.yahoo.com/)
+* [The Zebra](https://www.thezebra.com)
 * [Zendesk](http://www.zendesk.com/)
 * [Zvooq] (http://www.zvooq.ru)
 * [Taobao](http://www.taobao.com/)
