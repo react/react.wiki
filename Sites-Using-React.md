@@ -56,6 +56,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [mPATH](http://mpath.com)
 * [Musixmatch](https://www.musixmatch.com)
 * [Netflix](http://netflix.com/)
+* [Neighborly](http://neighborly.com/)
 * [NoRedInk](https://www.noredink.com/)
 * [Orobix](http://www.orobix.com)
 * [Oyster](https://review.oysterbooks.com)
