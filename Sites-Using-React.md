@@ -20,7 +20,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Deezer](http://deezer.com/)
 * [Distiller](http://distiller.io/)
 * [EMEX](https://energymarketexchange.com/)
-* [ENCODE: Encyclopedia of DNA Elements](https://www.encodeproject.org/) ([source code](https://github.com/ENCODE-DCC/encoded))
+* [ENCODE](https://www.encodeproject.org/) - Encyclopedia of DNA Elements ([source code](https://github.com/ENCODE-DCC/encoded))
 * [EveryDollar](http://everydollar.com/)
 * [EyeEm](https://www.eyeem.com/)
 * [Facebook](https://facebook.com/)
@@ -50,7 +50,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Layer](https://layer.com/)
 * [LeFigaro](http://www.lefigaro.fr/)
 * [LockedOn](http://www.lockedon.com/)
-* [Madrone Software & Analytcs](http://madroneco.com/)
+* [Madrone](http://madroneco.com/) - Software & Analytcs
 * [Maxwell Health](http://www.maxwellhealth.com)
 * [Minerva Project](http://www.minervaproject.com)
 * [mPATH](http://mpath.com)
@@ -71,7 +71,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Prism Skylabs](https://prism.com/)
 * [Quizlet](http://quizlet.com/)
 * [QuizUp](https://quizup.com/en)
-* [R7 Esportes - Automobilismo](http://esportes.r7.com/automobilismo/f1/2015/agenda)
+* [R7 Esportes](http://esportes.r7.com/automobilismo/f1/2015/agenda) - Automobilismo
 * [Rally Software](http://www.rallydev.com/)
 * [React.rocks](http://react.rocks)
 * [Recurly](http://recurly.com/)
@@ -96,7 +96,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Talk by Teambition](https://talk.ai)
 * [Taobao](http://www.taobao.com/)
 * [Teradek](http://core.teradek.com)
-* [New York Times, The](http://www.nytimes.com/)
+* [The New York Times](http://www.nytimes.com/)
 * [The Scribbler](http://scribbler.co)
 * [The Zebra](https://www.thezebra.com)
 * [Tilt](https://www.tilt.com)
@@ -125,11 +125,11 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Between for PC](http://between.us/pc/)
 * [Brackets Editor](https://brackets.io)
 * [Buildicus](http://buildicus.com) - A website builder with a concierge service. We build websites for people using our app. Front end completely built using React
-* [Clustter — News Aggregator](http://www.clustter.in)
-* ctlmngr - [Live](https://ctlmngr.herokuapp.com/), [Source](https://github.com/passy/ctlmngr)
+* [Clustter](http://www.clustter.in) - News Aggregator
+* [ctlmngr](https://ctlmngr.herokuapp.com/) ([source code](https://github.com/passy/ctlmngr))
 * [Diaporama Maker](https://github.com/gre/diaporama-maker)
 * MobileIron Insight ([Google Play](https://play.google.com/store/apps/details?id=com.mobileiron.insight&hl=en), [App Store](https://itunes.apple.com/us/app/mobileiron-insight/id890667964))
-* [Pixate — Mobile Interaction Design Tool](http://www.pixate.com)
+* [Pixate](http://www.pixate.com) — Mobile Interaction Design Tool
 * [Vivaldi Browser](http://www.vivaldi.com)
 
 ## Data Visualizations
@@ -137,7 +137,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [GemeinwohlAtlas](http://www.gemeinwohl.ch/atlas)
 * [Social Progress Index](http://www.socialprogressimperative.org/data/spi)
 * [Thumbtack Small Business Friendliness Survey](http://www.thumbtack.com/survey)
-* [Weltenbrand – Chronik des Ersten Weltkriegs](http://www.nzz.ch/international/weltkrieg/weltenbrand-chronik-des-ersten-weltkriegs-1.18331813)
+* [Weltenbrand](http://www.nzz.ch/international/weltkrieg/weltenbrand-chronik-des-ersten-weltkriegs-1.18331813) – Chronik des Ersten Weltkriegs
 
 ## Agencies/Consultancies using React
 * [BigBinary](http://bigbinary.com) - Ruby on Rails Consultancy, building their App frontend with React and react-rails. Also running a [free screencast series](http://videos.bigbinary.com/categories/react) on React.
