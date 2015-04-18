@@ -89,6 +89,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Rotaville Rota Software](https://rotaville.com/)
 * [rtbl](http://rtbl.co/)
 * [Rushmore](https://rushmore.fm)
+* [Salesforce](https://www.youtube.com/watch?v=xSGuffp0o6E)
 * [Sauspiel](https://www.sauspiel.de/)
 * [SberBank](http://www.sberbank.ru/)
 * [SellerCrowd](http://www.sellercrowd.com/)
