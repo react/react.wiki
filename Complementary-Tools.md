@@ -194,3 +194,4 @@ to help other developers find pre-built components.
   * **[react-stylist](https://github.com/yuanyan/react-stylist):** Easy styling with React components.
   * **[react-mask-mixin](https://github.com/borbit/react-mask-mixin):** Input mask for text input.
   * **[django-react](https://github.com/markfinger/django-react):** Server-side rendering of React components for django apps.
+  * **[react-engine](https://github.com/paypal/react-engine):** Composite render engine for isomorphic express apps to render both plain react views and react-router views.
