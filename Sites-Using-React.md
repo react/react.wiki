@@ -141,6 +141,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Clustter](http://www.clustter.in) - News Aggregator
 * [ctlmngr](https://ctlmngr.herokuapp.com/) ([source code](https://github.com/passy/ctlmngr))
 * [Diaporama Maker](https://github.com/gre/diaporama-maker)
+* [Kitematic](https://kitematic.com/)
 * MobileIron Insight ([Google Play](https://play.google.com/store/apps/details?id=com.mobileiron.insight&hl=en), [App Store](https://itunes.apple.com/us/app/mobileiron-insight/id890667964))
 * [Pixate](http://www.pixate.com) — Mobile Interaction Design Tool
 * [Vivaldi Browser](http://www.vivaldi.com)
