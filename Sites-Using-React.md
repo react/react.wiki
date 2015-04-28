@@ -1,5 +1,5 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit).
-* [Mogujie.Xiaodian](http://www.xiaodian.com)
+* [Mogujie.Xiaodian](http://www.xiaodian.com/pc/user/login)
 * [6rooms](http://m.v.6.cn)
 * [AddThis](http://www.addthis.com/)
 * [Aha!](http://www.aha.io/)
