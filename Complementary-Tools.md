@@ -196,3 +196,4 @@ to help other developers find pre-built components.
   * **[react-mask-mixin](https://github.com/borbit/react-mask-mixin):** Input mask for text input.
   * **[django-react](https://github.com/markfinger/django-react):** Server-side rendering of React components for django apps.
   * **[react-engine](https://github.com/paypal/react-engine):** Composite render engine for isomorphic express apps to render both plain react views and react-router views.
+  * **[react-mount](https://github.com/greenish/react-mount):** React goes web component. Use custom tags to place react components directly in html.
