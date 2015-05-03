@@ -11,11 +11,10 @@ If you want your project on this list, or think one of these projects should be 
 
 ### Editor Integration
 
-  * Many editors already include reasonable support for JSX (Vim, Emacs js2-mode).
   * **[sublime-react](https://github.com/reactjs/sublime-react):** Snippets and syntax highlighting for React.js / JSX
   * **[babel](https://github.com/babel/babel-sublime):** Snippets, syntax highlighting and optimized color schemes for Sublime Text
   * **[javascript-react.tmbundle](https://github.com/jjeising/javascript-react.tmbundle)** Syntax and build on save for Textmate
-  * **[web-mode.el](http://web-mode.org):** An autonomous emacs major mode that indents and highlights JSX
+  * **[web-mode.el](http://web-mode.org):** An autonomous emacs major mode that indents and highlights JSX.  No support for Automatic Semicolon Insertion.
   * **[Atom React.js Support](https://atom.io/packages/react)**
   * **[Brackets-jsxHint](https://github.com/globexdesigns/brackets-jsxhint)** Adds error detection for JSX to [Brackets](http://brackets.io) 
   * **[vim-jsx](https://github.com/mxw/vim-jsx):** Syntax highlighting and indenting for JSX
