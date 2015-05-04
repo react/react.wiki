@@ -49,7 +49,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[gore-gulp](https://github.com/goreutils/gore-gulp):** Gulp configuration framework for React projects.
 
 ## Full-stack starter kits
-  * **[este.js](github.com/steida/este):** The most complete React dev stack and starter kit for isomorphic and functional web apps
+  * **[este.js](https://github.com/steida/este):** The most complete React dev stack and starter kit for isomorphic and functional web apps
   * **[essential-react](https://github.com/pheuter/essential-react):** A minimal skeleton for building testable React apps using ES6
   * **[react-flux-coffeescript-browserify-gulp-demo](https://github.com/dqdinh/react-flux-coffeescript-browserify-gulp-demo):** React, Flux, Coffeescript, Browserify, Watchify, Gulp
   * **[react-reflux-boilerplate-with-webpack](https://github.com/iroy2000/react-reflux-boilerplate-with-webpack):** React Reflux Workflow Boilerplate -- React, Reflux, Gulp, Webpack, Stylus and CoffeeScript.
