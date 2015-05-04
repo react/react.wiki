@@ -49,6 +49,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[gore-gulp](https://github.com/goreutils/gore-gulp):** Gulp configuration framework for React projects.
 
 ## Full-stack starter kits
+  * **[este.js](github.com/steida/este):** The most complete React dev stack and starter kit for isomorphic and functional web apps
   * **[essential-react](https://github.com/pheuter/essential-react):** A minimal skeleton for building testable React apps using ES6
   * **[react-flux-coffeescript-browserify-gulp-demo](https://github.com/dqdinh/react-flux-coffeescript-browserify-gulp-demo):** React, Flux, Coffeescript, Browserify, Watchify, Gulp
   * **[react-reflux-boilerplate-with-webpack](https://github.com/iroy2000/react-reflux-boilerplate-with-webpack):** React Reflux Workflow Boilerplate -- React, Reflux, Gulp, Webpack, Stylus and CoffeeScript.
@@ -66,7 +67,6 @@ If you want your project on this list, or think one of these projects should be 
   * **[react-router-bootstrap-seed](https://github.com/okigan/react-router-bootstrap-seed):** Starter template with react-router, react-bootstrap and react-bootstrap-router (build with Gulp).
   * **[React Phonegap Starter](https://github.com/stample/gulp-browserify-react-phonegap-starter)**:
 Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
-  * **[Este.js](https://github.com/steida/este-todomvc)**: ES6 React Flux webpack gulp om-like isomorphic immutable k̶i̶t̶c̶h̶e̶n̶s̶i̶n̶k̶ t̶w̶e̶e̶t̶y̶b̶i̶r̶d̶s̶ TodoMVC example.
   * **[generator-react-gulp-browserify](https://github.com/randylien/generator-react-gulp-browserify)** [Yeoman](http://yeoman.io/) generator for React, Gulp, Browserify and Twitter Bootstrap Sass official.
   * **[generator-react-boilerplate](https://github.com/mitchbox/generator-react-boilerplate)** [Yeoman](http://yeoman.io/) generator for React, Gulp, Browserify, Bootstrap and Fluxxor.
   * **[react-starterify](https://github.com/Granze/react-starterify):** React JS application skeleton using Browserify and other awesome tools 
