@@ -1,5 +1,4 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit).
-* [Mogujie.Xiaodian](http://www.xiaodian.com/pc/user/login)
 * [6rooms](http://m.v.6.cn)
 * [AddThis](http://www.addthis.com/)
 * [Aha!](http://www.aha.io/)
@@ -62,6 +61,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Maxwell Health](http://www.maxwellhealth.com)
 * [Minerva Project](http://www.minervaproject.com)
 * [mPATH](http://mpath.com)
+* [Mogujie.Xiaodian](http://www.xiaodian.com/pc/user/login)
 * [Musixmatch](https://www.musixmatch.com)
 * [Netflix](http://netflix.com/)
 * [Neighborly](http://neighborly.com/)
