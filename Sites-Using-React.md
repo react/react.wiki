@@ -29,6 +29,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Facebook](https://facebook.com/)
 * [Factlink](https://factlink.com/)
 * [FaithStreet](http://www.faithstreet.com)
+* [FeedHop](http://feedhop.io/)
 * [FiftyThree/Mix](https://mix.fiftythree.com)
 * [FINN](http://www.finn.no/)
 * [Flexport](https://www.flexport.com)
