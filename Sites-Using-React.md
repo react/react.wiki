@@ -42,6 +42,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [GLSL.io](https://glsl.io/)
 * [Guidebook](http://guidebook.com/ "Guidebook (in 2015 version of their CMS)")
 * [HackerOne](https://hackerone.com/)
+* [Hexlet](https://hexlet.io/)
 * [HipChat](https://www.hipchat.com/)
 * [Html2CoffeeReact](http://html2coffee-react.domachine.de)
 * [ICX](https://i.cx/)
