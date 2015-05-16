@@ -117,6 +117,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Fluxy](https://github.com/jmreidy/fluxy):** An implementation of Facebook's Flux architecture.
   * **[NuclearJS](https://github.com/optimizely/nuclear-js):** Immutable, reactive Flux architecture. UI Agnostic.
   * **[Alt](http://alt.js.org/):** Pure vanilla flux made isomorphic and without the boilerplate.
+  * **[reactX](https://github.com/timnew/reactx):** `ReactX` provides `PropertyBinder` also make it easier to bind `store`/`state source` to component. Besides `ReactX` also add immutable state, PureRender Component, React-Router integration, MixIn(with good parts only) to React in ES6 syntax.
 
 ## Data fetching
 
@@ -200,3 +201,4 @@ to help other developers find pre-built components.
   * **[django-react](https://github.com/markfinger/django-react):** Server-side rendering of React components for django apps.
   * **[react-engine](https://github.com/paypal/react-engine):** Composite render engine for isomorphic express apps to render both plain react views and react-router views.
   * **[react-mount](https://github.com/greenish/react-mount):** React goes web component. Use custom tags to place react components directly in html.
+  * **[reactX](https://github.com/timnew/reactx):** `ReactX` add missing features to React in ES6 class syntax: Immutable.js state, PureRender Component, React-Router integration, MixIn(with good parts only). `PropertyBinder` also make it easier to bind `store`/`state source` to component.
