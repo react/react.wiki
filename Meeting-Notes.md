@@ -1,6 +1,3 @@
-- [[2015-03-20]]
-- [[2015-03-27]]
-- [[2015-04-03]]
-- [[2015-04-10]]
-- [[2015-04-17]]
-- [[2015-04-24]]
+Meeting notes are available on our discussion forum:
+
+https://discuss.reactjs.org/c/meeting-notes
