@@ -38,6 +38,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Flipboard](https://flipboard.com)
 * [Flipkart](https://www.flipkart.com/)
 * [GetStack](http://getstack.io/)
+* [GeekHub](http://geekhub.ru/)
 * [GitHub](http://github.com) - Issue viewer
 * [Glip Mobile](https://glip.com/)
 * [GLSL.io](https://glsl.io/)
