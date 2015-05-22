@@ -148,7 +148,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Clustter](http://www.clustter.in) - News Aggregator
 * [ctlmngr](https://ctlmngr.herokuapp.com/) ([source code](https://github.com/passy/ctlmngr))
 * [Diaporama Maker](https://github.com/gre/diaporama-maker)
-* [Firefox Hellow - Mozilla](https://blog.mozilla.org/standard8/2015/02/09/firefox-hello-desktop-behind-the-scenes-flux-and-react/)
+* [Firefox Hello - Mozilla](https://blog.mozilla.org/standard8/2015/02/09/firefox-hello-desktop-behind-the-scenes-flux-and-react/)
 * [Kitematic](https://kitematic.com/)
 * MobileIron Insight ([Google Play](https://play.google.com/store/apps/details?id=com.mobileiron.insight&hl=en), [App Store](https://itunes.apple.com/us/app/mobileiron-insight/id890667964))
 * [Pixate](http://www.pixate.com) — Mobile Interaction Design Tool
