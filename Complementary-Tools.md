@@ -205,3 +205,4 @@ to help other developers find pre-built components.
   * **[react-engine](https://github.com/paypal/react-engine):** Composite render engine for isomorphic express apps to render both plain react views and react-router views.
   * **[react-mount](https://github.com/greenish/react-mount):** React goes web component. Use custom tags to place react components directly in html.
   * **[reactX](https://github.com/timnew/reactx):** `ReactX` add missing features to React in ES6 class syntax: Immutable.js state, PureRender Component, React-Router integration, MixIn(with good parts only). `PropertyBinder` also make it easier to bind `store`/`state source` to component.
+  * **[reactjs-server](https://github.com/DGolubets/reactjs-server):** Renders React components on a server with Nashorn in JVM (Scala)
