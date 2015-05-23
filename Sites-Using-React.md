@@ -110,6 +110,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Squarespace](http://www.squarespace.com/)
 * [Stampsy](http://stampsy.com/)
 * [Storehouse](https://www.storehouse.co/)
+* [Storenvy](https://www.storenvy.com/)
 * [Swipely](https://www.swipely.com/)
 * [Syncano](http://www.syncano.com/)
 * [Talk by Teambition](https://talk.ai)
