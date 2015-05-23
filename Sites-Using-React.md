@@ -168,6 +168,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Formidable Labs](http://formidablelabs.com) - Building applications in React for Fortune 5 companies and startups alike. Also contributing to React OSS with [Radium](https://github.com/FormidableLabs/radium) and [Biff](https://github.com/FormidableLabs/biff)
 * [Red Badger](http://red-badger.com) - Currently building three £1m-£2m websites for clients using React, including the worlds largest online grocery store.
 * [Revelry Labs](http://revelry.co/) - Building web applications in React for clients ranging from startups to large publicly traded companies 
+* [Rocket Department](http://rocketdept.com) - IoT startup that helps other companies launch their ideas by providing prototyping services in hardware, web and design.
 * [SantiagoLab](http://www.santiagolab.cl) - Building applications in React for Chilean Companies and International Startups alike.
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
 * [Skookum](https://www.skookum.com/)
