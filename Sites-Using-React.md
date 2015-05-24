@@ -135,6 +135,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Verbling](https://www.verbling.com/)
 * [Versal](https://versal.com/)
 * [Vida Digital](https://vidadigital.com.mx/)
+* [Vimla](https://vimla.se)
 * [Wagon](http://www.wagonhq.com/)
 * [WhatsApp](https://web.whatsapp.com/)
 * [Wired](http://www.wired.com)
