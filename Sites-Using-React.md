@@ -71,7 +71,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Musixmatch](https://www.musixmatch.com)
 * [Netflix](http://netflix.com/)
 * [Neighborly](http://neighborly.com/)
-* [Next](http://www.wearenext.co.za/)
 * [NoRedInk](https://www.noredink.com/)
 * [NPM Click](http://www.npm.click/)
 * [Orobix](http://www.orobix.com)
