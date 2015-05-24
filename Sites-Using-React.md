@@ -70,6 +70,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Musixmatch](https://www.musixmatch.com)
 * [Netflix](http://netflix.com/)
 * [Neighborly](http://neighborly.com/)
+* [Next](http://www.wearenext.co.za/)
 * [NoRedInk](https://www.noredink.com/)
 * [Orobix](http://www.orobix.com)
 * [Oyster](https://review.oysterbooks.com)
