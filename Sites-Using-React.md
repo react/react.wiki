@@ -116,7 +116,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Swipely](https://www.swipely.com/)
 * [Syncano](http://www.syncano.com/)
 * [Talk by Teambition](https://talk.ai)
-* [Taobao](http://www.taobao.com/)
+* [Taobao淘宝网](http://www.taobao.com/)
 * [Teradek](http://core.teradek.com)
 * [The New York Times](http://www.nytimes.com/)
 * [The Scribbler](http://scribbler.co)
