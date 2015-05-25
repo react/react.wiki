@@ -137,6 +137,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Versal](https://versal.com/)
 * [Vida Digital](https://vidadigital.com.mx/)
 * [Vimla](https://vimla.se)
+* [VuHaus](http://www.vuhaus.com/)
 * [Wagon](http://www.wagonhq.com/)
 * [WhatsApp](https://web.whatsapp.com/)
 * [Wired](http://www.wired.com)
@@ -160,6 +161,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Piggybank](http://getpiggybank.com) — Chores and Allowance reimagined.
 * [Pixate](http://www.pixate.com) — Mobile Interaction Design Tool
 * [Vivaldi Browser](http://www.vivaldi.com)
+* VuHaus ([Google Play](https://play.google.com/store/apps/details?id=com.vuhaus.mobile&hl=en), [App Store](https://itunes.apple.com/us/app/vuhaus-come-in.-see-the-music./id984534957?mt=8))
 
 ## Data Visualizations
 
@@ -170,6 +172,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 
 ## Agencies/Consultancies using React
 * [BigBinary](http://bigbinary.com) - Ruby on Rails Consultancy, building their App frontend with React and react-rails. Also running a [free screencast series](http://videos.bigbinary.com/categories/react) on React.
+* [Bletchley Park](http://bletchley.co/) – Design and Engineering
 * [ButterCloud](http://buttercloud.com) - Building both home grown and client projects using React via ClojureScript.
 * [Formidable Labs](http://formidablelabs.com) - Building applications in React for Fortune 5 companies and startups alike. Also contributing to React OSS with [Radium](https://github.com/FormidableLabs/radium) and [Biff](https://github.com/FormidableLabs/biff)
 * [Object Partners](https://www.objectpartners.com) - Full stack consultancy. We provide [ReactJS Training](https://objectpartners.com/training/reactjsworkshop). Sponsor of [React Chicago](http://www.meetup.com/React-Chicago). Offices in Minneapolis, Omaha & Chicago.
