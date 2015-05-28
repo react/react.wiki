@@ -90,6 +90,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Prism Skylabs](https://prism.com/)
 * [Quizlet](http://quizlet.com/)
 * [QuizUp](https://quizup.com/en)
+* [QianMi千米网] (http://www.qianmi.com)
 * [R7 Esportes](http://esportes.r7.com/automobilismo/f1/2015/agenda) - Automobilismo
 * [Rally Software](http://www.rallydev.com/)
 * [React.rocks](http://react.rocks)
@@ -146,7 +147,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Yahoo](https://www.yahoo.com/)
 * [Zendesk](http://www.zendesk.com/)
 * [Zvooq] (http://www.zvooq.ru)
-* [QianMi千米网] (http://www.qianmi.com)
 
 ## Apps
 
