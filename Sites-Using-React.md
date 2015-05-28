@@ -146,6 +146,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Yahoo](https://www.yahoo.com/)
 * [Zendesk](http://www.zendesk.com/)
 * [Zvooq] (http://www.zvooq.ru)
+* [千米网] (http://www.qianmi.com)
 
 ## Apps
 
