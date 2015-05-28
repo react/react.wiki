@@ -107,7 +107,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [rtbl](http://rtbl.co/)
 * [Salesforce](https://www.youtube.com/watch?v=xSGuffp0o6E)
 * [Sauspiel](https://www.sauspiel.de/)
-* [SberBank](http://www.sberbank.ru/)
 * [SellerCrowd](http://www.sellercrowd.com/)
 * [Sift Science](https://siftscience.com/)
 * [SmugMug](http://www.smugmug.com/)
