@@ -134,6 +134,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   
   * **[Amaze UI React](https://github.com/amazeui/amazeui-react) (in Chinese):** [Amaze UI](https://github.com/allmobilize/amazeui) components built with React.
   * **[Khan Academy's component library](http://khan.github.io/react-components/)**
+  * **[Elemental UI](http://elemental-ui.com):** A UI toolkit for React websites and apps, themeable and composed of individually packaged components
   * **[Halogen](http://madscript.com/halogen):** A collection of highly customizable loading spinner animations with React.
   * **[react-bootstrap](https://github.com/stevoland/react-bootstrap):** Bootstrap 3 components built with React.
   * **[Topcoat UI Components](https://github.com/kjda/react-topui):** Topcoat UI Components built with react.
