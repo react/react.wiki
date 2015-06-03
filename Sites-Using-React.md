@@ -188,4 +188,4 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [SantiagoLab](http://www.santiagolab.cl) - Building applications in React for Chilean Companies and International Startups alike.
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
 * [Skookum](https://www.skookum.com/)
-* [ADN](https://adn.agency/) - ADN Studio — responsive digital products development and support
+* [ADN Studio](https://adn.agency/) — responsive digital products development and support
