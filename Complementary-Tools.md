@@ -48,6 +48,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[jsx-typescript](https://github.com/fdecampredon/jsx-typescript):** A [TypeScript](http://www.typescriptlang.org/) fork with jsx support.
   * **[react-grails-asset-pipeline](https://github.com/peh/react-grails-asset-pipeline):** Assets for react and precompilation of jsx files in [Grails](http://grails.org/).
   * **[gore-gulp](https://github.com/goreutils/gore-gulp):** Gulp configuration framework for React projects.
+  * **[jsxtyper](https://github.com/fuselabs/jsxtyper):** Generates TypeScript interfaces from .jsx files.
 
 ## Full-stack starter kits
   * **[este.js](https://github.com/steida/este):** The most complete React dev stack and starter kit for isomorphic and functional web apps
