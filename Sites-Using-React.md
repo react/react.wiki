@@ -22,6 +22,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [CloudFlare](http://www.cloudflare.com/)
 * [CMN.com](http://www.cmn.com/)
 * [Codecademy](http://www.codecademy.com/)
+* [Craftsy](http://www.craftsy.com/)
 * [CustomInk](http://www.customink.com/)
 * [Dailymatons.com](http://www.dailymatons.com/)
 * [Debitoor Studio for Accountants](https://studio.debitoor.com/)
