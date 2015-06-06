@@ -1,6 +1,4 @@
-* 4Agile
-  * [[Processo]]
-  * [[[Examples]]]
+* [[[Examples]]]
   * [[Complementary Tools]]
   * [[Articles and Videos]]
   * [[Troubleshooting]]
