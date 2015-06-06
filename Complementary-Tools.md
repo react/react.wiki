@@ -19,6 +19,8 @@ If you want your project on this list, or think one of these projects should be 
   * **[Brackets-jsxHint](https://github.com/globexdesigns/brackets-jsxhint)** Adds error detection for JSX to [Brackets](http://brackets.io) 
   * **[vim-jsx](https://github.com/mxw/vim-jsx):** Syntax highlighting and indenting for JSX
   * **[JetBRAINS WebStorm](http://www.jetbrains.com/webstorm/):** Syntax highlighting, code completion, error detection for JSX
+  * **[JetBrains IDE Live Templates](https://github.com/Minwe/jetbrains-react):** React live templates for JetBrains editors (e.g. WebStorm, PHPStorm, etc.)
+
 
 ### Build Tools
   * **[react-ui-builder](https://www.npmjs.com/package/react-ui-builder):** This tool is a visual builder of React JS components for your web application. Then you can generate a source code of new component from the combination. The source code of newly created component can be edited right in the builder or in your favorite IDE it doesn't matter for builder, the source code will be automatically compiled and reloaded in builder's pages.
