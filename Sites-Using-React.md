@@ -24,7 +24,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [CMN.com](http://www.cmn.com/)
 * [Codecademy](http://www.codecademy.com/)
 * [Craftsy](http://www.craftsy.com/)
-* [China Telecom Cloud](http://www.ctyun.cn/)
+* [China Telecom Cloud](http://www.ctyun.cn/buy/cloud)
 * [CustomInk](http://www.customink.com/)
 * [Dailymatons.com](http://www.dailymatons.com/)
 * [Debitoor Studio for Accountants](https://studio.debitoor.com/)
