@@ -182,7 +182,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-swipe-views](https://github.com/damusnet/react-swipe-views):** React Swipe Views
   * **[react-spreadsheet](https://github.com/felixrieseberg/React-Spreadsheet-Component):** React Spreadsheets / Editable tables with Excel-Style keyboard input and navigation
   * **[react-dropzone](https://github.com/felixrieseberg/React-Dropzone):** React Dropzone for File-Uploads
-  * **[react-twitter-typeahead](https://github.com/erikschlegel/React-Twitter-Typeahead):** React Autosuggestion component, powered by Twitter's Typeahead.js
+  * **[react-twitter-typeahead](https://github.com/erikschlegel/React-Twitter-Typeahead):** React auto-suggestion component
 
 ## Miscellaneous
   * **[react-bacon](https://github.com/jamesmacaulay/react-bacon):** provides a mixin for using [Bacon.js](https://github.com/baconjs/bacon.js) with React components.
