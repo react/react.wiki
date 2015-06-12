@@ -138,6 +138,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Traitify Developer Portal](http://developer.traitify.com/)
 * [Trunk Club](https://www.trunkclub.com/)
 * [TvTag](http://tvtag.com/)
+* [Twitter - Fabric](https://get.fabric.io)
 * [Uber] (http://uber.com) - Web App, Support, Clients, 15+ internal apps
 * [Uniregistry] (http://uniregistry.com)
 * [University of Cincinnati] (http://www.uc.edu/catalyst)
