@@ -187,6 +187,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Bletchley Park](http://bletchley.co/) – Design and Engineering
 * [ButterCloud](http://buttercloud.com) - Building both home grown and client projects using React via ClojureScript.
 * [Formidable Labs](http://formidablelabs.com) - Building applications in React for Fortune 5 companies and startups alike. Also contributing to React OSS with [Radium](https://github.com/FormidableLabs/radium) and [Biff](https://github.com/FormidableLabs/biff)
+* [iSeatz](http://iseatz.com) - Building booking engines for Fortune 100 companies.
 * [Object Partners](https://www.objectpartners.com) - Full stack consultancy. We provide [ReactJS Training](https://objectpartners.com/training/reactjsworkshop). Sponsor of [React Chicago](http://www.meetup.com/React-Chicago). Offices in Minneapolis, Omaha & Chicago.
 * [Red Badger](http://red-badger.com) - Currently building three £1m-£2m websites for clients using React, including the worlds largest online grocery store.
 * [Revelry Labs](http://revelry.co/) - Building web applications in React for clients ranging from startups to large publicly traded companies 
