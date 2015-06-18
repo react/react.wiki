@@ -53,6 +53,9 @@ If you want your project on this list, or think one of these projects should be 
   * **[jsxtyper](https://github.com/fuselabs/jsxtyper):** Generates TypeScript interfaces from .jsx files.
   * **[webpack](https://github.com/webpack/webpack):** Packs CommonJs/AMD modules for the browser. Allows to split your codebase into multiple bundles, which can be loaded on demand. Support loaders to preprocess files, i.e. json, jade, coffee, css, less, ... and your custom stuff.
 
+## Basic Starter Kits (client-side only)
+  * **[React Static Boilerplate](https://github.com/koistya/react-static-boilerplate):** Static site generator based on React.js, Gulp/Webpack, React Hot Loader, Babel, postCSS/cssnext. Best suited for deploying React.js site to GitHub Pages or Amazon S3.
+
 ## Full-stack Starter Kits
   * **[este.js](https://github.com/steida/este):** The most complete React dev stack and starter kit for isomorphic and functional web apps
   * **[essential-react](https://github.com/pheuter/essential-react):** A minimal skeleton for building testable React apps using ES6
