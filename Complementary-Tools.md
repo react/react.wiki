@@ -7,7 +7,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[React Developer Tools](https://github.com/facebook/react-devtools):** a [Chrome extension](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) that allows you to inspect the React component hierarchy in the Chrome Developer Tools.
   * **[Pretty Diff](http://prettydiff.com):** a beautifier that supports JSX and can auto-detect it apart from JavaScript. It provides some minimal level of scope analysis by generating a colorful HTML result to identify variables against the scope where they are declared.
 
-## JSX integrations
+## JSX Integrations
 
 ### Editor Integration
 
@@ -53,7 +53,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[jsxtyper](https://github.com/fuselabs/jsxtyper):** Generates TypeScript interfaces from .jsx files.
   * **[webpack](https://github.com/webpack/webpack):** Packs CommonJs/AMD modules for the browser. Allows to split your codebase into multiple bundles, which can be loaded on demand. Support loaders to preprocess files, i.e. json, jade, coffee, css, less, ... and your custom stuff.
 
-## Full-stack starter kits
+## Full-stack Starter Kits
   * **[este.js](https://github.com/steida/este):** The most complete React dev stack and starter kit for isomorphic and functional web apps
   * **[essential-react](https://github.com/pheuter/essential-react):** A minimal skeleton for building testable React apps using ES6
   * **[react-flux-coffeescript-browserify-gulp-demo](https://github.com/dqdinh/react-flux-coffeescript-browserify-gulp-demo):** React, Flux, Coffeescript, Browserify, Watchify, Gulp
@@ -100,7 +100,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-router-component](https://github.com/andreypopp/react-router-component)** Declarative routing.
 
 
-## Model management
+## Model Management
 
   * **[react.backbone](https://github.com/usepropeller/react.backbone):** A suite of [Backbone](http://backbonejs.org)-related mixins for [ReactJS](http://facebook.github.io/react/) to provide seamless integration.
   * **[backbone-react-component](https://github.com/magalhas/backbone-react-component):** Use multiple [Backbone](http://backbonejs.org) models and collections with React components both on the client and server sides.
@@ -126,14 +126,14 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Alt](http://alt.js.org/):** Pure vanilla flux made isomorphic and without the boilerplate.
   * **[reactX](https://github.com/timnew/reactx):** `ReactX` provides `PropertyBinder` also make it easier to bind `store`/`state source` to component. Besides `ReactX` also add immutable state, PureRender Component, React-Router integration, MixIn(with good parts only) to React in ES6 syntax.
 
-## Data fetching
+## Data Fetching
 
   * **[superagent](https://visionmedia.github.io/superagent/):** A lightweight "isomorphic" library for AJAX requests.
   * **[reqwest](https://github.com/ded/reqwest):** AJAX all over again. Includes support for xmlHttpRequest, JSONP, CORS, and CommonJS Promises A. Browser support stretches back to IE6.
   * **[react-ajax](https://github.com/yuanyan/react-ajax):** Ajax Request Component for React.
   * **[axios](https://github.com/mzabriskie/axios):** Promise based HTTP client for the browser and node.js.
 
-## UI components
+## UI Components
   
   * **[Amaze UI React](https://github.com/amazeui/amazeui-react) (in Chinese):** [Amaze UI](https://github.com/allmobilize/amazeui) components built with React.
   * **[Khan Academy's component library](http://khan.github.io/react-components/)**
