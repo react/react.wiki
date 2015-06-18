@@ -11,7 +11,7 @@ If you want your project on this list, or think one of these projects should be 
 
 ### Editor Integration
 
-  * **[sublime-react](https://github.com/reactjs/sublime-react):** Snippets for React.js / JSX
+  * **[sublime-react](https://github.com/reactjs/sublime-react):** Snippets for React.js / JSX - DEPRECATED in favor of babel/babel-sublime
   * **[babel](https://github.com/babel/babel-sublime):** Snippets, syntax highlighting and optimized color schemes for Sublime Text
   * **[javascript-react.tmbundle](https://github.com/jjeising/javascript-react.tmbundle)** Syntax and build on save for Textmate
   * **[web-mode.el](http://web-mode.org):** An autonomous emacs major mode that indents and highlights JSX.  No support for Automatic Semicolon Insertion.
