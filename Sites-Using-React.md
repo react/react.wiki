@@ -67,6 +67,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [KISSmetrics](http://www.kissmetrics.com)
 * [Klarna](http://www.klarna.com)
 * [Kupibilet](https://www.kupibilet.ru/)
+* [Laurel & Wolf](https://www.laurelandwolf.com/)
 * [Layer](https://layer.com/)
 * [LeFigaro](http://www.lefigaro.fr/)
 * [LockedOn](http://www.lockedon.com/)
