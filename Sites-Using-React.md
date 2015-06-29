@@ -18,6 +18,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [BoomTown](http://www.boomtownroi.com/)
 * [Brigade](https://www.brigade.com/)
 * [C5/mail](https://www.c5mail.com/)
+* [Canopy](https://www.canopytax.com/)
 * [Capital One/LevelMoney](https://www.levelmoney.com)
 * [Century 21 Asten](http://www.astenonline.com/)
 * [Chegg](http://www.chegg.com/)
