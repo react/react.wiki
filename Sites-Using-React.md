@@ -58,7 +58,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [HipChat](https://www.hipchat.com/)
 * [Hoodoko](http://hoodoko.com/)
 * [Html2CoffeeReact](http://html2coffee-react.domachine.de)
-* [i-D Cover Archive 1980 to 2015](http://covers.i-d.co)
 * [ICX](https://i.cx/)
 * [Imgur](http://imgur.com/)
 * [Instagram](http://instagram.com/)
