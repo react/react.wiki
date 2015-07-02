@@ -61,6 +61,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Html2CoffeeReact](http://html2coffee-react.domachine.de)
 * [i-D Cover Archive 1980 to 2015](http://covers.i-d.co)
 * [ICX](https://i.cx/)
+* [Igniter by Mixpo](http://igniter.co)
 * [Imgur](http://imgur.com/)
 * [Instagram](http://instagram.com/)
 * [Instructure](http://instructure.com)
