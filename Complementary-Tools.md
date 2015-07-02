@@ -220,3 +220,6 @@ to help other developers find pre-built components.
   * **[reactX](https://github.com/timnew/reactx):** `ReactX` add missing features to React in ES6 class syntax: Immutable.js state, PureRender Component, React-Router integration, MixIn(with good parts only). `PropertyBinder` also make it easier to bind `store`/`state source` to component.
   * **[reactjs-server](https://github.com/DGolubets/reactjs-server):** Renders React components on a server with Nashorn in JVM (Scala)
   * **[react-render-visualizer](https://github.com/redsunsoft/react-render-visualizer):** A visual way to see what is (re)rendering and why.
+  * **[Haskell Websockets React Game of Score](https://www.fpcomplete.com/user/dschalk/Websockets%20Game%20of%20Score):** React with a Haskell websockets server.
+
+
