@@ -119,6 +119,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Ancient Oak](http://github.com/brainshave/ancient-oak):** Immutable data structures library in plain JavaScript.
   * **[Baobab](https://github.com/Yomguithereal/baobab):** Persistent data tree supporting cursors.
   * **[mori](https://github.com/swannodette/mori):** Immutable data structures from Clojure ported to JavaScript.
+  * **[Coils](https://github.com/zubairq/coils):** React/SQL full stack realtime framework in Clojure
   * **[Immutable](https://github.com/facebook/immutable-js):** Immutable data structures designed to be more JavaScript-y than Mori
   * **[Morearty.js](https://github.com/Tvaroh/moreartyjs):** Features similar to Om but for plain ol' Javascript. Built on Immutable.
   * **[FFlux](https://github.com/Kureev/fflux):** Flux-based architecture library with immutable data support
