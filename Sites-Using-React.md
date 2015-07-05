@@ -91,6 +91,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Orobix](http://www.orobix.com)
 * [Oyster](https://review.oysterbooks.com)
 * [PaddleGuru](https://paddleguru.com/)
+* [Pairyo](http://pairyo.com/)
 * [Palo Alto Software](https://paloalto.com/)
 * [Patience](http://www.patience.io/)
 * [Peach](https://joinpeach.com)
