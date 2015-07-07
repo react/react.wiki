@@ -110,6 +110,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
 
   * **[react.backbone](https://github.com/usepropeller/react.backbone):** A suite of [Backbone](http://backbonejs.org)-related mixins for [ReactJS](http://facebook.github.io/react/) to provide seamless integration.
   * **[backbone-react-component](https://github.com/magalhas/backbone-react-component):** Use multiple [Backbone](http://backbonejs.org) models and collections with React components both on the client and server sides.
+  * **[react-backbone.glue](https://github.com/Volicon/react-backbone.glue):** Use React component in place of any View, use any existing Views from React components, use existing models instead of React components state. Pass models and collections as components props and update UI on changes.
   * **[flux-stores](https://github.com/ksnabb/flux-stores):** Models and Collections for data storage. Inspired by Backbone Models and Collections.
   * **[cortex](https://github.com/mquan/cortex/):** A JavaScript library for centrally managing data with React.
   * **[caplet](https://github.com/mojo-js/caplet.js/):** A client/server-side model library.
@@ -223,4 +224,3 @@ to help other developers find pre-built components.
   * **[react-render-visualizer](https://github.com/redsunsoft/react-render-visualizer):** A visual way to see what is (re)rendering and why.
   * **[Haskell Websockets React Game of Score](https://www.fpcomplete.com/user/dschalk/Websockets%20Game%20of%20Score):** React with a Haskell websockets server.
   * **[ReactCSS](http://reactcss.com/):** The way CSS in React should be
-
