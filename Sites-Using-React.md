@@ -1,5 +1,5 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit).
-* [51VISA](http://wx.51visa.com)
+* [51VISA优签网](http://wx.51visa.com)
 * [6rooms](http://m.v.6.cn)
 * [Adazzle](http://www.adazzle.com/)
 * [AddThis](http://www.addthis.com/)
