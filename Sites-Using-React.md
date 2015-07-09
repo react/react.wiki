@@ -194,6 +194,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Weltenbrand](http://www.nzz.ch/international/weltkrieg/weltenbrand-chronik-des-ersten-weltkriegs-1.18331813) – Chronik des Ersten Weltkriegs
 
 ## Agencies/Consultancies using React
+* [Infinite Networks](https://www.infinite.net.au) — Building scalable global apps using React including using it ourselves for our own client portal
 * [BigBinary](http://bigbinary.com) - Ruby on Rails Consultancy, building their App frontend with React and react-rails. Also running a [free screencast series](http://videos.bigbinary.com/categories/react) on React.
 * [Bletchley Park](http://bletchley.co/) – Design and Engineering
 * [ButterCloud](http://buttercloud.com) - Building both home grown and client projects using React via ClojureScript.
