@@ -5,6 +5,7 @@
 * **[React Starter Kit](http://www.reactstarterkit.com/)** A skeleton project for building isomorphic web applications on top of React, Flux, Express.js (for SSR), Gulp, Webpack (see [source code](https://github.com/kriasoft/react-starter-kit), [demo](http://demo.reactstarterkit.com/))
 * **[React server rendering example](https://github.com/mhart/react-server-example)** Demonstrates how to use React's server rendering capabilities.
 * **[React tutorials and sample code for starter](https://github.com/yiminghe/learning-react)** Include some articles and sample code for starter.
+* **[Thinking in React using ES2015](https://github.com/Ositoozy/react-example-es2015)** Include the thinking in React example using latest technologies so late beginners can use ECMAScript 2015 by example.
 ## Open-Source Demos
 
 * **[React Demos](https://github.com/ruanyf/react-demos)** a collection of simple demos of React.js
