@@ -53,6 +53,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Flipkart](https://www.flipkart.com/)
 * [GetStack](http://getstack.io/)
 * [GeekHub](http://geekhub.ru/)
+* [Gild](http://www.gild.com)
 * [Glip Mobile](https://glip.com/)
 * [GLSL.io](https://glsl.io/)
 * [Guidebook](http://guidebook.com/ "Guidebook (in 2015 version of their CMS)")
