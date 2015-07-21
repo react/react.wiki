@@ -92,7 +92,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[sails-generator-reactjs](https://github.com/erikschlegel/sails-generate-reactjs)** A SailsJS generator for bootstrapping a modern web stack app using ReactJS, Bootstrap 3, Mocha/ESLint as the testing framework, minification/unification, less, Babel and Browserify.
   * **[electron-react-boilerplate](https://github.com/chentsulin/electron-react-boilerplate)** A React + Flux Electron application boilerplate based on React, Flux, React Router, Webpack, React Hot Loader 
   * **[Coils](https://github.com/zubairq/coils):** React/SQL full stack realtime framework in Clojure
-
+  * **[isomorphic-flux-react-react-router](https://github.com/jahrlin/isomorphic-flux-react-react-router):** A clean, unbloated starter template without any unnecessary complexity for isomorphic web apps using React, Flux, react-router. Uses gulp and webpack for builds, jest for testing and SASS for CSS preprocessing.
 ## Routing
 
   * **[director](https://github.com/flatiron/director):** (For an example see [TodoMVC](https://github.com/tastejs/todomvc/blob/gh-pages/examples/react/js/app.jsx#L29)).
