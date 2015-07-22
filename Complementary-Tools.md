@@ -95,6 +95,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[isomorphic-flux-react-react-router](https://github.com/jahrlin/isomorphic-flux-react-react-router):** A clean, unbloated starter template without any unnecessary complexity for isomorphic web apps using React, Flux, react-router. Uses gulp and webpack for builds, jest for testing and SASS for CSS preprocessing.
 ## Routing
 
+  * **[component-router](https://github.com/in-flux/component-router):** Flux-based routing solution for components
   * **[director](https://github.com/flatiron/director):** (For an example see [TodoMVC](https://github.com/tastejs/todomvc/blob/gh-pages/examples/react/js/app.jsx#L29)).
   * **[Backbone](http://backbonejs.org/):** (For an example see [github-issues-viewer](https://github.com/jaredly/github-issues-viewer)).
   * **[react-router](https://github.com/rackt/react-router)**
