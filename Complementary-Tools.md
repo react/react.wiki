@@ -57,6 +57,8 @@ If you want your project on this list, or think one of these projects should be 
   * **[React Static Boilerplate](https://github.com/koistya/react-static-boilerplate):** Static site generator based on React.js, Gulp/Webpack, React Hot Loader, Babel, postCSS/cssnext. Best suited for deploying React.js site to GitHub Pages or Amazon S3.
 
 ## Full-stack Starter Kits
+  * **[exnext-quickstart](https://github.com/nkbt/esnext-quickstart):** Compilation, testing, code validation (ESLint) and hot reloading
+  * **[react-component-template](https://github.com/nkbt/react-component-template):** Base for npm-publisheable standalone React Components with tests, ES6 coverage
   * **[Base](https://github.com/adeperio/base):** An open-source, security focused, web application starter kit.
 Built with ReactJS, Flux, Express, and Postgres.
   * **[este.js](https://github.com/steida/este):** The most complete React dev stack and starter kit for isomorphic and functional web apps
