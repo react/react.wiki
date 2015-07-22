@@ -116,6 +116,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [QuizUp](https://quizup.com/en)
 * [QianMi千米网] (http://www.qianmi.com)
 * [R7 Esportes](http://esportes.r7.com/automobilismo/f1/2015/agenda) - Automobilismo
+* [Rackspace Cloud Control Panel](https://mycloud.rackspace.com/)
 * [Rally Software](http://www.rallydev.com/)
 * [React.rocks](http://react.rocks)
 * [Recurly](http://recurly.com/)
