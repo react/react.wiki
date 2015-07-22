@@ -200,6 +200,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Weltenbrand](http://www.nzz.ch/international/weltkrieg/weltenbrand-chronik-des-ersten-weltkriegs-1.18331813) – Chronik des Ersten Weltkriegs
 
 ## Agencies/Consultancies using React
+* [ADN Studio](https://adn.agency/) — Responsive digital products development and support
 * [BigBinary](http://bigbinary.com) - Ruby on Rails Consultancy, building their App frontend with React and react-rails. Also running a [free screencast series](http://videos.bigbinary.com/categories/react) on React.
 * [Bletchley Park](http://bletchley.co/) – Design and Engineering
 * [ButterCloud](http://buttercloud.com) - Building both home grown and client projects using React via ClojureScript.
@@ -212,6 +213,5 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Revelry Labs](http://revelry.co/) - Building web applications in React for clients ranging from startups to large publicly traded companies 
 * [Rocket Department](http://rocketdept.com) - IoT startup that helps other companies launch their ideas by providing prototyping services in hardware, web and design.
 * [SantiagoLab](http://www.santiagolab.cl) - Building applications in React for Chilean Companies and International Startups alike.
-* [Trabian](https://www.trabian.com/) - Online banking for credit unions
 * [Skookum](https://www.skookum.com/)
-* [ADN Studio](https://adn.agency/) — Responsive digital products development and support
+* [Trabian](https://www.trabian.com/) - Online banking for credit unions
