@@ -137,6 +137,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [SmugMug](http://www.smugmug.com/)
 * [Sonian](http://sonian.com/)
 * [Squarespace](http://www.squarespace.com/)
+• [Spark Pay](https://www.sparkpay.com/sellonline)
 * [Stampsy](http://stampsy.com/)
 * [Storehouse](https://www.storehouse.co/)
 * [Storenvy](https://www.storenvy.com/)
