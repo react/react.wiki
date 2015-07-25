@@ -216,4 +216,4 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [SantiagoLab](http://www.santiagolab.cl) - Building applications in React for Chilean Companies and International Startups alike.
 * [Skookum](https://www.skookum.com/)
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
-* [Uxiliary](https://uxiliary.com/) - We love bringing our clients into the future with React and ES6!
+* [Uxiliary](http://uxiliary.com/) - We love bringing our clients into the future with React and ES6!
