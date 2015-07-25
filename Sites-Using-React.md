@@ -203,7 +203,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 ## Agencies/Consultancies using React
 * [ADN Studio](https://adn.agency/) — Responsive digital products development and support
 * [BigBinary](http://bigbinary.com) - Ruby on Rails Consultancy, building their App frontend with React and react-rails. Also running a [free screencast series](http://videos.bigbinary.com/categories/react) on React.
-* [Uxiliary](https://uxiliary.com/) - We love bringing our clients into the future with React and ES6!
 * [Bletchley Park](http://bletchley.co/) – Design and Engineering
 * [ButterCloud](http://buttercloud.com) - Building both home grown and client projects using React via ClojureScript.
 * [Formidable Labs](http://formidablelabs.com) - Building applications in React for Fortune 5 companies and startups alike. Also contributing to React OSS with [Radium](https://github.com/FormidableLabs/radium) and [Biff](https://github.com/FormidableLabs/biff)
@@ -217,3 +216,4 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [SantiagoLab](http://www.santiagolab.cl) - Building applications in React for Chilean Companies and International Startups alike.
 * [Skookum](https://www.skookum.com/)
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
+* [Uxiliary](https://uxiliary.com/) - We love bringing our clients into the future with React and ES6!
