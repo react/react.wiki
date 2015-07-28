@@ -84,6 +84,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Meituan](http://www.meituan.com)
 * [Maxwell Health](http://www.maxwellhealth.com)
 * [Minerva Project](http://www.minervaproject.com)
+* [MixTube](https://mixtube.co)
 * [mPATH](http://mpath.com)
 * [MobileTopup](https://mobiletopup.com/)
 * [Mogujie.Xiaodian](http://www.xiaodian.com/pc/user/login)
