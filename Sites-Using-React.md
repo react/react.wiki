@@ -220,3 +220,4 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Skookum](https://www.skookum.com/)
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
 * [Uxiliary](http://uxiliary.com/) - We love bringing our clients into the future with React and ES6!
+* [VacuumLabs](http://vacuumlabs.com/) - Building offline-first applications for international customers.
