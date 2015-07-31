@@ -71,6 +71,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Instructure](http://instructure.com)
 * [Iodine](http://www.iodine.com/)
 * [Itele](http://www.itele.fr/)
+* [Justickets](https://justickets.in)
 * [Khan Academy](http://khanacademy.org)
 * [KISSmetrics](http://www.kissmetrics.com)
 * [Klarna](http://www.klarna.com)
