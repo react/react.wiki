@@ -41,6 +41,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [EMEX](https://energymarketexchange.com/)
 * [ENCODE](https://www.encodeproject.org/) - Encyclopedia of DNA Elements ([source code](https://github.com/ENCODE-DCC/encoded))
 * [EveryDollar](http://everydollar.com/)
+* [Expedia](http://www.expedia.com/pictures/)
 * [EyeEm](https://www.eyeem.com/)
 * [Facebook](https://facebook.com/)
 * [Factlink](https://factlink.com/)
