@@ -152,6 +152,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Teradek](http://core.teradek.com)
 * [The New York Times](http://www.nytimes.com/)
 * [The Scribbler](http://scribbler.co)
+* [The World If](http://worldif.economist.com)
 * [The Zebra](https://www.thezebra.com)
 * [Tilt](https://www.tilt.com)
 * [Timerepublik](https://www.timerepublik.com/)
