@@ -221,7 +221,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Rocket Department](http://rocketdept.com) - IoT startup that helps other companies launch their ideas by providing prototyping services in hardware, web and design.
 * [SantiagoLab](http://www.santiagolab.cl) - Building applications in React for Chilean Companies and International Startups alike.
 * [Skookum](https://www.skookum.com/)
-* [Studio None](http://studionone.com.au) - A team of curious thinkers and meticulous doers with a focus on the experience at every step of the process. We challenge everything, from ideas to new technology. We set out to explore every angle, discover a visual language, and connect people with brands. From small start-ups to international brands, through technology, design, and strategy, we build experiences and products that are engaging and intuitive.
+* [Studio None](http://studionone.com.au) - A team of curious thinkers and meticulous doers with a focus on the experience at every step of the process.
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
 * [Uxiliary](http://uxiliary.com/) - We love bringing our clients into the future with React and ES6!
 * [VacuumLabs](http://vacuumlabs.com/) - Building offline-first applications for international customers.
