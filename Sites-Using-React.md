@@ -175,6 +175,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Wagon](http://www.wagonhq.com/)
 * [WhatsApp](https://web.whatsapp.com/)
 * [Wired](http://www.wired.com)
+* [Wix](http://www.wix.com/)
 * [Yahoo](https://www.yahoo.com/)
 * [Zendesk](http://www.zendesk.com/)
 * [Zvooq] (http://www.zvooq.ru)
