@@ -80,6 +80,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Laurel & Wolf](https://www.laurelandwolf.com/)
 * [Layer](https://layer.com/)
 * [LeFigaro](http://www.lefigaro.fr/)
+* [Lithium Technologies](http://www.lithium.com/)
 * [LockedOn](http://www.lockedon.com/)
 * [Madrone](http://madroneco.com/) - Software & Analytcs
 * [Maizuo](http://m.maizuo.com/)
