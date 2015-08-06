@@ -47,6 +47,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Factlink](https://factlink.com/)
 * [FaithStreet](http://www.faithstreet.com)
 * [FeedHop](http://feedhop.io/)
+* [Feedly] (http://feedly.com/)
 * [FiftyThree/Mix](https://mix.fiftythree.com)
 * [FINN](http://www.finn.no/)
 * [Flexport](https://www.flexport.com)
@@ -180,7 +181,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Yahoo](https://www.yahoo.com/)
 * [Zendesk](http://www.zendesk.com/)
 * [Zvooq] (http://www.zvooq.ru)
-* [Feedly] (http://feedly.com/)
 
 ## Apps
 
