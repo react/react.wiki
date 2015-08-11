@@ -128,6 +128,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Recurly](http://recurly.com/)
 * [Reddit](http://www.reddit.com/)
 * [Redfin](https://www.redfin.com/)
+* [RedMart](https://www.redmart.com/)
 * [Remind](https://www.remind.com/)
 * [RevUP](http://www.revup.io)
 * [Rockefeller Center](http://rockefellercenter.com/)
