@@ -141,6 +141,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Salesforce](https://www.youtube.com/watch?v=xSGuffp0o6E)
 * [Sauspiel](https://www.sauspiel.de/)
 * [SellerCrowd](http://www.sellercrowd.com/)
+* [Segment](http://segment.social) 
 * [Sift Science](https://siftscience.com/)
 * [SmugMug](http://www.smugmug.com/)
 * [Sonian](http://sonian.com/)
@@ -219,6 +220,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Formidable Labs](http://formidablelabs.com) - Building applications in React for Fortune 5 companies and startups alike. Also contributing to React OSS with [Radium](https://github.com/FormidableLabs/radium) and [Biff](https://github.com/FormidableLabs/biff)
 * [Infinite Networks](https://www.infinite.net.au) — Building scalable global apps using React including using it ourselves for our own client portal
 * [iSeatz](http://iseatz.com) - Building booking engines for Fortune 100 companies.
+* [Lawn Chair](http://lawnchair.io) - Design and software development studio based in New Orleans
 * [Object Partners](https://www.objectpartners.com) - Full stack consultancy. We provide [ReactJS Training](https://objectpartners.com/training/reactjsworkshop). Sponsor of [React Chicago](http://www.meetup.com/React-Chicago). Offices in Minneapolis, Omaha & Chicago.
 * [Railslove](http://railslove.com) - We love building web applications!
 * [Red Badger](http://red-badger.com) - Currently building three £1m-£2m websites for clients using React, including the worlds largest online grocery store.
