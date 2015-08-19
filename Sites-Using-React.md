@@ -14,6 +14,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Ant Design](http://ant.design/)
 * [AnyList](https://www.anylistapp.com/)
 * [Asana](https://www.asana.com/)
+* [Assembly](https://assembly.com/)
 * [Atlassian](https://www.atlassian.com/)
 * [BBC](http://www.bbc.co.uk/)
 * [Beyondpad](http://www.beyondpad.com/)
