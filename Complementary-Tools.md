@@ -195,6 +195,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-dropzone](https://github.com/felixrieseberg/React-Dropzone):** React Dropzone for File-Uploads
   * **[react-twitter-typeahead](https://github.com/erikschlegel/React-Twitter-Typeahead):** React auto-suggestion component
   * **[react-sparklines](https://borisyankov.github.io/react-sparklines/):** Beautiful and expressive sparklines component
+  * **[Winterfell](https://github.com/andrewhathaway/Winterfell):** Generate complex, validated and extendable JSON-based forms in React
 
 ## Miscellaneous
   * **[react-bacon](https://github.com/jamesmacaulay/react-bacon):** provides a mixin for using [Bacon.js](https://github.com/baconjs/bacon.js) with React components.
