@@ -45,6 +45,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Electric Cloud](http://electric-cloud.com/)
 * [EMEX](https://energymarketexchange.com/)
 * [ENCODE](https://www.encodeproject.org/) - Encyclopedia of DNA Elements ([source code](https://github.com/ENCODE-DCC/encoded))
+* [Eten Canarias](http://etenluxury.com/)
 * [EveryDollar](http://everydollar.com/)
 * [Expedia](http://www.expedia.com/pictures/) - Expedia Viewfinder Application
 * [EyeEm](https://www.eyeem.com/)
