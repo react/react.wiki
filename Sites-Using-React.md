@@ -89,6 +89,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [LeFigaro](http://www.lefigaro.fr/)
 * [Lithium Technologies](http://www.lithium.com/)
 * [LockedOn](http://www.lockedon.com/)
+* [Math Notepad](http://mathnotepad.com/)
 * [Madrone](http://madroneco.com/) - Software & Analytcs
 * [Maizuo](http://m.maizuo.com/)
 * [Meituan](http://www.meituan.com)
