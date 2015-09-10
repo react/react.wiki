@@ -100,8 +100,8 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [MobileTopup](https://mobiletopup.com/)
 * [Mogujie.Xiaodian](http://www.xiaodian.com/pc/user/login)
 * [Musixmatch](https://www.musixmatch.com)
-* [Netflix](http://netflix.com/)
 * [Neighborly](http://neighborly.com/)
+* [Netflix](http://netflix.com/)
 * [NoRedInk](https://www.noredink.com/)
 * [NPM Click](http://www.npm.click/)
 * [OORRAA](http://oorraa.com/) - B2B-Platform for wholesale trading
