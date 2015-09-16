@@ -187,6 +187,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Vimla](https://vimla.se)
 * [VuHaus](http://www.vuhaus.com/)
 * [Wagon](http://www.wagonhq.com/)
+* [WDTio](https://wdt.io/) - watchdog timers for monitoring cron jobs and web servers
 * [WhatsApp](https://web.whatsapp.com/)
 * [Wired](http://www.wired.com)
 * [Wix](http://www.wix.com/)
