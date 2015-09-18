@@ -112,7 +112,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
 
 
 ## Model Management
-
+  * **[immutable-di](https://github.com/zerkalica/immutable-di):** Cursor-like state management with power of Dependency Injection.
   * **[react.backbone](https://github.com/usepropeller/react.backbone):** A suite of [Backbone](http://backbonejs.org)-related mixins for [ReactJS](http://facebook.github.io/react/) to provide seamless integration.
   * **[backbone-react-component](https://github.com/magalhas/backbone-react-component):** Use multiple [Backbone](http://backbonejs.org) models and collections with React components both on the client and server sides.
   * **[react-backbone.glue](https://github.com/Volicon/react-backbone.glue):** Use React component in place of any View, use any existing Views from React components, use existing models instead of React components state. Pass models and collections as components props and update UI on changes.
