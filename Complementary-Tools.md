@@ -98,8 +98,8 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Coils](https://github.com/zubairq/coils):** React/SQL full stack realtime framework in Clojure
   * **[isomorphic-flux-react-react-router](https://github.com/jahrlin/isomorphic-flux-react-react-router):** A clean, unbloated starter template without any unnecessary complexity for isomorphic web apps using React, Flux, react-router. Uses gulp and webpack for builds, jest for testing and SASS for CSS preprocessing.
   * **[generator-sui-react](https://github.com/SUI-Components/generator-sui-react):** A [Yeoman](http://yeoman.io/) generator for Schibsted User Interface (sui) ReactJS components. The generator provides a basic structure to start developing a component, including coding standard rules, naming conventions and a unit testing suite.
-## Routing
 
+## Routing
   * **[component-router](https://github.com/in-flux/component-router):** Flux-based routing solution for components
   * **[director](https://github.com/flatiron/director):** (For an example see [TodoMVC](https://github.com/tastejs/todomvc/blob/gh-pages/examples/react/js/app.jsx#L29)).
   * **[Backbone](http://backbonejs.org/):** (For an example see [github-issues-viewer](https://github.com/jaredly/github-issues-viewer)).
@@ -110,7 +110,6 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-mini-router](https://github.com/larrymyers/react-mini-router)** A minimal URL router mixin.
   * **[YARR](https://www.npmjs.org/package/yarr.js)** ‘Yet Another React Router’ - a minimal router for react (~1200 bytes) with an express.js like API - forked from page.js
   * **[react-router-component](https://github.com/andreypopp/react-router-component)** Declarative routing.
-
 
 ## Model Management
   * **[immutable-di](https://github.com/zerkalica/immutable-di):** Cursor-like state management with power of Dependency Injection.
