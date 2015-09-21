@@ -118,6 +118,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [PivotalTracker](https://www.pivotaltracker.com/)
 * [Pixate](https://app.pixate.com/)
 * [Planning Center Online](http://get.planningcenteronline.com/)
+* [Platzi](https://platzi.com/)
 * [Podio](https://podio.com/)
 * [Polymi](https://www.polymi.com) - Create banners for [Facebook Mobile App Installs] (https://www.polymi.com/#!/projects/558235fada90df12005870c0/creative-templates), [Twitter Mobile App Installs] (https://www.polymi.com/#!/projects/558235f8da90df12005870bf/creative-templates) and more
 * [Posiq](http://www.posiq.net/)
