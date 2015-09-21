@@ -138,6 +138,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Reddit](http://www.reddit.com/)
 * [Redfin](https://www.redfin.com/)
 * [RedMart](https://www.redmart.com/)
+* [Relax](https://github.com/relax/relax) - New generation CMS on top of React and Node.js
 * [Remind](https://www.remind.com/)
 * [Revelry] (http://www.revelry.co/)
 * [RevUP](http://www.revup.io)
