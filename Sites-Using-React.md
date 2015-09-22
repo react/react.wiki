@@ -154,6 +154,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Sauspiel](https://www.sauspiel.de/)
 * [SellerCrowd](http://www.sellercrowd.com/)
 * [Segment](http://segment.social) 
+* [Sentry](http://getsentry.com) 
 * [Sift Science](https://siftscience.com/)
 * [SmugMug](http://www.smugmug.com/)
 * [Sonian](http://sonian.com/)
