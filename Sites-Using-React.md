@@ -75,6 +75,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [ICX](https://i.cx/)
 * [Igniter by Mixpo](http://igniter.co)
 * [Imgur](http://imgur.com/)
+* [Inkmonk](https://inkmonk.com)
 * [Instagram](http://instagram.com/)
 * [Instructure](http://instructure.com)
 * [Iodine](http://www.iodine.com/)
