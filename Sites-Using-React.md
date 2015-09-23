@@ -92,6 +92,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [LockedOn](http://www.lockedon.com/)
 * [Math Notepad](http://mathnotepad.com/)
 * [Madrone](http://madroneco.com/) - Software & Analytcs
+* [Magazon](http://magazon.net/)
 * [Maizuo](http://m.maizuo.com/)
 * [Mapbox](https://www.mapbox.com/)
 * [Meituan](http://www.meituan.com)
