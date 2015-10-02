@@ -30,6 +30,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Capital One/LevelMoney](https://www.levelmoney.com)
 * [Century 21 Asten](http://www.astenonline.com/)
 * [Chegg](http://www.chegg.com/)
+* [Chute](http://www.getchute.com/)
 * [CloudFlare](http://www.cloudflare.com/)
 * [CMN.com](http://www.cmn.com/)
 * [Codecademy](http://www.codecademy.com/)
