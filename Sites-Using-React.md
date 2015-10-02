@@ -23,6 +23,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Billogram](https://www.billogram.com)
 * [Bloom Perfumery](https://bloomperfume.co.uk/)
 * [BoomTown](http://www.boomtownroi.com/)
+* [Brand.ai](https://brand.ai)
 * [Brigade](https://www.brigade.com/)
 * [C5/mail](https://www.c5mail.com/)
 * [Cache](http://www.trycache.co/)
