@@ -223,7 +223,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Diaporama Maker](https://github.com/gre/diaporama-maker)
 * [Firefox Hello - Mozilla](https://blog.mozilla.org/standard8/2015/02/09/firefox-hello-desktop-behind-the-scenes-flux-and-react/)
 * [Gitify](http://www.gitify.io/) - GitHub Notifications on your menu bar
-* [HZDG](http://www.hzdg.com/) - A full service integrated marketing communications agency located in DC, NYC, Baltimore and Santa Cruz.
 * [Kitematic](https://kitematic.com/)
 * MobileIron Insight ([Google Play](https://play.google.com/store/apps/details?id=com.mobileiron.insight&hl=en), [App Store](https://itunes.apple.com/us/app/mobileiron-insight/id890667964))
 * [Piggybank](http://getpiggybank.com) — Chores and Allowance reimagined.
@@ -247,6 +246,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Bletchley Park](http://bletchley.co/) – Design and Engineering
 * [ButterCloud](http://buttercloud.com) - Building both home grown and client projects using React via ClojureScript.
 * [Formidable Labs](http://formidablelabs.com) - Building applications in React for Fortune 5 companies and startups alike. Also contributing to React OSS with [Radium](https://github.com/FormidableLabs/radium) and [Biff](https://github.com/FormidableLabs/biff)
+* [HZDG](http://www.hzdg.com/) - A full service integrated marketing communications agency located in DC, NYC, Baltimore and Santa Cruz.
 * [Infinite Networks](https://www.infinite.net.au) — Building scalable global apps using React including using it ourselves for our own client portal
 * [iSeatz](http://iseatz.com) - Building booking engines for Fortune 100 companies.
 * [Lawn Chair](http://lawnchair.io) - Design and software development studio based in New Orleans
