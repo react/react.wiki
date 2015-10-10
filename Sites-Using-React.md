@@ -100,6 +100,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Magazon](http://magazon.net/)
 * [Maizuo](http://m.maizuo.com/)
 * [Mapbox](https://www.mapbox.com/)
+* [Marvel App](https://marvelapp.com/)
 * [Meituan](http://www.meituan.com)
 * [Maxwell Health](http://www.maxwellhealth.com)
 * [Minerva Project](http://www.minervaproject.com)
