@@ -211,6 +211,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Wix](http://www.wix.com/)
 * [Yahoo](https://www.yahoo.com/)
 * [Zendesk](http://www.zendesk.com/)
+* [Zugata](https://app.zugata.com/)
 * [Zvooq] (http://www.zvooq.ru)
 
 ## Apps
