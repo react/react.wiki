@@ -40,6 +40,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Coursera](https://www.coursera.org/)
 * [Craftsy](http://www.craftsy.com/)
 * [China Telecom Cloud](http://www.ctyun.cn/buy/cloud)
+* [crontab.guru](http://crontab.guru) - Editor for cron schedules
 * [CustomInk](http://www.customink.com/)
 * [Dailymatons.com](http://www.dailymatons.com/)
 * [Debitoor Studio for Accountants](https://studio.debitoor.com/)
