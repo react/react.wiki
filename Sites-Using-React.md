@@ -215,6 +215,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Zendesk](http://www.zendesk.com/)
 * [Zugata](https://app.zugata.com/)
 * [Zvooq] (http://www.zvooq.ru)
+* [Zignal](http://zignal.co/) - Community generated mobile network coverage maps.
 
 ## Apps
 
@@ -268,4 +269,3 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
 * [Uxiliary](http://uxiliary.com/) - We love bringing our clients into the future with React and ES6!
 * [VacuumLabs](http://vacuumlabs.com/) - Building offline-first applications for international customers.
-* [Zignal](http://zignal.co/) - Community generated mobile network coverage maps.
