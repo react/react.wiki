@@ -1,0 +1,116 @@
+# React.js Meetups around the world
+
+Do you have a local React.js meetup? Add it here! (keep the list alphabetical though)
+
+## Australia
+* [React Melbourne](http://www.meetup.com/React-Melbourne/)
+* [React Sydney](http://www.meetup.com/React-Sydney/)
+
+## Austria
+* [Vienna ReactJS Meetup](http://www.meetup.com/Vienna-ReactJS-Meetup/)
+
+## Belgium
+* [React.js Belgium](http://www.meetup.com/ReactJS-Belgium/)
+
+## Brazil
+* [React User Group São Paulo](http://www.meetup.com/React-User-Group-SP/)
+* [ReactBH - Belo Horizonte](http://www.meetup.com/reactbh/)
+* [São Paulo React Native Meetup](http://www.meetup.com/Sao-Paulo-React-Native-Meetup/)
+
+## Canada
+* [ReactMontreal, QC](http://www.meetup.com/ReactMontreal/)
+* [ReactJS Vancouver, BC](http://www.meetup.com/ReactJS-Vancouver-Meetup/)
+
+## China
+* [Beijing ReactJS Meetup](http://www.meetup.com/Beijing-ReactJS-Meetup/)
+
+## Denmark
+* [Copenhagen React Meetup](http://www.meetup.com/Copenhagen-React-Meetup/)
+
+## England (UK)
+* [London React Native Community](http://www.meetup.com/London-React-Native-Community/)
+* [London React User Group](http://www.meetup.com/London-React-User-Group/)
+
+## France
+* [ReactJS Paris](http://www.meetup.com/ReactJS-Paris/)
+
+## Germany
+* [Hamburg React.js](http://www.meetup.com/Hamburg-React-js-Meetup/)
+* [React Berlin](http://www.meetup.com/React-Berlin/)
+* [ReactJS Meetup Munich](http://www.meetup.com/ReactJS-Meetup-Munich/)
+
+## Ireland
+* [ReactJS Dublin](http://www.meetup.com/ReactJS-Dublin/)
+
+## Israel
+* [ReactJS IL - Tel Aviv-Yafo](http://www.meetup.com/ReactJS-IL/)
+* [React Native Israel - Nes Ziyyona](http://www.meetup.com/React-Native-Israel/)
+
+## Mexico
+* [ReactJS Monterrey](http://www.meetup.com/ReactMty/)
+
+## Netherlands
+* [React Amsterdam](http://www.meetup.com/React-Amsterdam/)
+* [ReactJS NL - Utrecht](http://www.meetup.com/ReactJS-NL/)
+
+## New Zealand
+* [React Wellington](http://www.meetup.com/React-Wellington/)
+
+## Nigeria
+* [Lagos ReactJS Meetup](http://www.meetup.com/Lagos-ReactJS-Meetup/)
+
+## Peru
+* [ReactJS Lima](http://www.meetup.com/ReactJS-Peru/)
+
+## Philippines
+* [Manila React JS/Native](http://www.meetup.com/reactjs-developers-manila/)
+
+## Poland
+* [React.js Warsaw](http://www.meetup.com/React-js-Warsaw/)
+
+## Singapore
+* [ReactJS Singapore](http://www.meetup.com/ReactJS-Singapore/)
+
+## South Africa
+* [Johannesburg ReactJS Meetup](http://www.meetup.com/Johannesburg-ReactJS-Meetup/)
+
+## Spain
+* [ReactMad - Madrid](http://www.meetup.com/ReactMad/)
+* [ReactJS Barcelona](http://www.meetup.com/ReactJS-Barcelona/)
+
+## Sri Lanka
+* [React.js Colombo](http://www.meetup.com/React-js-Colombo/)
+
+## Sweden
+* [Stockholm React.js Usergroup](http://www.meetup.com/Stockholm-React-js-Usergroup/)
+
+## Thailand
+* [React Bangkok](http://www.meetup.com/React-App-Development/)
+
+## US
+* [Austin ReactJS & Native Meetup, TX](http://www.meetup.com/Austin-ReactJS-Native-Meetup/)
+* [Boston React Native Meetup, MA](http://www.meetup.com/Boston-React-Native-Meetup/)
+* [Los Angeles ReactJS - Santa Monica, CA](http://www.meetup.com/Los-Angeles-ReactJS-User-Group/)
+* [NashReact - Nashville, TN](http://www.meetup.com/NashReact-Meetup/)
+* [NYC JavaScript React Group - New York, NY](http://www.meetup.com/NYC-Javascript-React-Group/)
+* [Portland ReactJS, OR](http://www.meetup.com/Portland-ReactJS/)
+* [React ATL - Atlanta, GA](http://www.meetup.com/React-ATL/)
+* [React Chicago, IL](http://www.meetup.com/React-Chicago/)
+* [React DC - Washington, DC](http://www.meetup.com/React-DC/)
+* [React Indy - Indianapolis­, IN](http://www.meetup.com/React-indy-Indianapolis-ReactJS-Meetup/)
+* [React Los Angeles Meetup, CA](http://www.meetup.com/ReactLA/)
+* [React Native Los Angeles, CA](http://www.meetup.com/React-Native-Los-Angeles/)
+* [React NOVA - Leesburg, VA](http://www.meetup.com/React-NOVA/)
+* [ReactJS Austin Meetup, TX](http://www.meetup.com/ReactJS-Austin-Meetup/)
+* [ReactJS Boise, ID](http://www.meetup.com/ReactJS-Boise/)
+* [ReactJS OC - Irvine, CA](http://www.meetup.com/ReactJS-OC/)
+* [ReactJS Phoenix, AZ](http://www.meetup.com/ReactJS-Phoenix/)
+* [ReactJS Tucson, AZ](http://www.meetup.com/Tucson-ReactJS-Meetup/)
+* [ReactJS Utah - Provo, UT](http://www.meetup.com/ReactJS-Utah/)
+* [ReactJS Waterloo, ON](http://www.meetup.com/ReactJS-Waterloo/)
+* [Reacto - Sacramento, CA](http://www.meetup.com/Sacramento-ReactJS-Meetup/)
+* [ReactVegas - Las Vegas, NV](http://www.meetup.com/ReactVegas/)
+* [Seattle React Native Meetup, WA](http://www.meetup.com/Seattle-React-Native-Meetup/)
+* [Seattle React.js, WA](http://www.meetup.com/seattle-react-js/)
+* [SF React Native Meetup - San Francisco, CA](http://www.meetup.com/SF-React-Native-Meetup/)
+* [SoCal ReactJS - Los Angeles, CA](http://www.meetup.com/socal-react/)
