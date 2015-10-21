@@ -4,5 +4,6 @@
   * [[Complementary Tools]]
   * [[Articles and Videos]]
   * [[Troubleshooting]]
+  * [[Meetups]]
 * [[Projects]]
 * [[Meeting Notes]]
