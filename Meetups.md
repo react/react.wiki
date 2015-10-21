@@ -107,6 +107,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 * [ReactJS OC - Irvine, CA](http://www.meetup.com/ReactJS-OC/)
 * [ReactJS Phoenix, AZ](http://www.meetup.com/ReactJS-Phoenix/)
 * [ReactJS Tucson, AZ](http://www.meetup.com/Tucson-ReactJS-Meetup/)
+* [ReactJS San Francisco/Bay Area](http://www.meetup.com/ReactJS-San-Francisco/)
 * [ReactJS Utah - Provo, UT](http://www.meetup.com/ReactJS-Utah/)
 * [ReactJS Waterloo, ON](http://www.meetup.com/ReactJS-Waterloo/)
 * [Reacto - Sacramento, CA](http://www.meetup.com/Sacramento-ReactJS-Meetup/)
