@@ -84,6 +84,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 
 ## Sweden
 * [Stockholm React.js Usergroup](http://www.meetup.com/Stockholm-React-js-Usergroup/)
+* [ReactJS Goteborg](http://www.meetup.com/ReactJS-Goteborg/)
 
 ## Thailand
 * [React Bangkok](http://www.meetup.com/React-App-Development/)
