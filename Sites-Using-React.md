@@ -45,6 +45,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Dailymatons.com](http://www.dailymatons.com/)
 * [Debitoor Studio for Accountants](https://studio.debitoor.com/)
 * [Deezer](http://deezer.com/)
+* [Directly](http://directly.com/)
 * [Distiller](http://distiller.io/)
 * [Domain](http://www.domain.com.au/)
 * [Dropbox](https://www.dropbox.com/)
