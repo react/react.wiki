@@ -184,6 +184,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Storenvy](https://www.storenvy.com/)
 * [Strikingly](https://www.strikingly.com/)
 * [Swipely](https://www.swipely.com/)
+* [Synapse Studios](https://www.synapsestudios.com/)
 * [Syncano](http://www.syncano.com/)
 * [Talk by Teambition](https://talk.ai)
 * [Taobao淘宝网](http://www.taobao.com/)
