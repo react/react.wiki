@@ -95,7 +95,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Kupibilet](https://www.kupibilet.ru/)
 * [Laurel & Wolf](https://www.laurelandwolf.com/)
 * [Layer](https://layer.com/)
-* [LeFigaro](http://www.lefigaro.fr/)
 * [Lithium Technologies](http://www.lithium.com/)
 * [LikeYOYO](https://likeyoyo.com)
 * [LockedOn](http://www.lockedon.com/)
