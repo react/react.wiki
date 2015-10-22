@@ -237,6 +237,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Clustter](http://www.clustter.in) - News Aggregator
 * [ctlmngr](https://ctlmngr.herokuapp.com/) ([source code](https://github.com/passy/ctlmngr))
 * [Diaporama Maker](https://github.com/gre/diaporama-maker)
+* [Emporio](http://pliosoft.com/emporio) - Point of sale system whose front-end is entirely made from React components
 * [Firefox Hello - Mozilla](https://blog.mozilla.org/standard8/2015/02/09/firefox-hello-desktop-behind-the-scenes-flux-and-react/)
 * [Gitify](http://www.gitify.io/) - GitHub Notifications on your menu bar
 * [Kitematic](https://kitematic.com/)
