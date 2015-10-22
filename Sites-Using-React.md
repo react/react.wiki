@@ -98,6 +98,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Lithium Technologies](http://www.lithium.com/)
 * [LikeYOYO](https://likeyoyo.com)
 * [LockedOn](http://www.lockedon.com/)
+* [MadMobile](http://madmobile.com/)
 * [Math Notepad](http://mathnotepad.com/)
 * [Madrone](http://madroneco.com/) - Software & Analytcs
 * [Magazon](http://magazon.net/)
