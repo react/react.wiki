@@ -167,6 +167,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Salesforce](https://www.youtube.com/watch?v=xSGuffp0o6E)
 * [Salesforce's Lightning Design System](http://www.lightningdesignsystem.com/#role=regular&status=all)
 * [Sauspiel](https://www.sauspiel.de/)
+* [Savvy](https://savvy.is)
 * [SellerCrowd](http://www.sellercrowd.com/)
 * [Segment](http://segment.social) 
 * [Sentry](http://getsentry.com) 
