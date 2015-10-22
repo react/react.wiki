@@ -75,6 +75,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Guidebook](http://guidebook.com/ "Guidebook (in 2015 version of their CMS)")
 * [HackerOne](https://hackerone.com/)
 * [Hexlet](https://hexlet.io/)
+* [Hey Dot](http://heydot.co)
 * [HipChat](https://www.hipchat.com/)
 * [Hoodoko](http://hoodoko.com/)
 * [Html2CoffeeReact](http://html2coffee-react.domachine.de)
