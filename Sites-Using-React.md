@@ -228,6 +228,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Atom Editor](https://atom.io/)
 * [Avocode](http://avocode.com/)
 * [Between for PC](http://between.us/pc/)
+* [Bit Planets](https://www.youtube.com/watch?v=QoKzydJCPcs)
 * [Brackets Editor](https://brackets.io)
 * [Buildicus](http://buildicus.com) - A website builder with a concierge service. We build websites for people using our app. Front end completely built using React
 * [Clustter](http://www.clustter.in) - News Aggregator
