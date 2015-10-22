@@ -86,6 +86,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Inkmonk](https://inkmonk.com)
 * [Instagram](http://instagram.com/)
 * [Instructure](http://instructure.com)
+* [Intuit](http://intuit.com)
 * [Iodine](http://www.iodine.com/)
 * [Itele](http://www.itele.fr/)
 * [Justickets](https://justickets.in)
