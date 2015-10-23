@@ -126,6 +126,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [宁皓网](http://ninghao.net/)
 * [NoRedInk](https://www.noredink.com/)
 * [NPM Click](http://www.npm.click/)
+* [Onespot](http://www.onespot.com/) - Internal tools
 * [OORRAA](http://oorraa.com/) - B2B-Platform for wholesale trading
 * [Orobix](http://www.orobix.com)
 * [Oyster](https://review.oysterbooks.com)
