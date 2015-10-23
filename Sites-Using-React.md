@@ -35,6 +35,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Chegg](http://www.chegg.com/)
 * [Chute](http://www.getchute.com/)
 * [Commission Junction](http://www.cj.com/)
+* [Chloi Inc](http://chloi.io/)
 * [CloudFlare](http://www.cloudflare.com/)
 * [CMN.com](http://www.cmn.com/)
 * [Codecademy](http://www.codecademy.com/)
