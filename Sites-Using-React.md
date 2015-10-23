@@ -138,6 +138,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Palo Alto Software](https://paloalto.com/)
 * [Patience](http://www.patience.io/)
 * [Peach](https://joinpeach.com)
+* [Perfect Pipeline](http://www.perfectpipeline.com)
 * [Periscope](https://www.periscope.tv/)
 * [PivotalTracker](https://www.pivotaltracker.com/)
 * [Pixate](https://app.pixate.com/)
