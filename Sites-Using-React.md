@@ -50,6 +50,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Deezer](http://deezer.com/)
 * [Directly](http://directly.com/)
 * [Distiller](http://distiller.io/)
+* [Dogeminer](https://dogeminer.se/)
 * [Domain](http://www.domain.com.au/)
 * [Dropbox](https://www.dropbox.com/)
 * [Electric Cloud](http://electric-cloud.com/)
