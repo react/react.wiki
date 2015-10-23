@@ -178,6 +178,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Segment](http://segment.social) 
 * [Sentry](http://getsentry.com) 
 * [Sift Science](https://siftscience.com/)
+* [Skill](https://skill.gg/)
 * [SmugMug](http://www.smugmug.com/)
 * [Sonian](http://sonian.com/)
 * [Southern Railway](https://ticket.southernrailway.com)
