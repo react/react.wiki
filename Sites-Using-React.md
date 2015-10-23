@@ -269,6 +269,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Arkency](http://arkency.com) - Ruby/Rails/React consulting agency. We've created [React Koans](https://github.com/arkency/reactjs_koans) and share our knowledge on [React Kung Fu](http://reactkungfu.com). We wrote [*Rails meets React.js*](http://blog.arkency.com/rails-react/) and [*React.js by example*](http://reactkungfu.com/react-by-example/) books. Our area of expertise is working with legacy apps and startups - we're ready to help you with React.js and Ruby/Rails-based backends - just [contact us](http://arkency.com).
 * [BigBinary](http://bigbinary.com) - Ruby on Rails Consultancy, building their App frontend with React and react-rails. Also running a [free screencast series](http://videos.bigbinary.com/categories/react) on React.
 * [Bletchley Park](http://bletchley.co/) – Design and Engineering
+* [Brooklyn United](http://brooklynunited.com) - Full service agency building websites and applications with React, Relay, and Flux.
 * [ButterCloud](http://buttercloud.com) - Building both home grown and client projects using React via ClojureScript.
 * [Formidable Labs](http://formidablelabs.com) - Building applications in React for Fortune 5 companies and startups alike. Also contributing to React OSS with [Radium](https://github.com/FormidableLabs/radium) and [Biff](https://github.com/FormidableLabs/biff)
 * [HZDG](http://www.hzdg.com/) - A full service integrated marketing communications agency located in DC, NYC, Baltimore and Santa Cruz.
