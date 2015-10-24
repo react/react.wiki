@@ -281,7 +281,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [iSeatz](http://iseatz.com) - Building booking engines for Fortune 100 companies.
 * [Lawn Chair](http://lawnchair.io) - Design and software development studio based in New Orleans
 * [Lemanse Oy](http://lemanse.fi) - Quality React trainings, courses and coaching in Finland.
-* [Namespace OÜ](http://namespace.ee) - Full stack software development studio. We build prototypes and business software in Django and React.
+* [Namespace OÜ](http://namespace.ee) - Full stack software development studio from Estonia. We build prototypes and business software in Django and React.
 * [Object Partners](https://www.objectpartners.com) - Full stack consultancy. We provide [ReactJS Training](https://objectpartners.com/training/reactjsworkshop). Sponsor of [React Chicago](http://www.meetup.com/React-Chicago). Offices in Minneapolis, Omaha & Chicago.
 * [Pliosoft](http://www.pliosoft.com) - We build sites and admin pages using react for our customers and our own products. 
 * [Railslove](http://railslove.com) - We love building web applications!
