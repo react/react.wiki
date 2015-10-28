@@ -21,3 +21,4 @@
 * **[Backbone React Sortable Table Tutorial](http://www.openmindedinnovations.com/blogs/backbone-react-sortable-table)** Shows you how to use Backbone and React to make a sortable table using a custom React mixin.
 * **[React-Ratchet-Gulp](https://github.com/ihaolin/react-ratchet-gulp)** An app demo build with Gulp, React, Ratchet.
 * **[Fil](https://github.com/fatiherikli/fil)** A playground for in-browser interpreters. Built with React/Redux. 
+* **[react-iTunes-search](https://github.com/LeoAJ/react-iTunes-search)** simple web app for iTunes Search implemented with React
