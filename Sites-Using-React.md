@@ -214,6 +214,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [TvTag](http://tvtag.com/)
 * [Twitter - Fabric](https://get.fabric.io)
 * [Uber] (http://uber.com) - Web App, Support, Clients, 15+ internal apps
+* [UF Showroom] (http://ungforetagsamhet.se/showroom)
 * [Uniregistry] (http://uniregistry.com)
 * [University of Cincinnati] (http://www.uc.edu/catalyst)
 * [Unverschämt](http://unverschaemt.net)
@@ -286,7 +287,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Object Partners](https://www.objectpartners.com) - Full stack consultancy. We provide [ReactJS Training](https://objectpartners.com/training/reactjsworkshop). Sponsor of [React Chicago](http://www.meetup.com/React-Chicago). Offices in Minneapolis, Omaha & Chicago.
 * [Pliosoft](http://www.pliosoft.com) - We build sites and admin pages using react for our customers and our own products. 
 * [Railslove](http://railslove.com) - We love building web applications!
-* [Red Badger](http://red-badger.com) - Currently building three £1m-£2m websites for clients using React, including the worlds largest online grocery store.
+* [Red Badger](http://red-badger.com) - Currently building three m-m websites for clients using React, including the worlds largest online grocery store.
 * [Redradix](http://redradix.com) - We help you have a better business through the use of technology. React/Flux/Redflow/Node/Clojure/ClojureScript/Rails.
 * [Revelry Labs](http://revelry.co/) - Building web applications in React for clients ranging from startups to large publicly traded companies 
 * [Rocket Department](http://rocketdept.com) - IoT startup that helps other companies launch their ideas by providing prototyping services in hardware, web and design.
