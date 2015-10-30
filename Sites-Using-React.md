@@ -210,6 +210,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Tilt](https://www.tilt.com)
 * [Timerepublik](https://www.timerepublik.com/)
 * [TMdict](http://tmdict.com/en/)
+* [Tourplus](https://www.tourplus.my/en/)
 * [Traitify Developer Portal](http://developer.traitify.com/)
 * [Trunk Club](https://www.trunkclub.com/)
 * [TvTag](http://tvtag.com/)
@@ -297,6 +298,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Skookum](https://www.skookum.com/)
 * [Studio None](http://studionone.com.au) - A team of curious thinkers and meticulous doers with a focus on the experience at every step of the process.
 * [Synapse Studios](https://www.synapsestudios.com/) - Custom web applications designed, developed and tested in Phoenix, Arizona.
+* [Tourplus](https://www.tourplus.my/) - A online platform for travelers to discover and plan their trip. 
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
 * [Uxiliary](http://uxiliary.com/) - We love bringing our clients into the future with React and ES6!
 * [VacuumLabs](http://vacuumlabs.com/) - Building offline-first applications for international customers.
