@@ -71,6 +71,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Feedly] (http://feedly.com/)
 * [FiftyThree/Mix](https://mix.fiftythree.com)
 * [FINN](http://www.finn.no/)
+* [Fivhter](https://www.fivhter.com/)
 * [Flexport](https://www.flexport.com)
 * [FlightYogurt](http://flightyogurt.haohcraft.com)
 * [Flipboard](https://flipboard.com)
