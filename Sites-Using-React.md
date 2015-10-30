@@ -89,6 +89,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [i-D Cover Archive 1980 to 2015](http://covers.i-d.co)
 * [ICX](https://i.cx/)
 * [Igniter by Mixpo](http://igniter.co)
+* [IMDb](http://imdb.com)
 * [Imgur](http://imgur.com/)
 * [Inkmonk](https://inkmonk.com)
 * [Instagram](http://instagram.com/)
