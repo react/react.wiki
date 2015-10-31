@@ -288,6 +288,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [HZDG](http://www.hzdg.com/) - A full service integrated marketing communications agency located in DC, NYC, Baltimore and Santa Cruz.
 * [Infinite Networks](https://www.infinite.net.au) — Building scalable global apps using React including using it ourselves for our own client portal
 * [iSeatz](http://iseatz.com) - Building booking engines for Fortune 100 companies.
+* [JetThoughts](http://www.jetthoughts.com) - Ruby on Rails Consultancy, building their App frontend with React and react-rails.
 * [Lawn Chair](http://lawnchair.io) - Design and software development studio based in New Orleans
 * [Lemanse Oy](http://lemanse.fi) - Quality React trainings, courses and coaching in Finland.
 * [Namespace OÜ](http://namespace.ee) - Full stack software development studio from Estonia. We build prototypes and business software in Django and React.
