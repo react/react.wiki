@@ -236,3 +236,4 @@ to help other developers find pre-built components.
   * **[Haskell Websockets React Game of Score](https://www.fpcomplete.com/user/dschalk/Websockets%20Game%20of%20Score):** React with a Haskell websockets server.
   * **[https://github.com/dschalk/mobservable-monads](https://github.com/dschalk/mobservable-monads):** Maybe just toys, but these are reactive 'monads' in a React.js framework.A demo is online at [http://transcendent.ninja](http://transcendent.ninja).
   * **[ReactCSS](http://reactcss.com/):** The way CSS in React should be
+  * **[UXCore](http://uxco.re/components/calendar/) (in Chinese):** [UXCore](http://uxco.re/components/calendar/) UXCore components built with React.
