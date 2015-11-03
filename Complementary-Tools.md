@@ -201,6 +201,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-joyride](https://github.com/gilbarbara/react-joyride):** Create walkthroughs and guided tours for your ReactJS apps.
   * **[react-stamp](https://github.com/stampit-org/react-stamp):** Composables for React.
   * **[mobservable-react-buttons](https://github.com/dschalk/mobservable-react-buttons):** These are rollover buttons with some extra functionality. A more elaborate demo is running at [http://schalk.ninja](http://schalk.ninja) but I don't presently have a repo available.
+  * **[UXCore](http://uxco.re/components/calendar/) (in Chinese):** [UXCore](http://uxco.re/components/calendar/) UXCore components built with React.
 
 ## Miscellaneous
   * **[react-bacon](https://github.com/jamesmacaulay/react-bacon):** provides a mixin for using [Bacon.js](https://github.com/baconjs/bacon.js) with React components.
@@ -236,4 +237,3 @@ to help other developers find pre-built components.
   * **[Haskell Websockets React Game of Score](https://www.fpcomplete.com/user/dschalk/Websockets%20Game%20of%20Score):** React with a Haskell websockets server.
   * **[https://github.com/dschalk/mobservable-monads](https://github.com/dschalk/mobservable-monads):** Maybe just toys, but these are reactive 'monads' in a React.js framework.A demo is online at [http://transcendent.ninja](http://transcendent.ninja).
   * **[ReactCSS](http://reactcss.com/):** The way CSS in React should be
-  * **[UXCore](http://uxco.re/components/calendar/) (in Chinese):** [UXCore](http://uxco.re/components/calendar/) UXCore components built with React.
