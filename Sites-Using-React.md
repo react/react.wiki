@@ -166,6 +166,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [R7 Esportes](http://esportes.r7.com/automobilismo/f1/2015/agenda) - Automobilismo
 * [Rackspace Cloud Control Panel](https://mycloud.rackspace.com/)
 * [Rally Software](http://www.rallydev.com/)
+* [Ralph Lauren](http://m.ralphlauren.com/)
 * [React.rocks](http://react.rocks)
 * [Recurly](http://recurly.com/)
 * [Reddit](http://www.reddit.com/)
