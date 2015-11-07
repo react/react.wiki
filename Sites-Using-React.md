@@ -144,7 +144,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Palo Alto Software](https://paloalto.com/)
 * [Patience](http://www.patience.io/)
 * [Peach](https://joinpeach.com)
-* [Percht](http://percht.com)
+* [Percht](http://percht.com) - Get what you want for the lowest price
 * [Perfect Pipeline](http://www.perfectpipeline.com)
 * [Periscope](https://www.periscope.tv/)
 * [PivotalTracker](https://www.pivotaltracker.com/)
