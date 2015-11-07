@@ -138,6 +138,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Onespot](http://www.onespot.com/) - Internal tools
 * [OORRAA](http://oorraa.com/) - B2B-Platform for wholesale trading
 * [Orobix](http://www.orobix.com)
+* [Otel.com](https://www.otel.ie)
 * [Oyster](https://review.oysterbooks.com)
 * [PaddleGuru](https://paddleguru.com/)
 * [Pairyo](http://pairyo.com/) - Social network of next generation
