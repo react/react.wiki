@@ -137,7 +137,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Alt](http://alt.js.org/):** Pure vanilla flux made isomorphic and without the boilerplate.
   * **[reactX](https://github.com/timnew/reactx):** `ReactX` provides `PropertyBinder` also make it easier to bind `store`/`state source` to component. Besides `ReactX` also add immutable state, PureRender Component, React-Router integration, MixIn(with good parts only) to React in ES6 syntax.
   * **[RR](https://github.com/winsonwq/RR):** RR - Reactive React. A super tiny but purely reactive implementation of Flux architecture. React-Native Supported.
-* **[js-data](http://www.js-data.io/):** A framework-agnostic frontend datastore, that will also fetch your data
+  * **[js-data](http://www.js-data.io/):** A framework-agnostic frontend datastore, that will also fetch your data
 
 ## Data Fetching
 
