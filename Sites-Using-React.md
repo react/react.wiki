@@ -8,7 +8,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Adazzle](http://www.adazzle.com/)
 * [AddThis](http://www.addthis.com/)
 * [ADN](http://adn.agency/)
-* [AdRoll](http://adroll.com) - AdRoll Prospecting UI, internal apps
+* [AdRoll](http://adroll.com) - AdRoll Prospecting UI, [component library](http://tech.adroll.com/blog/frontend/2015/11/12/rollup-react-and-npm-at-adroll.html)
 * [Aha!](http://www.aha.io/)
 * [Amaze UI](http://amazeui.org/react/) (in Chinese)
 * [AirBnB](https://www.airbnb.com/)
