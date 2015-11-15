@@ -273,6 +273,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Vivaldi Browser](http://www.vivaldi.com)
 * VuHaus ([Google Play](https://play.google.com/store/apps/details?id=com.vuhaus.mobile&hl=en), [App Store](https://itunes.apple.com/us/app/vuhaus-come-in.-see-the-music./id984534957?mt=8))
 * [Dodo Point](http://dodopoint.com)
+* [Implisit](https://insights.implisit.com)
 
 ## Data Visualizations
 
