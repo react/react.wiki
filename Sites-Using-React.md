@@ -209,7 +209,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Synapse Studios](https://www.synapsestudios.com/)
 * [Syncano](http://www.syncano.com/)
 * [Talk by Teambition](https://talk.ai)
-* [Taykey](https://taykey.com)
+* [Taykey](http://www.taykey.com/)
 * [Taobao淘宝网](http://www.taobao.com/)
 * [Teradek](http://core.teradek.com)
 * [The New York Times](http://www.nytimes.com/)
