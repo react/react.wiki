@@ -22,3 +22,4 @@
 * **[React-Ratchet-Gulp](https://github.com/ihaolin/react-ratchet-gulp)** An app demo build with Gulp, React, Ratchet.
 * **[Fil](https://github.com/fatiherikli/fil)** A playground for in-browser interpreters. Built with React/Redux. 
 * **[react-iTunes-search](https://github.com/LeoAJ/react-iTunes-search)** simple web app for iTunes Search implemented with React
+* **[Universal-routed-flux-demo](https://github.com/pierreavizou/universal-routed-flux-demo)** Get started building universal flux applications, with Reactjs, React Router and es6.
