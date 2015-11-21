@@ -270,6 +270,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Gitify](http://www.gitify.io/) - GitHub Notifications on your menu bar
 * [Kitematic](https://kitematic.com/)
 * MobileIron Insight ([Google Play](https://play.google.com/store/apps/details?id=com.mobileiron.insight&hl=en), [App Store](https://itunes.apple.com/us/app/mobileiron-insight/id890667964))
+* [Koncept](https://konceptapp.com) - Usability Testing Service on Fully Interactive Prototypes
 * [Piggybank](http://getpiggybank.com) — Chores and Allowance reimagined.
 * [Pixate](http://www.pixate.com) — Mobile Interaction Design Tool
 * [Toto.nl](https://m.toto.nl) - Mobile Web App - only accesible from mobile
@@ -312,6 +313,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Rocket Department](http://rocketdept.com) - IoT startup that helps other companies launch their ideas by providing prototyping services in hardware, web and design.
 * [SantiagoLab](http://www.santiagolab.cl) - Building applications in React for Chilean Companies and International Startups alike.
 * [Skookum](https://www.skookum.com/)
+* [SpiceFactory](http://spicefactory.co) -  Digital Product Development Agency focused on crafting apps from the future today
 * [Studio None](http://studionone.com.au) - A team of curious thinkers and meticulous doers with a focus on the experience at every step of the process.
 * [Synapse Studios](https://www.synapsestudios.com/) - Custom web applications designed, developed and tested in Phoenix, Arizona.
 * [Tourplus](https://www.tourplus.my/) - A online platform for travelers to discover and plan their trip. 
