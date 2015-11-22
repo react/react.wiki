@@ -124,6 +124,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Meituan](http://www.meituan.com)
 * [Maxwell Health](http://www.maxwellhealth.com)
 * [Minerva Project](http://www.minervaproject.com)
+* [Minewhat](http://www.minewhat.com) - Retail platform for merchandising
 * [MixTube](https://mixtube.co)
 * [mPATH](http://mpath.com)
 * [MobileTopup](https://mobiletopup.com/)
