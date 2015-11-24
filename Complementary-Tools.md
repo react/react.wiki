@@ -237,5 +237,5 @@ to help other developers find pre-built components.
   * **[reactjs-server](https://github.com/DGolubets/reactjs-server):** Renders React components on a server with Nashorn in JVM (Scala)
   * **[react-render-visualizer](https://github.com/redsunsoft/react-render-visualizer):** A visual way to see what is (re)rendering and why.
   * **[Haskell Websockets React Game of Score](https://www.fpcomplete.com/user/dschalk/Websockets%20Game%20of%20Score):** React with a Haskell websockets server.
-  * **[https://github.com/dschalk/mobservable-monads](https://github.com/dschalk/mobservable-monads):** Maybe just toys, but these are reactive 'monads' in a React.js framework.A demo is online at [http://transcendent.ninja](http://transcendent.ninja).
+  * **[https://github.com/dschalk/javascript-monads](https://github.com/dschalk/javascript-monads):** As this project matures, the monads are becoming more than mere toys. React is used in unorthodox ways, so if you want to use React the way they do at Facebook, this is not for you. A demo is online at [http://transcendent.ninja](http://transcendent.ninja).
   * **[ReactCSS](http://reactcss.com/):** The way CSS in React should be
