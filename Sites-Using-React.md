@@ -35,7 +35,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Casalova](https://www.casalova.ca/)
 * [Century 21 Asten](http://www.astenonline.com/)
 * [Chegg](http://www.chegg.com/)
-* [Cheche](http://www.cheche365.com/)
 * [Chute](http://www.getchute.com/)
 * [Commission Junction](http://www.cj.com/)
 * [Chloi Inc](http://chloi.io/)
