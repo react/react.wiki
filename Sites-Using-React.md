@@ -237,6 +237,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Upclose](https://upclose.me)
 * [Venmo](https://venmo.com/)
 * [Verbling](https://www.verbling.com/)
+* [Verkkokauppa.com](https://m.verkkokauppa.com/)
 * [Versal](https://versal.com/)
 * [Vida Digital](https://vidadigital.com.mx/)
 * [Vimla](https://vimla.se)
