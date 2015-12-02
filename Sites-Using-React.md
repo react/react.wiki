@@ -306,6 +306,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [JetThoughts](http://www.jetthoughts.com) - Ruby on Rails Consultancy, building their App frontend with React and react-rails.
 * [Lawn Chair](http://lawnchair.io) - Design and software development studio based in New Orleans
 * [Lemanse Oy](http://lemanse.fi) - Quality React trainings, courses and coaching in Finland.
+* [Logo Ping](http://www.logoping.co.uk/) - A logo design, web and app development company in London, UK.
 * [Namespace OÜ](http://namespace.ee) - Full stack software development studio from Estonia. We build prototypes and business software in Django and React.
 * [Object Partners](https://www.objectpartners.com) - Full stack consultancy. We provide [ReactJS Training](https://objectpartners.com/training/reactjsworkshop). Sponsor of [React Chicago](http://www.meetup.com/React-Chicago). Offices in Minneapolis, Omaha & Chicago.
 * [Pliosoft](http://www.pliosoft.com) - We build sites and admin pages using react for our customers and our own products. 
