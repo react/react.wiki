@@ -23,7 +23,7 @@ If you want your project on this list, or think one of these projects should be 
 
 
 ### Build Tools
-  * **[react-ui-builder](https://www.npmjs.com/package/react-ui-builder):** This tool is a visual builder of React JS components for your web application. Then you can generate a source code of new component from the combination. The source code of newly created component can be edited right in the builder or in your favorite IDE it doesn't matter for builder, the source code will be automatically compiled and reloaded in builder's pages.
+  * **[Structor](https://www.npmjs.com/package/structor):** This tool is a a user interface builder for node.js Web applications with React UI. Structor is former React UI Builder. If you are not familiar with React UI Builder you can watch the video here: [React UI Builder Video](https://www.youtube.com/watch?v=5nqOFSjXKPI). 
   * **[ReactiPy](https://github.com/logandhead/reactipy):** Compile react components on the server using Python
   * **[react-jsx](https://github.com/bigpipe/react-jsx):** Compile and use JSX as stand-alone templates that can run server-side and client side!
   * **[coffee-react](https://github.com/jsdf/coffee-react):** Write JSX code within Coffeescript!
