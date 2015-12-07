@@ -57,6 +57,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Domain](http://www.domain.com.au/)
 * [Dropbox](https://www.dropbox.com/)
 * [EdSurge](https://www.edsurge.com/)
+* [EF Educational Tours](http://www.eftours.com/)
 * [Electric Cloud](http://electric-cloud.com/)
 * [EMEX](https://energymarketexchange.com/)
 * [ENCODE](https://www.encodeproject.org/) - Encyclopedia of DNA Elements ([source code](https://github.com/ENCODE-DCC/encoded))
