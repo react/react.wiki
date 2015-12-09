@@ -18,6 +18,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Asana](https://www.asana.com/)
 * [Assembly](https://assembly.com/)
 * [Atlassian](https://www.atlassian.com/)
+* [Avant](https://www.avant.com/)
 * [Backpack](https://backpackbang.com/)
 * [BBC](http://www.bbc.co.uk/)
 * [BetBetr](https://www.betbetr.com/)
