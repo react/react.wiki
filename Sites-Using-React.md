@@ -253,7 +253,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [WhatsApp](https://web.whatsapp.com/)
 * [Wired](http://www.wired.com)
 * [Wix](http://www.wix.com/)
-* [WordPress](https://wordpress.com)
+* [WordPress.com](https://wordpress.com)
 * [WorkXpress](http://www.workxpress.com) - Build sophisticated business applications without writing code!
 * [Yahoo](https://www.yahoo.com/)
 * [YPlan](https://www.yplanapp.com/)
