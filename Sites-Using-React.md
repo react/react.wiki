@@ -18,6 +18,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Asana](https://www.asana.com/)
 * [Assembly](https://assembly.com/)
 * [Atlassian](https://www.atlassian.com/)
+* [Automattic](http://ma.tt/2015/11/dance-to-calypso/)
 * [Avant](https://www.avant.com/)
 * [Backpack](https://backpackbang.com/)
 * [BBC](http://www.bbc.co.uk/)
