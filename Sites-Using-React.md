@@ -182,6 +182,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Rackspace Cloud Control Panel](https://mycloud.rackspace.com/)
 * [Rally Software](http://www.rallydev.com/)
 * [Ralph Lauren](http://m.ralphlauren.com/)
+* [Rapid7](http://www.rapid7.com/)
 * [React.rocks](http://react.rocks)
 * [Recurly](http://recurly.com/)
 * [Reddit](http://www.reddit.com/)
