@@ -319,6 +319,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Infinite Networks](https://www.infinite.net.au) — Building scalable global apps using React including using it ourselves for our own client portal
 * [iSeatz](http://iseatz.com) - Building booking engines for Fortune 100 companies.
 * [JetThoughts](http://www.jetthoughts.com) - Ruby on Rails Consultancy, building their App frontend with React and react-rails.
+* [JoliCode](http://jolicode.com/) - Web and mobile agency based in Paris
 * [Lawn Chair](http://lawnchair.io) - Design and software development studio based in New Orleans
 * [Lemanse Oy](http://lemanse.fi) - Quality React trainings, courses and coaching in Finland.
 * [Logo Ping](http://www.logoping.co.uk/) - A logo design, web and app development company in London, UK.
