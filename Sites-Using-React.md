@@ -15,6 +15,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Alipay](http://www.alipay.com/)
 * [Ant Design](http://ant.design/)
 * [AnyList](https://www.anylistapp.com/)
+* [ARTE](https://www.arte.tv/guide/en/) - Video site for the ARTE french/german TV channel
 * [Asana](https://www.asana.com/)
 * [Assembly](https://assembly.com/)
 * [Atlassian](https://www.atlassian.com/)
