@@ -9,6 +9,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [AddThis](http://www.addthis.com/)
 * [ADN](http://adn.agency/)
 * [AdRoll](http://adroll.com) - AdRoll Prospecting UI, [component library](http://tech.adroll.com/blog/frontend/2015/11/12/rollup-react-and-npm-at-adroll.html)
+* [Afterclasse](http://www.afterclasse.fr/) - Educational website for french students
 * [Aha!](http://www.aha.io/)
 * [Amaze UI](http://amazeui.org/react/) (in Chinese)
 * [AirBnB](https://www.airbnb.com/)
@@ -116,6 +117,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Kupibilet](https://www.kupibilet.ru/)
 * [Laurel & Wolf](https://www.laurelandwolf.com/)
 * [Layer](https://layer.com/)
+* [Lelivrescolaire](http://www.lelivrescolaire.fr/) - Digital scholar books for french students
 * [Lithium Technologies](http://www.lithium.com/)
 * [LikeYOYO](https://likeyoyo.com)
 * [LockedOn](http://www.lockedon.com/)
