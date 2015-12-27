@@ -117,3 +117,6 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 * [Seattle React.js, WA](http://www.meetup.com/seattle-react-js/)
 * [SF React Native Meetup - San Francisco, CA](http://www.meetup.com/SF-React-Native-Meetup/)
 * [SoCal ReactJS - Los Angeles, CA](http://www.meetup.com/socal-react/)
+
+## Vietnam
+* [React Ha Noi](http://www.meetup.com/Ha-Noi-React-Vietnam-group-Meetup/)
