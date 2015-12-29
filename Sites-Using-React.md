@@ -232,6 +232,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Taykey](http://www.taykey.com/) - Web components in web apps, New Self-service platform
 * [Taobao淘宝网](http://www.taobao.com/)
 * [Teradek](http://core.teradek.com)
+* [Tesla Motors](https://www.teslamotors.com/careers/) - Careers Portal for Tesla Motors, Inc.
 * [Tune Transcriber](https://www.tunetranscriber.com) - Slow down songs to learn how they are played
 * [The Movie Game](http://themoviega.me)
 * [The New York Times](http://www.nytimes.com/)
