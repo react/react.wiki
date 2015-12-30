@@ -270,6 +270,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Wix](http://www.wix.com/)
 * [WordPress.com](https://wordpress.com)
 * [WorkXpress](http://www.workxpress.com) - Build sophisticated business applications without writing code!
+* [Wunderflats](http://wunderflats.com) - Rent a furnished apartment for 1 month or more!
 * [Yahoo](https://www.yahoo.com/)
 * [YPlan](https://www.yplanapp.com/)
 * [YPY一拍一](https://ypy.douban.com/)
