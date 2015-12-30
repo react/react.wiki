@@ -116,6 +116,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Klarna](http://www.klarna.com)
 * [Kordio](https://www.kordio.com)
 * [Kupibilet](https://www.kupibilet.ru/)
+* [Kongge 空格](http://www.kongge.com)
 * [Laurel & Wolf](https://www.laurelandwolf.com/)
 * [Layer](https://layer.com/)
 * [Lelivrescolaire](http://www.lelivrescolaire.fr/) - Digital scholar books for french students
@@ -276,7 +277,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Zugata](https://app.zugata.com/)
 * [Zvooq] (http://www.zvooq.ru)
 * [Zignal](http://zignal.co/) - Community generated mobile network coverage maps.
-* [空格](http://www.kongge.com)
 
 ## Apps
 
