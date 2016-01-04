@@ -61,6 +61,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Dogeminer](https://dogeminer.se/)
 * [Domain](http://www.domain.com.au/)
 * [Dropbox](https://www.dropbox.com/)
+* [Dfyoo - 笛风假期](http://dfyoo.com)
 * [EdSurge](https://www.edsurge.com/)
 * [EF Educational Tours](http://www.eftours.com/)
 * [Electric Cloud](http://electric-cloud.com/)
