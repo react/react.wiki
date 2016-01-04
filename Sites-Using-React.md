@@ -343,6 +343,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Namespace OÜ](http://namespace.ee) - Full stack software development studio from Estonia. We build prototypes and business software in Django and React.
 * [Object Partners](https://www.objectpartners.com) - Full stack consultancy. We provide [ReactJS Training](https://objectpartners.com/training/reactjsworkshop). Sponsor of [React Chicago](http://www.meetup.com/React-Chicago). Offices in Minneapolis, Omaha & Chicago.
 * [Pliosoft](http://www.pliosoft.com) - We build sites and admin pages using react for our customers and our own products. 
+* [Rangle.io](http://rangle.io) - We are JavaScript Experts Rewriting the Web
 * [Railslove](http://railslove.com) - We love building web applications!
 * [Red Badger](http://red-badger.com) - Currently building three m-m websites for clients using React, including the worlds largest online grocery store.
 * [Redradix](http://redradix.com) - We help you have a better business through the use of technology. React/Flux/Redflow/Node/Clojure/ClojureScript/Rails.
