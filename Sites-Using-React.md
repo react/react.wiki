@@ -272,6 +272,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [WDTio](https://wdt.io/) - watchdog timers for monitoring cron jobs and web servers
 * [WhatsApp](https://web.whatsapp.com/)
 * [Wired](http://www.wired.com)
+* [Wirki](https://wirki.com)
 * [Wix](http://www.wix.com/)
 * [WordPress.com](https://wordpress.com)
 * [WorkXpress](http://www.workxpress.com) - Build sophisticated business applications without writing code!
@@ -328,6 +329,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Brooklyn United](http://brooklynunited.com) - Full service agency building websites and applications with React, Relay, and Flux.
 * [ButterCloud](http://buttercloud.com) - Building both home grown and client projects using React via ClojureScript.
 * [Formidable Labs](http://formidablelabs.com) - Building applications in React for Fortune 5 companies and startups alike. Also contributing to React OSS with [Radium](https://github.com/FormidableLabs/radium) and [Biff](https://github.com/FormidableLabs/biff)
+* [Good Design & Code](http://builtbygood.co) - We make stuff for the web for agencies and startups. (Based in Jackson, MS)
 * [HZDG](http://www.hzdg.com/) - A full service integrated marketing communications agency located in DC, NYC, Baltimore and Santa Cruz.
 * [Infinite Networks](https://www.infinite.net.au) — Building scalable global apps using React including using it ourselves for our own client portal
 * [iSeatz](http://iseatz.com) - Building booking engines for Fortune 100 companies.
