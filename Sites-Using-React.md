@@ -277,7 +277,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Wired](http://www.wired.com)
 * [Wirki](https://wirki.com)
 * [Wix](http://www.wix.com/)
-* [WordPress.com](https://wordpress.com)
+* [WordPress.com](https://wordpress.com) - [source code](https://github.com/Automattic/wp-calypso)
 * [WorkXpress](http://www.workxpress.com) - Build sophisticated business applications without writing code!
 * [Wunderflats](http://wunderflats.com) - Rent a furnished apartment for 1 month or more!
 * [Yahoo](https://www.yahoo.com/)
