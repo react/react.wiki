@@ -77,7 +77,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [FaithStreet](http://www.faithstreet.com)
 * [FeedHop](http://feedhop.io/)
 * [Feedly] (http://feedly.com/)
-* [FiftyThree/Mix](https://mix.fiftythree.com)
 * [FINN](http://www.finn.no/)
 * [Fivhter](https://www.fivhter.com/)
 * [Flexport](https://www.flexport.com)
@@ -165,6 +164,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [PaddleGuru](https://paddleguru.com/)
 * [Pairyo](http://pairyo.com/) - Social network of next generation
 * [Palo Alto Software](https://paloalto.com/)
+* [Paper by FiftyThree](https://paper.fiftythree.com)
 * [Paperless Post](https://www.paperlesspost.com/)
 * [Patience](http://www.patience.io/)
 * [Paypal](https://www.paypal-engineering.com/2015/04/27/isomorphic-react-apps-with-react-engine/)
