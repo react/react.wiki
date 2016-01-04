@@ -196,6 +196,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Ralph Lauren](http://m.ralphlauren.com/)
 * [Rapid7](http://www.rapid7.com/)
 * [React.rocks](http://react.rocks)
+* [Recruiterbox](https://recruiterbox.com)
 * [Recurly](http://recurly.com/)
 * [Reddit](http://www.reddit.com/)
 * [Redfin](https://www.redfin.com/)
