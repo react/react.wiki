@@ -105,6 +105,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [IMDb](http://imdb.com)
 * [Imgur](http://imgur.com/)
 * [Inkmonk](https://inkmonk.com)
+* [Instacart](https://www.instacart.com/)
 * [Instagram](http://instagram.com/)
 * [Instructure](http://instructure.com)
 * [Intuit](http://intuit.com)
