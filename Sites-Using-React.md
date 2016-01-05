@@ -1,6 +1,5 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit).
 
-* [51visa.com](https://c.51visa.com/visahelper) - Online visa service (in Chinese)
 * [6play](http://beta.6play.fr) - Video site for the "M6" french TV channel
 * [6rooms](http://m.v.6.cn)
 * [90min](http://90min.com)
