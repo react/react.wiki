@@ -32,7 +32,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Box](http://www.box.com/)
 * [Brand.ai](https://brand.ai)
 * [Brigade](https://www.brigade.com/)
-* [BuyerZone](http://www.buyerzone.com/)
+* [BuyerZone](http://www.buyerzone.com/) BuyerZone's core Request for Quote application is using ReactJS and Redux
 * [C5/mail](https://www.c5mail.com/)
 * [Cache](http://www.trycache.co/)
 * [Canopy](https://www.canopytax.com/)
