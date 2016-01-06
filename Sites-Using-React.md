@@ -140,6 +140,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [marvos.bike](https://marvos.bike) - A bike mashup site of Strava, Youtube, Flickr & Tumblr API's
 * [MaSalledeSport](http://www.masalledesport.com/)
 * [Mblur](http://mblur.com/)
+* [Meduza](http://meduza.io)
 * [Meituan](http://www.meituan.com)
 * [Maxwell Health](http://www.maxwellhealth.com)
 * [Minerva Project](http://www.minervaproject.com)
