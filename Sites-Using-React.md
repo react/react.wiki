@@ -43,6 +43,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Chute](http://www.getchute.com/)
 * [Commission Junction](http://www.cj.com/)
 * [Chloi Inc](http://chloi.io/)
+* [ClearStory Data](http://www.clearstorydata.com)
 * [CloudFlare](http://www.cloudflare.com/)
 * [CMN.com](http://www.cmn.com/)
 * [Codecademy](http://www.codecademy.com/)
