@@ -129,6 +129,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Lithium Technologies](http://www.lithium.com/)
 * [LikeYOYO](https://likeyoyo.com)
 * [LockedOn](http://www.lockedon.com/)
+* [Luxemburger Wort](http://www.wort.lu/)
 * [MadMobile](http://madmobile.com/)
 * [Math Notepad](http://mathnotepad.com/)
 * [Mattermark](http://mattermark.com/)
