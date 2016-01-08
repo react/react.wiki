@@ -369,6 +369,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Synapse Studios](https://www.synapsestudios.com/) - Custom web applications designed, developed and tested in Phoenix, Arizona.
 * [Tourplus](https://www.tourplus.my/) - A online platform for travelers to discover and plan their trip. 
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
+* [ustwo](https://www.ustwo.com/) - A digital product studio (NYC, London, Malmo, Sydney)
 * [Uxiliary](http://uxiliary.com/) - We love bringing our clients into the future with React and ES6!
 * [VacuumLabs](http://vacuumlabs.com/) - Building offline-first applications for international customers.
 * [W&Co](http://winfieldco.com/) - We are an interactive design and development studio based in New York City
