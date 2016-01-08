@@ -246,6 +246,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Talk by Teambition](https://talk.ai)
 * [Taykey](http://www.taykey.com/) - Web components in web apps, New Self-service platform
 * [Taobao淘宝网](http://www.taobao.com/)
+* [Tenon](https://www.tenon.io)
 * [Teradek](http://core.teradek.com)
 * [Tesla Motors](https://www.teslamotors.com/careers/) - Careers Portal for Tesla Motors, Inc.
 * [The Movie Game](http://themoviega.me)
