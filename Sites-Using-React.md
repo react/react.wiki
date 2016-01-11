@@ -51,6 +51,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Cotap](https://www.cotap.com/)
 * [Coursera](https://www.coursera.org/)
 * [Craftsy](http://www.craftsy.com/)
+* [Creze](https://www.creze.com/)
 * [China Telecom Cloud](http://www.ctyun.cn/buy/cloud)
 * [crontab.guru](http://crontab.guru) - Editor for cron schedules
 * [CustomInk](http://www.customink.com/)
