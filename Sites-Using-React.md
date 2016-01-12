@@ -336,6 +336,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [650Apps](http://650apps.com) - Silicon Valley based product design software development firm. Clients range from Global Fortune 100 Companies to award-winning startups
 * [Abilian](https://www.abilian.com/) - French open source software vendor and professional services company uses Ract in some of its current projects
 * [ADN Studio](https://adn.agency/) — Responsive digital products development and support
+* [altima°](http://www.altima-agency.com/) - French leading e-commerce agency
 * [Arkency](http://arkency.com) - Ruby/Rails/React consulting agency. We've created [React Koans](https://github.com/arkency/reactjs_koans) and share our knowledge on [React Kung Fu](http://reactkungfu.com). We wrote [*Rails meets React.js*](http://blog.arkency.com/rails-react/) and [*React.js by example*](http://reactkungfu.com/react-by-example/) books. Our area of expertise is working with legacy apps and startups - we're ready to help you with React.js and Ruby/Rails-based backends - just [contact us](http://arkency.com).
 * [BigBinary](http://bigbinary.com) - Ruby on Rails Consultancy, building their App frontend with React and react-rails. Also running a [free screencast series](http://videos.bigbinary.com/categories/react) on React.
 * [Bletchley Park](http://bletchley.co/) – Design and Engineering
