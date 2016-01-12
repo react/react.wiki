@@ -300,7 +300,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 
 ## Apps
 
-* [OnePager](http://getonepager.com/) - Cross Platform one page website builder. Available for WordPress and Joomla! coming.
 * [Atom Editor](https://atom.io/)
 * [Avocode](http://avocode.com/)
 * [Between for PC](http://between.us/pc/)
@@ -310,20 +309,22 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Clustter](http://www.clustter.in) - News Aggregator
 * [ctlmngr](https://ctlmngr.herokuapp.com/) ([source code](https://github.com/passy/ctlmngr))
 * [Diaporama Maker](https://github.com/gre/diaporama-maker)
+* [Dodo Point](http://dodopoint.com)
 * [EclecticIQ Platform](https://www.eclecticiq.com/platform.html) - Cyber Threat Intelligence Platform built with React, Flux, Immutable.js, ES6, Webpack
 * [Emporio](http://pliosoft.com/emporio) - Point of sale system whose front-end is entirely made from React components
 * [Firefox Hello - Mozilla](https://blog.mozilla.org/standard8/2015/02/09/firefox-hello-desktop-behind-the-scenes-flux-and-react/)
 * [Gitify](http://www.gitify.io/) - GitHub Notifications on your menu bar
+* [Implisit](https://insights.implisit.com)
 * [Kitematic](https://kitematic.com/)
-* MobileIron Insight ([Google Play](https://play.google.com/store/apps/details?id=com.mobileiron.insight&hl=en), [App Store](https://itunes.apple.com/us/app/mobileiron-insight/id890667964))
 * [Koncept](https://konceptapp.com) - Usability Testing Service on Fully Interactive Prototypes
+* [OnePager](http://getonepager.com/) - Cross Platform one page website builder. Available for WordPress and Joomla! coming.
 * [Piggybank](http://getpiggybank.com) — Chores and Allowance reimagined.
 * [Pixate](http://www.pixate.com) — Mobile Interaction Design Tool
 * [Toto.nl](https://m.toto.nl) - Mobile Web App - only accesible from mobile
 * [Vivaldi Browser](http://www.vivaldi.com)
+* MobileIron Insight ([Google Play](https://play.google.com/store/apps/details?id=com.mobileiron.insight&hl=en), [App Store](https://itunes.apple.com/us/app/mobileiron-insight/id890667964))
 * VuHaus ([Google Play](https://play.google.com/store/apps/details?id=com.vuhaus.mobile&hl=en), [App Store](https://itunes.apple.com/us/app/vuhaus-come-in.-see-the-music./id984534957?mt=8))
-* [Dodo Point](http://dodopoint.com)
-* [Implisit](https://insights.implisit.com)
+
 
 ## Data Visualizations
 
