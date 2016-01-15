@@ -26,6 +26,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [BetBetr](https://www.betbetr.com/)
 * [Beyondpad](http://www.beyondpad.com/)
 * [BigRentz](http://www.bigrentz.com/)
+* [BillGuard](http://www.billguard.com/)
 * [Billogram](https://www.billogram.com)
 * [Bloom Perfumery](https://bloomperfume.co.uk/)
 * [BoomTown](http://www.boomtownroi.com/)
