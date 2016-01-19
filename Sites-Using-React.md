@@ -292,6 +292,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Wired](http://www.wired.com)
 * [Wirki](https://wirki.com)
 * [Wix](http://www.wix.com/)
+* [Wolfram Alpha](http://blog.wolfram.com/2016/01/19/announcing-wolfram-programming-lab/)
 * [WordPress.com](https://wordpress.com) - [source code](https://github.com/Automattic/wp-calypso)
 * [WorkXpress](http://www.workxpress.com) - Build sophisticated business applications without writing code!
 * [Wunderflats](http://wunderflats.com) - Rent a furnished apartment for 1 month or more!
