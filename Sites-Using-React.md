@@ -191,6 +191,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Polymi](https://www.polymi.com) - Create banners for [Facebook Mobile App Installs] (https://www.polymi.com/#!/projects/558235fada90df12005870c0/creative-templates), [Twitter Mobile App Installs] (https://www.polymi.com/#!/projects/558235f8da90df12005870bf/creative-templates) and more
 * [Posiq](http://www.posiq.net/)
 * [PowerReviews](http://www.powerreviews.com/)
+* [Practo HelthFeed](https://www.practo.com/healthfeed)
 * [Prism Skylabs](https://prism.com/)
 * [Procore](https://procore.com/)
 * [ProductBoard](http://www.productboard.com/)
