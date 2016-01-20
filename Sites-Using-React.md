@@ -267,6 +267,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Tourplus](https://www.tourplus.my/en/)
 * [Traitify Developer Portal](http://developer.traitify.com/)
 * [trainline](https://www.thetrainline.com/)
+* [Trulia](http://www.trulia.com/)
 * [Trunk Club](https://www.trunkclub.com/)
 * [Tune Transcriber](https://www.tunetranscriber.com) - Slow down songs to learn how they are played
 * [TvTag](http://tvtag.com/)
