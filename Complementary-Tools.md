@@ -185,6 +185,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[React-TimeAgo](https://www.npmjs.org/package/react-timeago)** A minimal live updating Time Ago component that smartly converts any time to a ‘ago’ or ‘from now’ format and keeps it updated.
   * **[react-maps](http://iamdanfox.github.io/react-maps/)** Embed Google Maps. Supports markers, polylines and programmatic mutation.
   * **[material-ui](http://material-ui.com)** A set of React Components that implement Google's Material Design.
+  * **[Ant Design of React](http://ant.design/docs/react/introduce)** An enterprise-class UI design language and React-based implementation.
   * **[react-tappable](https://github.com/JedWatson/react-tappable)** A Tappable React Component that provides native-feeling onTap events for mobile React apps
   * **[react-tour-guide](https://github.com/jakemmarsh/react-tour-guide)**A ReactJS mixin to give new users a popup-based tour of your application
   * **[react-contentEditable](https://github.com/liamzebedee/reactjs-contenteditable)** Example component for contentEditable elements
