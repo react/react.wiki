@@ -59,6 +59,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [CustomInk](http://www.customink.com/)
 * [Dailymatons.com](http://www.dailymatons.com/)
 * [Dailymotion](http://www.dailymotion.com/)
+* [Datadog](http://www.datadog.com/)
 * [Debitoor Studio for Accountants](https://studio.debitoor.com/)
 * [Deezer](http://deezer.com/)
 * [Directly](http://directly.com/)
