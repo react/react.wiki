@@ -290,6 +290,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Wagon](http://www.wagonhq.com/)
 * [WDTio](https://wdt.io/) - watchdog timers for monitoring cron jobs and web servers
 * [Webpass](http://www.webpass.net/)
+* [wehkamp](http://www.wehkamp.com/) - Largest online retailer in The Netherlands
 * [WhatsApp](https://web.whatsapp.com/)
 * [Wired](http://www.wired.com)
 * [Wirki](https://wirki.com)
@@ -389,5 +390,6 @@ Building scalable global apps using React including using it ourselves for our o
 * [Uxiliary](http://uxiliary.com/) - We love bringing our clients into the future with React and ES6!
 * [VacuumLabs](http://vacuumlabs.com/) - Building offline-first applications for international customers.
 * [W&Co](http://winfieldco.com/) - We are an interactive design and development studio based in New York City
+* [Xebia](http://www.xebia.com/) - Software Development Done Right
 * [YLD!](https://yld.io) — Enterprise Digital Transformations based on a solid software engineering approach using React and Node.
 * [ZehnerGroup](http://www.zehnergroup.com/) - A digital design and technology group that partners with startups and brands to create innovation through the latest in web and mobile tech.
