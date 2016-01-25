@@ -142,7 +142,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Magazon](http://magazon.net/)
 * [Maizuo](http://m.maizuo.com/)
 * [Mapbox](https://www.mapbox.com/)
-* [Map JSON Generator](http://lab.unshift.xyz/map-json-generator/)
+* [Map JSON Generator](http://lab.unshift.xyz/map-json-generator/) - Draw markers, polylines, shapes and generate JSON
 * [Marvel App](https://marvelapp.com/)
 * [marvos.bike](https://marvos.bike) - A bike mashup site of Strava, Youtube, Flickr & Tumblr API's
 * [MaSalledeSport](http://www.masalledesport.com/)
