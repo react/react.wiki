@@ -244,6 +244,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Southern Railway](https://ticket.southernrailway.com)
 * [Squarespace](http://www.squarespace.com/)
 * [Spark Pay](https://www.sparkpay.com/sellonline)
+* [Stack Overflow Careers](http://business.stackoverflow.com/careers/us/platform/customer-support)
 * [Stampsy](http://stampsy.com/)
 * [Storehouse](https://www.storehouse.co/)
 * [Storenvy](https://www.storenvy.com/)
