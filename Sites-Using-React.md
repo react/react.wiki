@@ -26,7 +26,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [BBC](http://www.bbc.co.uk/)
 * [BetBetr](https://www.betbetr.com/)
 * [Beyondpad](http://www.beyondpad.com/)
-* [BigDecisions](http://www.bigdecisions.com)
+* [BigDecisions](http://www.bigdecisions.com) - Used React+Flux for calculators.
 * [BigRentz](http://www.bigrentz.com/)
 * [BillGuard](http://www.billguard.com/)
 * [Billogram](https://www.billogram.com)
