@@ -68,6 +68,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Distiller](http://distiller.io/)
 * [Dogeminer](https://dogeminer.se/)
 * [Domain](http://www.domain.com.au/)
+* [Domai.nr](https://domainr.com/)
 * [Dropbox](https://www.dropbox.com/)
 * [Dfyoo - 笛风假期](http://dfyoo.com)
 * [EdSurge](https://www.edsurge.com/)
