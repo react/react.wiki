@@ -287,6 +287,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [University of Cincinnati] (http://www.uc.edu/catalyst)
 * [Unverschämt](http://unverschaemt.net)
 * [Upclose](https://upclose.me)
+* [Vetcove](https://www.vetcove.com)
 * [Venmo](https://venmo.com/)
 * [Verbling](https://www.verbling.com/)
 * [Verkkokauppa.com](https://m.verkkokauppa.com/)
