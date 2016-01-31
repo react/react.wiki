@@ -112,7 +112,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Finch](http://stoodder.github.io/finchjs/)**
   * **[flux-router-component](https://github.com/yahoo/flux-router-component)** React components and mixins for router related features that work for applications with Flux architecture
   * **[react-mini-router](https://github.com/larrymyers/react-mini-router)** A minimal URL router mixin.
-  * **[YARR](https://www.npmjs.org/package/yarr.js)** ‘Yet Another React Router’ - a minimal router for react (~1200 bytes) with an express.js like API - forked from page.js
+  * **[YARR](https://www.npmjs.org/package/yarr.js)** ‘Yet Another React Router’ - a minimal router for react (~1200 bytes) with an express.js like API - forked from page.js, both currently abandoned. Not functioning in React 0.14+.
   * **[react-router-component](https://github.com/andreypopp/react-router-component)** Declarative routing.
 
 ## Model Management
