@@ -1,6 +1,5 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit).
 
-
 * [haoduoshipin](http://haoduoshipin.com/) - Web Dev Videos by happypeter
 * [51VISA](https://c.51visa.com/visahelperjp) - Online visa application service
 * [6play](http://beta.6play.fr) - Video site for the "M6" french TV channel
@@ -276,6 +275,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Tilt](https://www.tilt.com)
 * [Timerepublik](https://www.timerepublik.com/)
 * [TMdict](http://tmdict.com/en/)
+* [Tonic](https://tonicdev.com)
 * [Tourplus](https://www.tourplus.my/en/)
 * [Traitify Developer Portal](http://developer.traitify.com/)
 * [trainline](https://www.thetrainline.com/)
