@@ -68,6 +68,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Deezer](http://deezer.com/)
 * [Directly](http://directly.com/)
 * [Distiller](http://distiller.io/)
+* [Docker] (http://hub.docker.com)
 * [Dogeminer](https://dogeminer.se/)
 * [Domain](http://www.domain.com.au/)
 * [Domai.nr](https://domainr.com/)
