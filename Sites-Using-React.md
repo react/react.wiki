@@ -13,6 +13,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Afterclasse](http://www.afterclasse.fr/) - Educational website for french students
 * [Aha!](http://www.aha.io/)
 * [Amaze UI](http://amazeui.org/react/) (in Chinese)
+* [Angie's List](https://www.angieslist.com)
 * [Airbnb](https://www.airbnb.com/)
 * [Alipay](http://www.alipay.com/)
 * [Ant Design](http://ant.design/)
