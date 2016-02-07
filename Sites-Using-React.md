@@ -373,6 +373,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [ElifTech](http://www.eliftech.com) - Software development using modern technology like react.js and node.js.
 * [Formidable Labs](http://formidablelabs.com) - Building applications in React for Fortune 5 companies and startups alike. Also contributing to React OSS with [Radium](https://github.com/FormidableLabs/radium) and [Biff](https://github.com/FormidableLabs/biff)
 * [Good Design & Code](http://builtbygood.co) - We make stuff for the web for agencies and startups. (Based in Jackson, MS)
+* [GorillaLogic](https://gorillalogic.com/) - Agile. Unstoppable. We specialize in full-stack, end-to-end development for web, mobile and enterprise apps.
 * [HZDG](http://www.hzdg.com/) - A full service integrated marketing communications agency located in DC, NYC, Baltimore and Santa Cruz.
 * [Infinite Networks](https://www.infinite.net.au) — Building scalable global apps using React including using it ourselves for our own client portal
 * [Initech Software Services](https://initech.co.il) — We create innovative web and mobile digital products for startups and businesses. We proudly use Python/Django and React for our web projects. Visit us at our site or at our offices at Tel Aviv, Israel. 
