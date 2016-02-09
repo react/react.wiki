@@ -6,6 +6,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [6rooms](http://m.v.6.cn)
 * [90min](http://90min.com)
 * [9flats](https://www.9flats.com/)
+* [Asciinema](https://asciinema.org)
 * [Adazzle](http://www.adazzle.com/)
 * [AddThis](http://www.addthis.com/)
 * [ADN](http://adn.agency/)
