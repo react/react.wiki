@@ -294,6 +294,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Uber] (http://uber.com) - Web App, Support, Clients, 15+ internal apps
 * [UF Showroom] (http://ungforetagsamhet.se/showroom)
 * [Undone](https://www.undone.me)
+* [Uniqlo] (https://m.uniqlo.com/us/) – US mobile site
 * [Uniregistry] (http://uniregistry.com)
 * [University of Cincinnati] (http://www.uc.edu/catalyst)
 * [Unverschämt](http://unverschaemt.net)
