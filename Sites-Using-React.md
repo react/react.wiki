@@ -145,6 +145,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [LikeYOYO](https://likeyoyo.com)
 * [LockedOn](http://www.lockedon.com/)
 * [Luxemburger Wort](http://www.wort.lu/)
+* [Lyft](https://www.lyft.com/)
 * [MadMobile](http://madmobile.com/)
 * [Math Notepad](http://mathnotepad.com/)
 * [Mattermark](http://mattermark.com/)
@@ -267,6 +268,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Talk by Teambition](https://talk.ai)
 * [Taykey](http://www.taykey.com/) - Web components in web apps, New Self-service platform
 * [Taobao淘宝网](http://www.taobao.com/)
+* [Teespring](https://www.teespring.com/)
 * [Tenon](https://www.tenon.io)
 * [Teradek](http://core.teradek.com)
 * [Tesla Motors](https://www.teslamotors.com/careers/) - Careers Portal for Tesla Motors, Inc.
