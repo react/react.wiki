@@ -307,6 +307,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Versal](https://versal.com/)
 * [Vida Digital](https://vidadigital.com.mx/)
 * [Vimla](https://vimla.se)
+* [Visa Checkout](https://secure.checkout.visa.com)
 * [VuHaus](http://www.vuhaus.com/)
 * [Wagon](http://www.wagonhq.com/)
 * [WDTio](https://wdt.io/) - watchdog timers for monitoring cron jobs and web servers
