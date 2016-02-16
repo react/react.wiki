@@ -3,8 +3,8 @@ React is a small library that does one thing well. Here's a list of tools we've 
 If you want your project on this list, or think one of these projects should be removed, [feel free to edit this page](https://github.com/facebook/react/wiki/Complementary-Tools/_edit).
 
 ## Debugging
-
-  * **[React Developer Tools](https://github.com/facebook/react-devtools):** a [Chrome extension](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi?hl=en) that allows you to inspect the React component hierarchy in the Chrome Developer Tools.
+  * **[Atellier](http://scup.github.io/atellier/):** The smartest way to share interactive components with your team.
+  * **[React Developer Tools](https://github.com/facebook/react-devtools):** a [Chrome extension](https://github.com/scup/Atellier) that allows you to inspect the React component hierarchy in the Chrome Developer Tools.
   * **[Pretty Diff](http://prettydiff.com):** a beautifier that supports JSX and can auto-detect it apart from JavaScript. It provides some minimal level of scope analysis by generating a colorful HTML result to identify variables against the scope where they are declared.
 
 ## JSX Integrations
