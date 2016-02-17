@@ -276,6 +276,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Teradek](http://core.teradek.com)
 * [Tesla Motors](https://www.teslamotors.com/careers/) - Careers Portal for Tesla Motors, Inc.
 * [Tmall天猫](https://www.tmall.com/)
+* [The Intercept](https://theintercept.com/)
 * [The Movie Game](http://themoviega.me)
 * [The New York Times](http://www.nytimes.com/)
 * [The Scribbler](http://scribbler.co)
