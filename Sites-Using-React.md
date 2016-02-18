@@ -410,6 +410,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [Skookum](https://www.skookum.com/)
 * [SpiceFactory](http://spicefactory.co) -  Digital Product Development Agency focused on crafting apps from the future today
 * [Studio None](http://studionone.com.au) - A team of curious thinkers and meticulous doers with a focus on the experience at every step of the process.
+* [superhuit](http://superhuit.ch/#!blog) - Passionate Digital Branding Agency who loves working with React & ES6 in Lausanne, Switzerland.
 * [Synapse Studios](https://www.synapsestudios.com/) - Custom web applications designed, developed and tested in Phoenix, Arizona.
 * [Tourplus](https://www.tourplus.my/) - A online platform for travelers to discover and plan their trip. 
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
