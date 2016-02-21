@@ -111,6 +111,8 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [GLSL.io](https://glsl.io/)
 * [Guidebook](http://guidebook.com/ "Guidebook (in 2015 version of their CMS)")
 * [HackerOne](https://hackerone.com/)
+* [Happy Fresh](https://happyfresh.id/) "Online Grocery in 1 Hour - Also available in mobile web soon in 2016!"
+* [Happy Recipe](https://happyrecipe.com/) - The Best Ever Food Recipes
 * [Hashnode](https://hashnode.com)
 * [Hexlet](https://hexlet.io/)
 * [Hey Dot](http://heydot.co)
