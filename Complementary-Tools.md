@@ -89,7 +89,8 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-app-boilerplate](https://github.com/christianalfoni/react-app-boilerplate):** Browserify workflow with automatic JSX transformation, dependency handling for fast builds and jasmine test environment.
   * **[nuts](https://github.com/micahlmartin/nuts):** A fully-featured starter kit that uses webpack, react, flux, backbone, mongo, and kue. Includes server-side and client-side rendering.
   * **[generator-rc](https://github.com/react-component/generator-rc):** A scaffold to develop react component quickly.
-  * **[MimosaReactBackbone](https://github.com/dbashford/MimosaReactBackboneTodoList):** A TodoMVC React/Backbone app w/ Mimosa for tooling. 
+  * **[MimosaReactBackbone](https://github.com/dbashford/MimosaReactBackboneTodoList):** A TodoMVC React/Backbone app w/ Mimosa for tooling.
+  * **[TodoMVC - NestedReact](https://github.com/gaperton/todomvc-nestedreact):** TodoMVC React app built with [NestedTypes](https://github.com/Volicon/NestedTypes) and [NestedReact](https://github.com/Volicon/NestedReact).
   * **[react-boilerplate](https://github.com/AbeEstrada/react-boilerplate):** It is a basic React project boilerplate, it uses JSX, React Router, Browserify, Reactify (ES6) and SASS.
   * **[koa-react-full-example](https://github.com/dozoisch/koa-react-full-example)** Boilerplate of a Koa React integration. Also shows a way to integrate koa-passport, react-router and react-bootstrap and a few other common modules. Includes an authentication flow.
   * **[generator-simple-react-browserify](https://github.com/luisrudge/generator-simple-react-browserify)** Really simple React + Browserify app generator for yeoman. Start here if you're trying to actually learn something.
@@ -120,7 +121,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[immutable-di](https://github.com/zerkalica/immutable-di):** Cursor-like state management with power of Dependency Injection.
   * **[react.backbone](https://github.com/usepropeller/react.backbone):** A suite of [Backbone](http://backbonejs.org)-related mixins for [ReactJS](http://facebook.github.io/react/) to provide seamless integration.
   * **[backbone-react-component](https://github.com/magalhas/backbone-react-component):** Use multiple [Backbone](http://backbonejs.org) models and collections with React components both on the client and server sides.
-  * **[react-backbone.glue](https://github.com/Volicon/react-backbone.glue):** Use React component in place of any View, use any existing Views from React components, use existing models instead of React components state. Pass models and collections as components props and update UI on changes.
+  * **[NestedReact](https://github.com/Volicon/NestedReact):** React application architecture with [fast OO models](https://github.com/Volicon/NestedTypes) in the data layer. Support for unidirectional data flow and "pure render", interoperability with Backbone Views.
   * **[flux-stores](https://github.com/ksnabb/flux-stores):** Models and Collections for data storage. Inspired by Backbone Models and Collections.
   * **[cortex](https://github.com/mquan/cortex/):** A JavaScript library for centrally managing data with React.
   * **[caplet](https://github.com/mojo-js/caplet.js/):** A client/server-side model library.
@@ -178,6 +179,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-ladda](https://github.com/jsdir/react-ladda):** React wrapper for Ladda buttons.
   * **[react-scroll-components](https://github.com/jeroencoumans/react-scroll-components):** A set of components and mixins that react to page scrolling.
   * **[react-forms](http://prometheusresearch.github.io/react-forms/):** Form rendering and validation for React
+  * **[valuelink](https://github.com/Volicon/valuelink):** Full-featured two-way data binding and forms validation with extended React links.
   * **[tcomb-form](https://github.com/gcanti/tcomb-form):** Automatically generate form markup, automatic labels and inline validation from a domain model
   * **[react-treeview](https://github.com/chenglou/react-treeview):** Easy, light, flexible tree view.
   * **[react-multiselect](https://github.com/neodon/react-multiselect):** Filter and select from a list of items.
