@@ -31,6 +31,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 ## England (UK)
 * [London React Native Community](http://www.meetup.com/London-React-Native-Community/)
 * [London React User Group](http://www.meetup.com/London-React-User-Group/)
+* [Manchester React User Group](http://www.meetup.com/Manchester-React-User-Group/)
 
 ## France
 * [ReactJS Paris](http://www.meetup.com/ReactJS-Paris/)
