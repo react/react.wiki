@@ -216,6 +216,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[UXCore](http://uxco.re/components/calendar/) (in Chinese):** [UXCore](http://uxco.re/components/calendar/) UXCore components built with React.
 
 ## Miscellaneous
+  * **[react-kefir](https://github.com/rvikmanis/react-kefir):** A library for connecting [Kefir](http://rpominov.github.io/kefir/) streams and observable properties to React components.
   * **[react-bacon](https://github.com/jamesmacaulay/react-bacon):** provides a mixin for using [Bacon.js](https://github.com/baconjs/bacon.js) with React components.
   * **[react-mixin-manager](https://github.com/jhudson8/react-mixin-manager):** A manager for named mixins which allows for defined dependencies (and auto-inclusion of those dependencies), overrideable mixins (3rd party mixins can expose core functionality to be overrideable), and mixin groupings (use a single name to represent a set of mixins)
   * **[react-events](https://github.com/jhudson8/react-events):** A mixin which gives component for managed declaritive event bindings (similar to [Backbone](http://backbonejs.org/) Views).  It has default support for window, refs and DOM.
