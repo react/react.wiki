@@ -104,6 +104,10 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Universal-routed-flux-demo](https://github.com/pierreavizou/universal-routed-flux-demo)** Example app to get started building universal flux applications, with Reactjs, React Router and es6.
   * **[react-starter](https://github.com/aliakakis/react-starter/)** React starter project with ES2015, Browserify, Babel, mobservable.
   * **[react-flux-flow-webpack-jest-es6](https://github.com/msalia/react-flux-flow-webpack-jest-es6)** A complete React, Flux, Flow, Webpack, Jest and ES6 starter kit.
+  * **[react-boilerplate](https://github.com/mxstbr/react-boilerplate)** Quick setup for performance orientated, offline-first React.js applications featuring Redux, hot-reloading, PostCSS, react-router, ServiceWorker, AppCache, FontFaceObserver and Mocha.
+
+
+https://github.com/mxstbr/react-boilerplate
 
 ## Routing
   * **[component-router](https://github.com/in-flux/component-router):** Flux-based routing solution for components
@@ -158,6 +162,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Grommet](http://grommet.io)** The most advanced open source UX framework for enterprise applications.
   * **[React Web](https://github.com/taobaofed/react-web)** A framework for building web apps with React.
   * **[Amaze UI React](https://github.com/amazeui/amazeui-react) (in Chinese):** [Amaze UI](https://github.com/allmobilize/amazeui) components built with React.
+  * **[Belle](https://github.com/nikgraf/belle/):** Configurable React Components with great UX
   * **[Khan Academy's component library](http://khan.github.io/react-components/)**
   * **[Elemental UI](http://elemental-ui.com):** A UI toolkit for React websites and apps, themeable and composed of individually packaged components
   * **[Halogen](http://madscript.com/halogen):** A collection of highly customizable loading spinner animations with React.
