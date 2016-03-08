@@ -358,6 +358,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Emporio](http://pliosoft.com/emporio) - Point of sale system whose front-end is entirely made from React components
 * [Firefox Hello - Mozilla](https://blog.mozilla.org/standard8/2015/02/09/firefox-hello-desktop-behind-the-scenes-flux-and-react/)
 * [Gitify](http://www.gitify.io/) - GitHub Notifications on your menu bar
+* [Gomoku](https://github.com/jeantimex/five-in-a-row) - Turn-based multiuser online game made with React and Socket.io
 * [Implisit](https://insights.implisit.com)
 * [Kitematic](https://kitematic.com/)
 * [Koncept](https://konceptapp.com) - Usability Testing Service on Fully Interactive Prototypes
