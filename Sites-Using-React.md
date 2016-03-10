@@ -1,4 +1,4 @@
-If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit).
+If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
 
 * [haoduoshipin](http://haoduoshipin.com/) - Web Dev Videos by happypeter
 * [51VISA](https://c.51visa.com/visahelperjp) - Online visa application service
