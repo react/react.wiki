@@ -287,6 +287,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Tmall天猫](https://www.tmall.com/)
 * [The Intercept](https://theintercept.com/)
 * [The Movie Game](http://themoviega.me)
+* [The New BLK](http://www.thenewblk.com/)
 * [The New York Times](http://www.nytimes.com/)
 * [The Scribbler](http://scribbler.co)
 * [The Tie Bar](https://www.thetiebar.com)
