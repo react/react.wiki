@@ -90,6 +90,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Evand](https://evand.ir/)
 * [Everplans Web App](https://webapps.everplans.com/#/auth/sign_in)
 * [EveryDollar](http://everydollar.com/)
+* [Everlane](http://everlane.com/)
 * [Expedia](http://www.expedia.com/pictures/) - Expedia Viewfinder Application
 * [EyeEm](https://www.eyeem.com/)
 * [Facebook](https://facebook.com/)
