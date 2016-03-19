@@ -260,6 +260,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Salesforce's Lightning Design System](http://www.lightningdesignsystem.com/#role=regular&status=all)
 * [Sauspiel](https://www.sauspiel.de/)
 * [Savvy](https://savvy.is)
+* [SEEK Company Reviews](https://www.seek.com.au/companies/)
 * [SellerCrowd](http://www.sellercrowd.com/)
 * [Segment](http://segment.social) 
 * [Sentry](http://getsentry.com)
