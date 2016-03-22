@@ -392,6 +392,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 
 ## Agencies/Consultancies using React
 * [27AE60](http://www.27ae60.com/) — We help startups Design, Build & Ship their applications.
+* [500Tech](http://500tech.com) - Israel's leading React & Angular consultancy
 * [650Apps](http://650apps.com) - Silicon Valley based product design software development firm. Clients range from Global Fortune 100 Companies to award-winning startups
 * [Abilian](https://www.abilian.com/) - French open source software vendor and professional services company uses Ract in some of its current projects
 * [ADN Studio](https://adn.agency/) — Responsive digital products development and support
