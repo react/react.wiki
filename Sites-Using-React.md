@@ -191,6 +191,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Netflix](http://netflix.com/)
 * [NFL](https://github.com/nfl?utf8=✓&query=react)
 * [宁皓网](http://ninghao.net/)
+* [Noodles](https://www.getnoodl.es/)
 * [NoRedInk](https://www.noredink.com/)
 * [NPM Click](http://www.npm.click/)
 * [OkCupid](http://www.okcupid.com/) - Online dating platform
