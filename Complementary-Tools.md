@@ -243,6 +243,7 @@ to help other developers find pre-built components.
   * **[react-canvas](https://github.com/Flipboard/react-canvas):** High performance <canvas> rendering for React components by Flipboard
   * **[react-signals](https://github.com/yuanyan/react-signals):** Signals Component for React.
   * **[react-storage](https://github.com/yuanyan/react-storage):** Local Storage Component for React.
+  * **[react-jss](https://github.com/jsstyles/react-jss):** Inject and mount jss styles in React components.
   * **[react-styl](https://github.com/nick/react-styl):** Keep your component CSS and JS in the same file
   * **[react-style](https://github.com/js-next/react-style):** Maintainable styling for React.js components
   * **[react-zeroclipboard-mixin](https://github.com/wizardzloy/react-zeroclipboard-mixin):** React mixin for automatic binding of the ZeroClipboard client to the clipboard action DOM elements
