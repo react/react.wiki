@@ -247,7 +247,7 @@ to help other developers find pre-built components.
   * **[react-styl](https://github.com/nick/react-styl):** Keep your component CSS and JS in the same file
   * **[react-style](https://github.com/js-next/react-style):** Maintainable styling for React.js components
   * **[react-zeroclipboard-mixin](https://github.com/wizardzloy/react-zeroclipboard-mixin):** React mixin for automatic binding of the ZeroClipboard client to the clipboard action DOM elements
-  * **[react-stylist](https://github.com/yuanyan/react-stylist):** Easy styling with React components.
+  * **[barium](https://github.com/yuanyan/barium):** Easy styling with React components.
   * **[react-mask-mixin](https://github.com/borbit/react-mask-mixin):** Input mask for text input.
   * **[django-react](https://github.com/markfinger/django-react):** Server-side rendering of React components for django apps.
   * **[react-engine](https://github.com/paypal/react-engine):** Composite render engine for isomorphic express apps to render both plain react views and react-router views.
