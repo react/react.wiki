@@ -106,6 +106,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Flipboard](https://flipboard.com)
 * [Flipkart](https://www.flipkart.com/)
 * [Fontenelle Forest](http://www.fontenelleforest.org/)
+* [Fortnox](https://www.fortnox.se/)
 * [fotocasa](http://www.fotocasa.es/)
 * [Frinkiac - Simpsons' quote search engine](https://frinkiac.com/)  
 * [Free Code Camp](http://www.freecodecamp.com)
@@ -193,6 +194,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [NFL](https://github.com/nfl?utf8=✓&query=react)
 * [宁皓网](http://ninghao.net/)
 * [Noodles](https://www.getnoodl.es/)
+* [Noxcare](https://noxcare.codemaster.by/)
 * [NoRedInk](https://www.noredink.com/)
 * [NPM Click](http://www.npm.click/)
 * [OkCupid](http://www.okcupid.com/) - Online dating platform
