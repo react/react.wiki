@@ -71,6 +71,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Dailymotion](http://www.dailymotion.com/)
 * [Dapulse](http://www.dapulse.com/)
 * [Datadog](http://www.datadog.com/)
+* [Dataminr](dataminr.com)
 * [Debitoor Studio for Accountants](https://studio.debitoor.com/)
 * [Deezer](http://deezer.com/)
 * [Directly](http://directly.com/)
