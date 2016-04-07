@@ -145,6 +145,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Invintus](http://invintus.com/)
 * [InvoiceWriter](http://www.invoicewriter.net/)
 * [Iodine](http://www.iodine.com/)
+* [issuu](https://issuu.com/) - digital publishing platform
 * [Itele](http://www.itele.fr/)
 * [Jardins de la Poudrière](http://jardins-poudriere.ch/)
 * [Justickets](https://justickets.in)
