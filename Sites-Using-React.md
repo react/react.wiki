@@ -1,5 +1,5 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
-* [ML Frontend](https://github.com/jeff1evesque/machine-learning#programmatic-interface) -
+* [ML Frontend](https://github.com/jeff1evesque/machine-learning) -
  provides dataset management, and SVM fitting/prediction through
  [web-based](https://github.com/jeff1evesque/machine-learning#web-interface), and
  [programmatic](https://github.com/jeff1evesque/machine-learning#programmatic-interface)
