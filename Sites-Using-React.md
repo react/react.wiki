@@ -1,4 +1,9 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
+* [ML Frontend](https://github.com/jeff1evesque/machine-learning#programmatic-interface)
+ provides dataset management and SVM fitting/prediction through
+ [web-based](https://github.com/jeff1evesque/machine-learning#web-interface) and
+ [programmatic](https://github.com/jeff1evesque/machine-learning#programmatic-interface)
+ interfaces.
 * [haoduoshipin](http://haoduoshipin.com/) - Web Dev Videos by happypeter
 * [51VISA](https://c.51visa.com/visahelperjp) - Online visa application service
 * [6play](http://beta.6play.fr) - Video site for the "M6" french TV channel
