@@ -423,6 +423,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Good Design & Code](http://builtbygood.co) - We make stuff for the web for agencies and startups. (Based in Jackson, MS)
 * [GorillaLogic](https://gorillalogic.com/) - Agile. Unstoppable. We specialize in full-stack, end-to-end development for web, mobile and enterprise apps.
 * [HZDG](http://www.hzdg.com/) - A full service integrated marketing communications agency located in DC, NYC, Baltimore and Santa Cruz.
+* [Ideamotiv](https://www.ideamotiv.com) - Create web applications using killer combination of React and Ruby on Rails
 * [Infinite Networks](https://www.infinite.net.au) — Building scalable global apps using React including using it ourselves for our own client portal
 * [Initech Software Services](https://initech.co.il) — We create innovative web and mobile digital products for startups and businesses. We proudly use Python/Django and React for our web projects. Visit us at our site or at our offices at Tel Aviv, Israel. 
 Building scalable global apps using React including using it ourselves for our own client portal
