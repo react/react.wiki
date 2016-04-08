@@ -189,6 +189,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [MineWhat](http://www.minewhat.com) - Retail platform for merchandising intelligence
 * [MixTube](https://mixtube.co)
 * [mPATH](http://mpath.com)
+* [MobiAgent](https://agent.mobilus.me/web/login)
 * [MobileTopup](https://mobiletopup.com/)
 * [Mogujie.Xiaodian](http://www.xiaodian.com/pc/user/login)
 * [MortgageHippo](https://www.mortgagehippo.com/)
