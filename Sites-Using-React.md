@@ -136,7 +136,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Hoodoko](http://hoodoko.com/)
 * [Html2CoffeeReact](http://html2coffee-react.domachine.de)
 * [HubSpot](https://www.hubspot.com/)
-* [Husky-fit](http://www.husky.fit/)
+* [HuskyFit](http://www.husky.fit/)
 * [i-D Cover Archive 1980 to 2015](http://covers.i-d.co)
 * [iBackPacker](http://ibackpacker.com.au) - A Jobs Site for Backpackers
 * [ICX](https://i.cx/)
