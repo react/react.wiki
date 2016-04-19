@@ -106,6 +106,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [EyeEm](https://www.eyeem.com/)
 * [Facebook](https://facebook.com/)
 * [Factlink](https://factlink.com/)
+* [Fancy](https://fancy.com/)
 * [FaithStreet](http://www.faithstreet.com)
 * [FeedHop](http://feedhop.io/)
 * [Feedly] (http://feedly.com/)
