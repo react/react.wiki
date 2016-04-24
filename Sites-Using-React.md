@@ -18,7 +18,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [AddThis](http://www.addthis.com/)
 * [ADN](http://adn.agency/)
 * [AdRoll](http://adroll.com) - AdRoll Prospecting UI, [component library](http://tech.adroll.com/blog/frontend/2015/11/12/rollup-react-and-npm-at-adroll.html)
-* [Afrostream](https://www.afrostream.tv/) - The best African and African-American films and series
+* [Afrostream](https://afrostream.tv/) - The best African and African-American films and series
 * [Afterclasse](http://www.afterclasse.fr/) - Educational website for french students
 * [Aha!](http://www.aha.io/)
 * [Amaze UI](http://amazeui.org/react/) (in Chinese)
