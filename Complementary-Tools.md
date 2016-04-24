@@ -69,7 +69,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[react-component-template](https://github.com/nkbt/react-component-template):** Base for npm-publisheable standalone React Components with tests, ES6 coverage
   * **[Base](https://github.com/adeperio/base):** An open-source, security focused, web application starter kit.
 Built with ReactJS, Flux, Express, and Postgres.
-  * **[este.js](https://github.com/steida/este):** Dev stack and starter kit for functional and universal (browser, server, mobile) React applications
+  * **[Este](https://github.com/este/este):** Dev stack and starter kit for functional and universal (browser, server, mobile) React applications. Everything you need to start is included.
   * **[essential-react](https://github.com/pheuter/essential-react):** A minimal skeleton for building testable React apps using ES6
   * **[jspm-react](https://github.com/capaj/jspm-react):** Lightweight boilerplate on JSPM/Systemjs with hot-reloading modules for the browser
   * **[react-flux-coffeescript-browserify-gulp-demo](https://github.com/dqdinh/react-flux-coffeescript-browserify-gulp-demo):** React, Flux, Coffeescript, Browserify, Watchify, Gulp
