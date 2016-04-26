@@ -161,6 +161,7 @@ https://github.com/mxstbr/react-boilerplate
   * **[reqwest](https://github.com/ded/reqwest):** AJAX all over again. Includes support for xmlHttpRequest, JSONP, CORS, and CommonJS Promises A. Browser support stretches back to IE6.
   * **[react-ajax](https://github.com/yuanyan/react-ajax):** Ajax Request Component for React.
   * **[axios](https://github.com/mzabriskie/axios):** Promise based HTTP client for the browser and node.js.
+  * **[request](https://github.com/request/request):** Simplified HTTP request client.
 
 ## UI Components
   * **[ag-Grid](https://www.ag-grid.com)** Advanced data grid / data table for React.
