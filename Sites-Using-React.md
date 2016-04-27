@@ -167,7 +167,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Klarna](http://www.klarna.com)
 * [Kordio](https://www.kordio.com)
 * [Kupibilet](https://www.kupibilet.ru/)
-* [Kulina](https://kulina.id)
+* [Kulina](https://kulina.id) - online food/catering marketplace.
 * [Kongge 空格](http://www.kongge.com)
 * [Laurel & Wolf](https://www.laurelandwolf.com/)
 * [Layer](https://layer.com/)
