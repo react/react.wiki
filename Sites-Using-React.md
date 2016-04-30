@@ -1,5 +1,5 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
-* [KKStream.com](http://www.kkstream.com.tw)
+* [KKStream.com](http://www.kkstream.com.tw) - Use React + Redux
 * [ML Frontend](https://github.com/jeff1evesque/machine-learning) -
  provides dataset management, and SVM fitting/prediction through
  [web-based](https://github.com/jeff1evesque/machine-learning#web-interface), and
