@@ -57,6 +57,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Cache](http://www.trycache.co/)
 * [Canopy](https://www.canopytax.com/)
 * [Capital One/LevelMoney](https://www.levelmoney.com)
+* [Carbon](http://carbon3d.com/) Carbon's 3D Printer uses React, ThreeJS and ReactThree
 * [Casalova](https://www.casalova.ca/)
 * [Century 21 Asten](http://www.astenonline.com/)
 * [Change Politics](http://www.changepolitics.org/)
