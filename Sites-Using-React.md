@@ -1,5 +1,4 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
-* [KKStream.com](http://www.kkstream.com.tw) - Use React + Redux
 * [ML Frontend](https://github.com/jeff1evesque/machine-learning) -
  provides dataset management, and SVM fitting/prediction through
  [web-based](https://github.com/jeff1evesque/machine-learning#web-interface), and
@@ -19,7 +18,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [AddThis](http://www.addthis.com/)
 * [ADN](http://adn.agency/)
 * [AdRoll](http://adroll.com) - AdRoll Prospecting UI, [component library](http://tech.adroll.com/blog/frontend/2015/11/12/rollup-react-and-npm-at-adroll.html)
-* [Afrostream](https://afrostream.tv/) - The best African and African-American films and series
 * [Afterclasse](http://www.afterclasse.fr/) - Educational website for french students
 * [Aha!](http://www.aha.io/)
 * [Amaze UI](http://amazeui.org/react/) (in Chinese)
@@ -57,7 +55,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Cache](http://www.trycache.co/)
 * [Canopy](https://www.canopytax.com/)
 * [Capital One/LevelMoney](https://www.levelmoney.com)
-* [Carbon](http://carbon3d.com/) Carbon's 3D Printer uses React, ThreeJS and ReactThree
 * [Casalova](https://www.casalova.ca/)
 * [Century 21 Asten](http://www.astenonline.com/)
 * [Change Politics](http://www.changepolitics.org/)
@@ -169,7 +166,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Klarna](http://www.klarna.com)
 * [Kordio](https://www.kordio.com)
 * [Kupibilet](https://www.kupibilet.ru/)
-* [Kulina](https://kulina.id) - online food/catering marketplace.
 * [Kongge 空格](http://www.kongge.com)
 * [Laurel & Wolf](https://www.laurelandwolf.com/)
 * [Layer](https://layer.com/)
@@ -253,7 +249,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Procore](https://procore.com/)
 * [ProductBoard](http://www.productboard.com/)
 * [Producthunt](http://www.producthunt.com/)
-* [Prom Rep](https://promrep.generationtux.com/)
 * [PropertyBook](https://propertybook.ro/)
 * [Pudink](http://www.pudink.com/)
 * [Quartet Health](http://www.quartethealth.com/)
@@ -307,7 +302,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Storehouse](https://www.storehouse.co/)
 * [Storenvy](https://www.storenvy.com/)
 * [Strikingly](https://www.strikingly.com/)
-* [Style & Delight](https://www.styleanddelight.com/)
 * [Stylisted](https://stylisted.com/)
 * [Swipely](https://www.swipely.com/)
 * [Synapse Studios](https://www.synapsestudios.com/)
