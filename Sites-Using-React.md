@@ -280,6 +280,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Routes](http://www.routes.guide/)
 * [Rotaville Rota Software](https://rotaville.com/)
 * [rtbl](http://rtbl.co/)
+* [Solshal](http://www.solshal.com)
 * [Salesforce](https://www.youtube.com/watch?v=xSGuffp0o6E)
 * [Salesforce's Lightning Design System](http://www.lightningdesignsystem.com/#role=regular&status=all)
 * [Sauspiel](https://www.sauspiel.de/)
