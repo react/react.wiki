@@ -139,7 +139,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Hexlet](https://hexlet.io/)
 * [Hey Dot](http://heydot.co)
 * [HipChat](https://www.hipchat.com/)
-* [HomeASAP.com](https://homeasap.com/search)
+* [HomeASAP.com](https://homeasap.com/search) - Slick Home-Search
 * [Hoodoko](http://hoodoko.com/)
 * [Html2CoffeeReact](http://html2coffee-react.domachine.de)
 * [HubSpot](https://www.hubspot.com/)
