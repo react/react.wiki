@@ -95,6 +95,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 
 ## US
 * [Austin ReactJS & Native Meetup, TX](http://www.meetup.com/Austin-ReactJS-Native-Meetup/)
+* [Boston ReactJS](http://www.meetup.com/ReactJS-Boston/)
 * [Boston React Native Meetup, MA](http://www.meetup.com/Boston-React-Native-Meetup/)
 * [Los Angeles ReactJS - Santa Monica, CA](http://www.meetup.com/Los-Angeles-ReactJS-User-Group/)
 * [NashReact - Nashville, TN](http://www.meetup.com/NashReact-Meetup/)
