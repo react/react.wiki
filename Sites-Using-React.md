@@ -221,6 +221,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Onespot](http://www.onespot.com/) - Internal tools
 * [OORRAA](http://oorraa.com/) - B2B-Platform for wholesale trading
 * [OpenGov](http://opengov.com/)
+* [Organic Valley](http://organicvalley.coop)
 * [Orobix](http://www.orobix.com)
 * [Otel.com](https://www.otel.ie)
 * [Outschool](https://outschool.com) - Learning activities for kids in California
