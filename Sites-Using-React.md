@@ -481,6 +481,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [VacuumLabs](http://vacuumlabs.com/) - Building offline-first applications for international customers.
 * [W&Co](http://winfieldco.com/) - We are an interactive design and development studio based in New York City
 * [Xebia](http://www.xebia.com/) - Software Development Done Right
+* [Yeti](http://yeti.co/) - San Francisco design and development team taking digital products from idea to impact.
 * [YLD!](https://yld.io) — Enterprise Digital Transformations based on a solid software engineering approach using React and Node.
 * [ZehnerGroup](http://www.zehnergroup.com/) - A digital design and technology group that partners with startups and brands to create innovation through the latest in web and mobile tech.
 * [Zenika](http://www.zenika.com) - Strong references in web applications using React and Node.
