@@ -66,7 +66,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [ClearStory Data](http://www.clearstorydata.com)
 * [CloudFlare](http://www.cloudflare.com/)
 * [CMN.com](http://www.cmn.com/)
-* [Codecademy](http://www.codecademy.com/)fdfdf
+* [Codecademy](http://www.codecademy.com/)
 * [Commonwealth Bank - Property Search](https://apps.commbank.com.au/digital/propertyhub/search)
 * [Conversocial](http://www.conversocial.com/)
 * [Cotap](https://www.cotap.com/)
