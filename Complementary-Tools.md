@@ -228,6 +228,7 @@ https://github.com/mxstbr/react-boilerplate
   * **[mobservable-react-buttons](https://github.com/dschalk/mobservable-react-buttons):** These are rollover buttons with some extra functionality. A more elaborate demo is running at [http://schalk.ninja](http://schalk.ninja) but I don't presently have a repo available.
   * **[UXCore](http://uxco.re/components/calendar/) (in Chinese):** [UXCore](http://uxco.re/components/calendar/) UXCore components built with React.
   * **[reactstrap](https://reactstrap.github.io/):** Simple Bootstrap 4 components built with [tether](http://tether.io/)
+  * **[Onsen UI](https://onsen.io/v2/react.html):** UI components for hybrid mobile apps with both Material Design for Android and flat design for iOS.
 
 ## Miscellaneous
   * **[react-kefir](https://github.com/rvikmanis/react-kefir):** A library for connecting [Kefir](http://rpominov.github.io/kefir/) streams and observable properties to React components.
