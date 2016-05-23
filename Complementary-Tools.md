@@ -169,6 +169,7 @@ https://github.com/mxstbr/react-boilerplate
   * **[ag-Grid](https://www.ag-grid.com)** Advanced data grid / data table for React.
   * **[Grommet](http://grommet.io)** The most advanced open source UX framework for enterprise applications.
   * **[React Web](https://github.com/taobaofed/react-web)** A framework for building web apps with React.
+  * **[React Mdl](https://github.com/tleunen/react-mdl)** React Components for Material Design Lite.
   * **[Amaze UI React](https://github.com/amazeui/amazeui-react) (in Chinese):** [Amaze UI](https://github.com/allmobilize/amazeui) components built with React.
   * **[Belle](https://github.com/nikgraf/belle/):** Configurable React Components with great UX
   * **[Khan Academy's component library](http://khan.github.io/react-components/)**
