@@ -380,6 +380,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [WorkXpress](http://www.workxpress.com) - Build sophisticated business applications without writing code!
 * [Wunderflats](http://wunderflats.com) - Rent a furnished apartment for 1 month or more!
 * [Yahoo](https://www.yahoo.com/)
+* [Yemek.com](http://yemek.com/)
 * [YPlan](https://www.yplanapp.com/)
 * [YPY一拍一](https://ypy.douban.com/)
 * [Zendesk](http://www.zendesk.com/)
