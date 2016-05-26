@@ -34,6 +34,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Atlassian](https://www.atlassian.com/)
 * [Automattic](http://ma.tt/2015/11/dance-to-calypso/)
 * [Avant](https://www.avant.com/)
+* [Avaza](https://www.avaza.com/)
 * [Backpack](https://backpackbang.com/)
 * [BBC](http://www.bbc.co.uk/)
 * [BetBetr](https://www.betbetr.com/)
