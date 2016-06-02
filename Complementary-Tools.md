@@ -116,8 +116,6 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-boilerplate](https://github.com/mxstbr/react-boilerplate)** Quick setup for performance orientated, offline-first React.js applications featuring Redux, hot-reloading, PostCSS, react-router, ServiceWorker, AppCache, FontFaceObserver and Mocha.
 
 
-https://github.com/mxstbr/react-boilerplate
-
 ## Routing
   * **[component-router](https://github.com/in-flux/component-router):** Flux-based routing solution for components
   * **[director](https://github.com/flatiron/director):** (For an example see [TodoMVC](https://github.com/tastejs/todomvc/blob/gh-pages/examples/react/js/app.jsx#L29)).
@@ -232,6 +230,7 @@ https://github.com/mxstbr/react-boilerplate
   * **[UXCore](http://uxco.re/components/calendar/) (in Chinese):** [UXCore](http://uxco.re/components/calendar/) UXCore components built with React.
   * **[reactstrap](https://reactstrap.github.io/):** Simple Bootstrap 4 components built with [tether](http://tether.io/)
   * **[Onsen UI React Components](https://onsen.io/v2/react.html):** UI components for hybrid mobile apps with both Material Design for Android and flat design for iOS.
+  * **[react-pagenav](https://github.com/zxdong262/react-pagenav):** react pagenav component. [[demo](http://html5beta.com/apps/react-pagenav.html)]
 
 ## Miscellaneous
   * **[react-kefir](https://github.com/rvikmanis/react-kefir):** A library for connecting [Kefir](http://rpominov.github.io/kefir/) streams and observable properties to React components.
