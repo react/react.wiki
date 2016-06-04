@@ -4,6 +4,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 
 ## Australia
 * [React Melbourne](http://www.meetup.com/React-Melbourne/)
+* [React Native Sydney](http://www.meetup.com/React-Native-Sydney/)
 * [React Sydney](http://www.meetup.com/React-Sydney/)
 
 ## Austria
@@ -108,7 +109,9 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 * [React Indy - Indianapolis­, IN](http://www.meetup.com/React-indy-Indianapolis-ReactJS-Meetup/)
 * [React Los Angeles Meetup, CA](http://www.meetup.com/ReactLA/)
 * [React Native Los Angeles, CA](http://www.meetup.com/React-Native-Los-Angeles/)
+* [React Native NYC](http://www.meetup.com/React-Native-NYC/)
 * [React Native San Francisco](http://www.meetup.com/React-Native-San-Francisco/)
+* [React Native Silicon Valley](http://www.meetup.com/React-Native-Silicon-Valley/)
 * [React NOVA - Leesburg, VA](http://www.meetup.com/React-NOVA/)
 * [ReactJS Austin Meetup, TX](http://www.meetup.com/ReactJS-Austin-Meetup/)
 * [ReactJS Boise, ID](http://www.meetup.com/ReactJS-Boise/)
