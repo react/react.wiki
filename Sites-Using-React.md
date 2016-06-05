@@ -79,6 +79,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Creze](https://www.creze.com/)
 * [Crisis Text Line](http://www.crisistextline.org)
 * [China Telecom Cloud](http://www.ctyun.cn/buy/cloud)
+* [Clash of Clans](https://clashofclans.com)
 * [crontab.guru](http://crontab.guru) - Editor for cron schedules
 * [CustomInk](http://www.customink.com/)
 * [Dailymatons.com](http://www.dailymatons.com/)
