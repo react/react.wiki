@@ -421,6 +421,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Implisit](https://insights.implisit.com)
 * [Kitematic](https://kitematic.com/)
 * [Koncept](https://konceptapp.com) - Usability Testing Service on Fully Interactive Prototypes
+* [Mappify](http://mappify.io/app) - Free Geocoding and related services for Australia
 * [OnePager](http://getonepager.com/) - Cross Platform one page website builder. Available for WordPress and Joomla! coming.
 * [OutSystems Platform](http://www.outsystems.com/) - Low-code rapid application development platform. Using React in the UI of the IDE.
 * [Piggybank](http://getpiggybank.com) — Chores and Allowance reimagined.
