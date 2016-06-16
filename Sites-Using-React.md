@@ -118,6 +118,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [FaithStreet](http://www.faithstreet.com)
 * [FeedHop](http://feedhop.io/)
 * [Feedly] (http://feedly.com/)
+* [Fine Art Biblio] (https://fineartbiblio.com)
 * [FINN](http://www.finn.no/)
 * [Fivhter](https://www.fivhter.com/)
 * [Flexport](https://www.flexport.com)
