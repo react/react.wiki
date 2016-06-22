@@ -32,6 +32,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [ARTE](https://www.arte.tv/guide/en/) - Video site for the ARTE french/german TV channel
 * [Asana](https://www.asana.com/)
 * [Assembly](https://assembly.com/)
+* [Assertible](https://assertible.com) - QA for the Web
 * [Atlassian](https://www.atlassian.com/)
 * [Automattic](http://ma.tt/2015/11/dance-to-calypso/)
 * [Avant](https://www.avant.com/)
