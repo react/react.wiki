@@ -114,7 +114,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-starter](https://github.com/aliakakis/react-starter/)** React starter project with ES2015, Browserify, Babel, mobservable.
   * **[react-flux-flow-webpack-jest-es6](https://github.com/msalia/react-flux-flow-webpack-jest-es6)** A complete React, Flux, Flow, Webpack, Jest and ES6 starter kit.
   * **[react-boilerplate](https://github.com/mxstbr/react-boilerplate)** Quick setup for performance orientated, offline-first React.js applications featuring Redux, hot-reloading, PostCSS, react-router, ServiceWorker, AppCache, FontFaceObserver and Mocha.
-
+  * **[vortigern](https://github.com/barbar/vortigern)** A universal boilerplate for building web applications w/ TypeScript, React, Redux and more.
 
 ## Routing
   * **[component-router](https://github.com/in-flux/component-router):** Flux-based routing solution for components
@@ -127,6 +127,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-mini-router](https://github.com/larrymyers/react-mini-router)** A minimal URL router mixin.
   * **[YARR](https://www.npmjs.org/package/yarr.js)** ‘Yet Another React Router’ - a minimal router for react (~1200 bytes) with an express.js like API - forked from page.js, both currently abandoned. Not functioning in React 0.14+.
   * **[react-router-component](https://github.com/andreypopp/react-router-component)** Declarative routing.
+
 
 ## Model Management
   * **[immutable-di](https://github.com/zerkalica/immutable-di):** Cursor-like state management with power of Dependency Injection.
