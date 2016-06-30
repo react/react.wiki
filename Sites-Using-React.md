@@ -463,6 +463,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [ButterCloud](http://buttercloud.com) - Building both home grown and client projects using React via ClojureScript.
 * [Devbridge Group](https://www.devbridge.com) - Chicago-based software development company that focuses on enterprise software solutions for the web, mobile and cloud.
 * [dis//til](http://distil.agency) - Ecommerce agency in Sydney specialising in web and mobile app development using React.js and ReactNative.
+* [EffectiveUI](http://www.effectiveui.com) - Creating transformational digital products, experiences and insights for the Fortune 500 and ambitious innovators
 * [ElifTech](http://www.eliftech.com) - Software development using modern technology like react.js and node.js.
 * [Formidable Labs](http://formidablelabs.com) - Building applications in React for Fortune 5 companies and startups alike. Also contributing to React OSS with [Radium](https://github.com/FormidableLabs/radium) and [Biff](https://github.com/FormidableLabs/biff)
 * [Gin Lane](http://ginlane.com) - A creative product agency in New York City
