@@ -94,7 +94,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Debitoor Studio for Accountants](https://studio.debitoor.com/)
 * [Deezer](http://deezer.com/)
 * [Directly](http://directly.com/)
-* [Disqus](https://disqus.com/) - Moderation tools for publishers
+* [Disqus](https://disqus.com/) - Moderation and Admin tools
 * [Distiller](http://distiller.io/)
 * [Docker] (http://hub.docker.com)
 * [Dogeminer](https://dogeminer.se/)
