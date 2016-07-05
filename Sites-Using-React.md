@@ -333,6 +333,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Synapse Studios](https://www.synapsestudios.com/)
 * [Syncano](http://www.syncano.com/)
 * [Talk by Teambition](https://talk.ai)
+* [Taskworld] (http://www.taskworld.com)
 * [Taykey](http://www.taykey.com/) - Web components in web apps, New Self-service platform
 * [Taobao淘宝网](http://www.taobao.com/)
 * [Teespring](https://www.teespring.com/)
