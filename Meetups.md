@@ -53,6 +53,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 * [ReactJS Dublin](http://www.meetup.com/ReactJS-Dublin/)
 
 ## Israel
+* [React JS Developers in Israel](http://www.meetup.com/ReactJS-Israel/)
 * [ReactJS IL - Tel Aviv-Yafo](http://www.meetup.com/ReactJS-IL/)
 * [React Native Israel - Nes Ziyyona](http://www.meetup.com/React-Native-Israel/)
 
