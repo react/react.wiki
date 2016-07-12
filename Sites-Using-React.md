@@ -380,6 +380,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Verbling](https://www.verbling.com/)
 * [Verkkokauppa.com](https://m.verkkokauppa.com/)
 * [Versal](https://versal.com/)
+* [Vibbo](http://www.vibbo.com/)
 * [Vida Digital](https://vidadigital.com.mx/)
 * [Vimla](https://vimla.se)
 * [Visa Checkout](https://secure.checkout.visa.com)
