@@ -333,6 +333,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Swipely](https://www.swipely.com/)
 * [Synapse Studios](https://www.synapsestudios.com/)
 * [Syncano](http://www.syncano.com/)
+* [Tabloid.no by Nettbureau](http://tabloid.no/) - Norwegian news aggregator site
 * [Talk by Teambition](https://talk.ai)
 * [Taskworld] (http://www.taskworld.com)
 * [Taykey](http://www.taykey.com/) - Web components in web apps, New Self-service platform
