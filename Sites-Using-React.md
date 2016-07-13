@@ -192,6 +192,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Luxemburger Wort](http://www.wort.lu/)
 * [Lyft](https://www.lyft.com/)
 * [MadMobile](http://madmobile.com/)
+* [MagicBus](http://m.magicbus.io/)
 * [Math Notepad](http://mathnotepad.com/)
 * [Mattermark](http://mattermark.com/)
 * [Madrone](http://madroneco.com/) - Software & Analytcs
