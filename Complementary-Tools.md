@@ -8,7 +8,6 @@ If you want your project on this list, or think one of these projects should be 
   * **[React Inspector](https://github.com/xyc/react-inspector):** Power of Browser DevTools inspectors right inside your React app
   * **[React Developer Tools](https://github.com/facebook/react-devtools):** an extension available for [Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi) and [Firefox](https://addons.mozilla.org/firefox/addon/react-devtools/) that allows you to inspect the React component hierarchy in the Chrome Developer Tools.
   * **[Pretty Diff](http://prettydiff.com):** a beautifier that supports JSX and can auto-detect it apart from JavaScript. It provides some minimal level of scope analysis by generating a colorful HTML result to identify variables against the scope where they are declared.
-  * **[React-Storybook](https://github.com/kadirahq/react-storybook):** Isolate your React UI Component development from the main app
 
 ## JSX Integrations
 
