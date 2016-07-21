@@ -510,6 +510,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [Studio None](http://studionone.com.au) - A team of curious thinkers and meticulous doers with a focus on the experience at every step of the process.
 * [superhuit](http://superhuit.ch/#!blog) - Passionate Digital Branding Agency who loves working with React & ES6 in Lausanne, Switzerland.
 * [Synapse Studios](https://www.synapsestudios.com/) - Custom web applications designed, developed and tested in Phoenix, Arizona.
+* [Toronto Star](https://www.thestar.com) - The Toronto Star, Toronto's largest newspaper
 * [Tourplus](https://www.tourplus.my/) - A online platform for travelers to discover and plan their trip. 
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
 * [ustwo](https://www.ustwo.com/) - A digital product studio (NYC, London, Malmo, Sydney)
