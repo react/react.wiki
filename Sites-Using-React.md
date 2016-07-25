@@ -286,6 +286,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [R7 Esportes](http://esportes.r7.com/automobilismo/f1/2015/agenda) - Automobilismo
 * [Rackspace Cloud Control Panel](https://mycloud.rackspace.com/)
 * [Rally Software](http://www.rallydev.com/)
+* [Rakuten Taiwan](http://www.rakuten.com.tw/
 * [Ralph Lauren](http://m.ralphlauren.com/)
 * [Rapid7](http://www.rapid7.com/)
 * [RDT54](http://rdt54.ch/)
