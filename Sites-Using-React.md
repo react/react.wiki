@@ -475,6 +475,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Brave New World](http://bravenew.world/) - Digital Agency based in NS and NY. Our mission is to inspire, guide, and partner with fearless people who are ready to seize opportunity and build the impossible.
 * [Brooklyn United](http://brooklynunited.com) - Full service agency building websites and applications with React, Relay, and Flux.
 * [ButterCloud](http://buttercloud.com) - Building both home grown and client projects using React via ClojureScript.
+* [Codazen](http://www.codazen.com) - Web app agency with offices in Southern California and the Bay Area
 * [Devbridge Group](https://www.devbridge.com) - Chicago-based software development company that focuses on enterprise software solutions for the web, mobile and cloud.
 * [dis//til](http://distil.agency) - Ecommerce agency in Sydney specialising in web and mobile app development using React.js and ReactNative.
 * [EffectiveUI](http://www.effectiveui.com) - Creating transformational digital products, experiences and insights for the Fortune 500 and ambitious innovators
