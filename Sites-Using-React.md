@@ -361,7 +361,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Ticketbud](https://www.ticketbud.com)
 * [Tilt](https://www.tilt.com)
 * [Timerepublik](https://www.timerepublik.com/)
-* [Tinkoff](https://www.tinkoff.ru/)
+* [Tinkoff](https://www.tinkoff.ru/) - Tinkoff Bank is an innovative provider of online financial services operating in Russia through a high-tech branchless platform.
 * [TMdict](http://tmdict.com/en/)
 * [Tonic](https://tonicdev.com)
 * [Top of the Rock - Buy Tickets](https://www.topoftherocknyc.com/buy-tickets/)
