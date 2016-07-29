@@ -31,6 +31,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[ReactiPy](https://github.com/logandhead/reactipy):** **DEPRECATED** Compile react components on the server using Python 
   * **[react-jsx](https://github.com/bigpipe/react-jsx):** Compile and use JSX as stand-alone templates that can run server-side and client side!
   * **[coffee-react](https://github.com/jsdf/coffee-react):** Write JSX code within Coffeescript!
+  * **[ReactScript](https://github.com/1j01/react-script):** Write React code within Coffeescript without JSX!
   * **[ESLint](http://eslint.org):** A pluggable JavaScript linter that natively supports JSX syntax. Be sure to download [eslint-plugin-react](https://npmjs.com/package/eslint-plugin-react) for React-specific rules.
   * **[jsxhint](https://npmjs.org/package/jsxhint):** [JSHint](http://jshint.com/) (linting) support. (JSX compilation doesn't affect line numbers so lint can also be run directly on the compiled JS.)
   * **[reactify](https://npmjs.org/package/reactify):** [Browserify](http://browserify.org/) transform.
