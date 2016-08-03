@@ -48,6 +48,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 
 ## India
 * [ReactJS Bangalore](https://www.meetup.com/ReactJS-Bangalore/)
+* [React Training](https://www.meetup.com/react-training/)
 
 ## Indonesia
 * [React ID](http://www.meetup.com/react-id)
@@ -126,6 +127,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 * [ReactJS Phoenix, AZ](http://www.meetup.com/ReactJS-Phoenix/)
 * [ReactJS San Francisco/Bay Area](http://www.meetup.com/ReactJS-San-Francisco/)
 * [ReactJS Tampa Bay - Tampa, FL](http://www.meetup.com/ReactJS-Tampa-Bay/)
+* [ReactJS Training](https://www.meetup.com/reactjs-training/)
 * [ReactJS Tucson, AZ](http://www.meetup.com/Tucson-ReactJS-Meetup/)
 * [ReactJS Utah - Provo, UT](http://www.meetup.com/ReactJS-Utah/)
 * [ReactJS Waterloo, ON](http://www.meetup.com/ReactJS-Waterloo/)
