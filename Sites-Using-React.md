@@ -423,7 +423,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 
 ## Apps
 
-* [Atom Editor](https://atom.io/)
 * [Avocode](http://avocode.com/)
 * [Beagle](http://beagle.ai/) - Intelligent productivity tool for contracts
 * [Between for PC](http://between.us/pc/)
