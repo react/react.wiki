@@ -242,6 +242,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Onsen UI React Components](https://onsen.io/v2/react.html):** UI components for hybrid mobile apps with both Material Design for Android and flat design for iOS.
   * **[react-pagenav](https://github.com/zxdong262/react-pagenav):** react pagenav component. [[demo](http://html5beta.com/apps/react-pagenav.html)]
   * **[React Amazing Grid](https://github.com/Amazing-Space-Invader/react-amazing-grid)** Flex grid with inline styles.
+  * **[Selectivity](https://arendjr.github.io/selectivity/):** Modular and light-weight selection library.
 
 ## Miscellaneous
   * **[react-kefir](https://github.com/rvikmanis/react-kefir):** A library for connecting [Kefir](http://rpominov.github.io/kefir/) streams and observable properties to React components.
