@@ -144,6 +144,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [GetStack](http://getstack.io/)
 * [GeekHub](http://geekhub.ru/)
 * [Gild](http://www.gild.com)
+* [Glassbreakers](https://www.glassbreakers.co)
 * [Glip Mobile](https://glip.com/)
 * [GLSL.io](https://glsl.io/)
 * [Grammarly](https://www.grammarly.com/)
