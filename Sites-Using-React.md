@@ -60,7 +60,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [C5/mail](https://www.c5mail.com/)
 * [Cache](http://www.trycache.co/)
 * [Canopy](https://www.canopytax.com/)
-* [Canvas.be](https://www.canvas.be/) EPG (see tv-gids), several widgets
+* [Canvas.be](http://www.canvas.be/) - EPG (see tv-gids), several widgets
 * [Capital One/LevelMoney](https://www.levelmoney.com)
 * [Casalova](https://www.casalova.ca/)
 * [CaseManagement](http://cause-management.herokuapp.com/)
@@ -187,7 +187,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Kaidee](https://www.kaidee.com)
 * [Khan Academy](http://khanacademy.org)
 * [KISSmetrics](http://www.kissmetrics.com)
-* [Klara](http://www.klara.be) 100% React, mostly server-rendered, some parts fully isomorphic
+* [Klara](http://www.klara.be) - 100% React, mostly server-rendered, some parts fully isomorphic
 * [Klarna](http://www.klarna.com)
 * [Kordio](https://www.kordio.com)
 * [Kupibilet](https://www.kupibilet.ru/)
@@ -292,7 +292,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [QianMi千米网] (http://www.qianmi.com)
 * [R7 Esportes](http://esportes.r7.com/automobilismo/f1/2015/agenda) - Automobilismo
 * [Rackspace Cloud Control Panel](https://mycloud.rackspace.com/)
-* [Radio 1 (Belgium)](http://www.radio1.be) 100% React, mostly server-rendered, some parts fully isomorphic
+* [Radio 1 (Belgium)](https://www.radio1.be) - 100% React, mostly server-rendered, some parts fully isomorphic
 * [Rally Software](http://www.rallydev.com/)
 * [Rakuten Taiwan](http://www.rakuten.com.tw/)
 * [Ralph Lauren](http://m.ralphlauren.com/)
@@ -402,7 +402,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Vida Digital](https://vidadigital.com.mx/)
 * [Vimla](https://vimla.se)
 * [Visa Checkout](https://secure.checkout.visa.com)
-* [Viva Vlaanderen](https://vivavlaanderen.radio2.be) Almost 100% isomorphic with Fluxible, launched early 2015
+* [Viva Vlaanderen](https://vivavlaanderen.radio2.be) - Almost 100% isomorphic with Fluxible, launched early 2015
 * [VuHaus](http://www.vuhaus.com/)
 * [Wagon](http://www.wagonhq.com/)
 * [WDTio](https://wdt.io/) - watchdog timers for monitoring cron jobs and web servers
