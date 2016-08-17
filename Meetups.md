@@ -113,6 +113,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 * [Portland ReactJS, OR](http://www.meetup.com/Portland-ReactJS/)
 * [React ATL - Atlanta, GA](http://www.meetup.com/React-ATL/)
 * [React Chicago, IL](http://www.meetup.com/React-Chicago/)
+* [React Dallas - Dallas, TX](http://www.meetup.com/ReactDallas/)
 * [React DC - Washington, DC](http://www.meetup.com/React-DC/)
 * [React Indy - Indianapolis­, IN](http://www.meetup.com/React-indy-Indianapolis-ReactJS-Meetup/)
 * [React Los Angeles Meetup, CA](http://www.meetup.com/ReactLA/)
