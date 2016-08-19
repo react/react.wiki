@@ -40,6 +40,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Avaza](https://www.avaza.com/)
 * [Backpack](https://backpackbang.com/)
 * [BBC](http://www.bbc.co.uk/)
+* [Benzinga](http://pro.benzinga.com)
 * [BetBetr](https://www.betbetr.com/)
 * [Beyondpad](http://www.beyondpad.com/)
 * [BigDecisions](http://www.bigdecisions.com) - Used React+Flux for calculators.
