@@ -172,6 +172,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Igniter by Mixpo](http://igniter.co)
 * [IMDb](http://imdb.com)
 * [Imgur](http://imgur.com/)
+* [InfiPLANNER PtP](https://infiplanner.infinetwireless.com) - Cloud-based point-to-point link planning service
 * [Inkmonk](https://inkmonk.com)
 * [Instacart](https://www.instacart.com/)
 * [Instagram](http://instagram.com/)
