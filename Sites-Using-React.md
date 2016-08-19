@@ -78,7 +78,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [CMN.com](http://www.cmn.com/)
 * [CockroachDB](http://www.cockroachlabs.com/) - Horizontally scalable and ACID compliant database
 * [Codecademy](http://www.codecademy.com/)
-* [Codecheck.io](https://app.code-check.io/)
+* [codecheck](https://app.code-check.io/)
 * [Commonwealth Bank - Property Search](https://apps.commbank.com.au/digital/propertyhub/search)
 * [ConciergeAuctions - Luxury Realestate](https://www.conciergeauctions.com/)
 * [Conversocial](http://www.conversocial.com/)
