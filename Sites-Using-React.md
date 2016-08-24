@@ -482,6 +482,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Abilian](https://www.abilian.com/) - French open source software vendor and professional services company uses Ract in some of its current projects
 * [ADN Studio](https://adn.agency/) — Responsive digital products development and support
 * [altima°](http://www.altima-agency.com/) - French leading e-commerce agency
+* [AKQA](https://www.akqa.com/) - Ideas and innovation agency
 * [Arkency](http://arkency.com) - Ruby/Rails/React consulting agency. We've created [React Koans](https://github.com/arkency/reactjs_koans) and share our knowledge on [React Kung Fu](http://reactkungfu.com). We wrote [*Rails meets React.js*](http://blog.arkency.com/rails-react/) and [*React.js by example*](http://reactkungfu.com/react-by-example/) books. Our area of expertise is working with legacy apps and startups - we're ready to help you with React.js and Ruby/Rails-based backends - just [contact us](http://arkency.com).
 * [ANTLR Interactive](http://www.antlr-interactive.com) - Ruby/Rails/React consulting agency
 * [Apperson Labs](http://www.appersonlabs.com) - We define, design, build, & maintain software that delight our clients and their users utilizing React, ReactNative, & NodeJS.
