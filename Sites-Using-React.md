@@ -1,11 +1,4 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
-* [ML Frontend](https://github.com/jeff1evesque/machine-learning) -
- provides dataset management, and SVM fitting/prediction through
- [web-based](https://github.com/jeff1evesque/machine-learning#web-interface), and
- [programmatic](https://github.com/jeff1evesque/machine-learning#programmatic-interface)
- interfaces.
-* [cNow](https://preview.c9users.io/joshuagollaher/angauthjoshua/app/index.html?_c9_id=livepreview1&_c9_host=https://ide.c9.io) - Joshua Gollaher's Chat App
-* [haoduoshipin](http://haoduoshipin.com/) - Web Dev Videos by happypeter
 * [1stdibs](https://www.1stdibs.com/) - Online marketplace for antique furniture, jewelry, fashion, and fine art
 * [51VISA](https://c.51visa.com/visahelperjp) - Online visa application service
 * [6play](http://www.6play.fr) - Video site for the "M6" french TV channel
@@ -76,6 +69,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [ClearStory Data](http://www.clearstorydata.com)
 * [CloudFlare](http://www.cloudflare.com/)
 * [CMN.com](http://www.cmn.com/)
+* [cNow](https://preview.c9users.io/joshuagollaher/angauthjoshua/app/index.html?_c9_id=livepreview1&_c9_host=https://ide.c9.io) - Joshua Gollaher's Chat App
 * [CockroachDB](http://www.cockroachlabs.com/) - Horizontally scalable and ACID compliant database
 * [Codecademy](http://www.codecademy.com/)
 * [codecheck](https://app.code-check.io/)
@@ -155,6 +149,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Guidebook](http://guidebook.com/ "Guidebook (in 2015 version of their CMS)")
 * [HackerOne](https://hackerone.com/)
 * [Hai360](http://h5.hai360.com/)
+* [haoduoshipin](http://haoduoshipin.com/) - Web Dev Videos by happypeter
 * [Happy Fresh](https://happyfresh.id/) "Online Grocery in 1 Hour - Also available in mobile web soon in 2016!"
 * [Happy Recipe](https://happyrecipe.com/) - The Best Ever Food Recipes
 * [Hashnode](https://hashnode.com)
@@ -225,6 +220,11 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Minerva Project](http://www.minervaproject.com)
 * [MineWhat](http://www.minewhat.com) - Retail platform for merchandising intelligence
 * [MixTube](https://mixtube.co)
+* [ML Frontend](https://github.com/jeff1evesque/machine-learning) -
+ provides dataset management, and SVM fitting/prediction through
+ [web-based](https://github.com/jeff1evesque/machine-learning#web-interface), and
+ [programmatic](https://github.com/jeff1evesque/machine-learning#programmatic-interface)
+ interfaces.
 * [mPATH](http://mpath.com)
 * [MobiAgent](https://agent.mobilus.me/web/login)
 * [MobileTopup](https://mobiletopup.com/)
