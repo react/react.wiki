@@ -125,7 +125,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [FaithStreet](http://www.faithstreet.com)
 * [FeedHop](http://feedhop.io/)
 * [Feedly] (http://feedly.com/)
-* [Fictionlog](https://www.Fictionlog.co/)
+* [Fictionlog](https://www.Fictionlog.co/) - Fiction publishing platform
 * [Fine Art Biblio] (https://fineartbiblio.com)
 * [FINN](http://www.finn.no/)
 * [Fivhter](https://www.fivhter.com/)
@@ -346,7 +346,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Stampsy](http://stampsy.com/)
 * [Storehouse](https://www.storehouse.co/)
 * [Storenvy](https://www.storenvy.com/)
-* [Storylog](https://www.storylog.co/)
+* [Storylog](https://www.storylog.co/) - Social writing platform
 * [Strikingly](https://www.strikingly.com/)
 * [Stylisted](https://stylisted.com/)
 * [Superstellar](https://superstellar.com/)
@@ -354,6 +354,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Synapse Studios](https://www.synapsestudios.com/)
 * [Syncano](http://www.syncano.com/)
 * [Tabloid.no](http://tabloid.no/) - Norwegian news aggregator site
+* [TakeMeTour](https://www.takemetour.com/)
 * [Talk by Teambition](https://talk.ai)
 * [Taskworld] (http://www.taskworld.com)
 * [Taykey](http://www.taykey.com/) - Web components in web apps, New Self-service platform
