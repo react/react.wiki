@@ -523,6 +523,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [Pliosoft](http://www.pliosoft.com) - We build sites and admin pages using react for our customers and our own products. 
 * [Rangle.io](http://rangle.io) - We are JavaScript Experts Rewriting the Web
 * [Railslove](http://railslove.com) - We love building web applications!
+* [Razorfish Germany](https://www.razorfish.de/en) - Razorfish is the world leader in helping global brands drive business transformation and a pioneer of marketing in the digital age.
 * [Red Badger](http://red-badger.com) - Currently building three m-m websites for clients using React, including the worlds largest online grocery store.
 * [Redradix](http://redradix.com) - We help you have a better business through the use of technology. React/Flux/Redflow/Node/Clojure/ClojureScript/Rails.
 * [Revelry Labs](http://revelry.co/) - Building web applications in React for clients ranging from startups to large publicly traded companies 
