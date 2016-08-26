@@ -408,7 +408,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Versal](https://versal.com/)
 * [Vibbo](http://www.vibbo.com/)
 * [Vida Digital](https://vidadigital.com.mx/)
-* [Vidiply](https://www.vidiply.io/)
+* [Vidiply](https://app.vidiply.io/)
 * [Vimla](https://vimla.se)
 * [Visa Checkout](https://secure.checkout.visa.com)
 * [Visual Studio Team Services / Microsoft Team Foundation Server](https://www.visualstudio.com/en-us/products/visual-studio-team-services-vs.aspx) - Parts of the products UI is in React. ( Pull Request View, Builds View )
