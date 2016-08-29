@@ -305,6 +305,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Ralph Lauren](http://m.ralphlauren.com/)
 * [Rapid7](http://www.rapid7.com/)
 * [RDT54](http://rdt54.ch/)
+* [React Components](http://devarchy.com/react-components) - Catalog of React components / libraries.
 * [React Speed Coding](https://reactspeed.com) - 30+ custom components, 3 single page apps, and 15 ebook chapters.
 * [React.rocks](http://react.rocks)
 * [Recruiterbox](https://recruiterbox.com)
