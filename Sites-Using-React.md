@@ -61,6 +61,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [CaseManagement](http://cause-management.herokuapp.com/)
 * [Century 21 Asten](http://www.astenonline.com/)
 * [Change Politics](http://www.changepolitics.org/)
+* [Channel](http://channel.io)
 * [Chegg](http://www.chegg.com/)
 * [Chute](http://www.getchute.com/)
 * [Chloi Inc](http://chloi.io/)
