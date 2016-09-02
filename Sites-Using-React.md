@@ -161,6 +161,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [HipChat](https://www.hipchat.com/)
 * [HomeASAP.com](https://homeasap.com/search) - Slick Home-Search
 * [Hoodoko](http://hoodoko.com/)
+* [Housing.com](https://housing.com)
 * [Html2CoffeeReact](http://html2coffee-react.domachine.de)
 * [HubSpot](https://www.hubspot.com/)
 * [HuskyFit](http://www.husky.fit/)
