@@ -243,7 +243,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [NetEase](http://www.163.com/)
 * [Netflix](http://netflix.com/)
 * [NFL](https://github.com/nfl?utf8=✓&query=react)
-* [宁皓网](http://ninghao.net/)
 * [Noodles](https://www.getnoodl.es/)
 * [Noxcare](https://noxcare.codemaster.by/)
 * [NoRedInk](https://www.noredink.com/)
