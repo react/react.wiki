@@ -427,6 +427,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [WhatsApp](https://web.whatsapp.com/)
 * [Wired](http://www.wired.com)
 * [Wirki](https://wirki.com)
+* [Witdeck](http://witdeck.com) - Discover and share quotes and highlights from books
 * [Wix](http://www.wix.com/)
 * [Wolfram Alpha](http://blog.wolfram.com/2016/01/19/announcing-wolfram-programming-lab/)
 * [WordPress.com](https://wordpress.com) - [source code](https://github.com/Automattic/wp-calypso)
