@@ -187,6 +187,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Halogen](http://madscript.com/halogen):** A collection of highly customizable loading spinner animations with React.
   * **[react-bootstrap](https://github.com/stevoland/react-bootstrap):** Bootstrap 3 components built with React.
   * **[react-bootstrap-table](https://github.com/AllenFang/react-bootstrap-table):** It's a react table for Bootstrap.
+  * **[react-bootstrap-dialog](https://github.com/akiroom/react-bootstrap-dialog):** React Dialog component for react-bootstrap, instead of `window.alert` or `window.confirm`
   * **[Topcoat UI Components](https://github.com/kjda/react-topui):** Topcoat UI Components built with react.
   * **[react-foundation-apps](https://github.com/akiran/react-foundation-apps):** Foundation Apps components built with React
   * **[orb](http://nnajm.github.io/orb/):** React pivot grid.
