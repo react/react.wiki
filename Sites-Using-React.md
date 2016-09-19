@@ -202,6 +202,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Lithium Technologies](http://www.lithium.com/)
 * [LikeYOYO](https://likeyoyo.com)
 * [LockedOn](http://www.lockedon.com/)
+* [Locolla](http://www.locolla.com/)
 * [Luxemburger Wort](http://www.wort.lu/)
 * [Lyft](https://www.lyft.com/)
 * [MadMobile](http://madmobile.com/)
