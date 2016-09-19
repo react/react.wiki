@@ -109,6 +109,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [EdSurge](https://www.edsurge.com/)
 * [EF Educational Tours](http://www.eftours.com/)
 * [Electric Cloud](http://electric-cloud.com/)
+* [Elephas - 亚洲象](http://www.elephas.cc)
 * [EMEX](https://energymarketexchange.com/)
 * [ENCODE](https://www.encodeproject.org/) - Encyclopedia of DNA Elements ([source code](https://github.com/ENCODE-DCC/encoded))
 * [EP Newshub](http://www.epnewshub.eu/) - European Parliament real time news aggregator
