@@ -27,6 +27,7 @@ If you want your project on this list, or think one of these projects should be 
 
 
 ### Build Tools
+  * **[Create React App](https://github.com/facebookincubator/create-react-app):** An **officially supported** way to create React apps with no configuration.
   * **[Structor](https://www.npmjs.com/package/structor):** This tool is a user interface builder for node.js Web applications with React UI. Structor replaces the now deprecated React UI Builder. Watch [Structor Video Tutorials](https://youtu.be/z96xYa51EWI?list=PLAcaUOtEwjoR_U6eE2HQEXwkefeVESix1)
   * **[ReactiPy](https://github.com/logandhead/reactipy):** **DEPRECATED** Compile react components on the server using Python 
   * **[react-jsx](https://github.com/bigpipe/react-jsx):** Compile and use JSX as stand-alone templates that can run server-side and client side!
