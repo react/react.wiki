@@ -349,7 +349,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Spark Pay](https://www.sparkpay.com/sellonline)
 * [Stack Overflow Careers](http://business.stackoverflow.com/careers/us/platform/customer-support)
 * [Stampsy](http://stampsy.com/)
-* [Stayzilla](https://www.stayzilla.com/) 
+* [Stayzilla](https://www.stayzilla.com/?source="ghreact") - Explore 30000+ Homestays & Resorts in India
 * [Storehouse](https://www.storehouse.co/)
 * [Storenvy](https://www.storenvy.com/)
 * [Storylog](https://www.storylog.co/) - Social writing platform
