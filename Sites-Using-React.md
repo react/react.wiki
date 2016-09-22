@@ -429,6 +429,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [WeWork](https://www.wework.com/)
 * [wehkamp](http://www.wehkamp.com/) - Largest online retailer in The Netherlands
 * [WhatsApp](https://web.whatsapp.com/)
+* [William Hill Australia](https://williamhill.com.au)
 * [Wired](http://www.wired.com)
 * [Wirki](https://wirki.com)
 * [Witdeck](http://witdeck.com) - Discover and share quotes and highlights from books
