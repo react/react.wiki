@@ -371,6 +371,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Teradek](http://core.teradek.com)
 * [Tesla Motors](https://www.teslamotors.com/careers/) - Careers Portal for Tesla Motors, Inc.
 * [Tmall天猫](https://www.tmall.com/)
+* [The Gazelle](https://www.thegazelle.org/) - NYU Abu Dhabi student news publication
 * [The Intercept](https://theintercept.com/)
 * [The Movie Game](http://themoviega.me)
 * [The New BLK](http://www.thenewblk.com/)
