@@ -53,6 +53,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [BuyerZone](http://www.buyerzone.com/) BuyerZone's core Request for Quote application is using ReactJS and Redux
 * [C5/mail](https://www.c5mail.com/)
 * [Cache](http://www.trycache.co/)
+* [Campaign Monitor](http://www.campaignmonitor.com/) Journey Builder feature
 * [Canopy](https://www.canopytax.com/)
 * [Canvas.be](http://www.canvas.be/) - EPG (see tv-gids), several widgets
 * [Capital One/LevelMoney](https://www.levelmoney.com)
