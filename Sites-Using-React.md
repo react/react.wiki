@@ -34,7 +34,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Backpack](https://backpackbang.com/)
 * [BBC](http://www.bbc.co.uk/)
 * [Benzinga](http://pro.benzinga.com)
-* [Beroomers](https://www.beroomers.com)
+* [Beroomers](https://www.beroomers.com) - Find your ideal student home!
 * [BetBetr](https://www.betbetr.com/)
 * [Beyondpad](http://www.beyondpad.com/)
 * [BigDecisions](http://www.bigdecisions.com) - Used React+Flux for calculators.
