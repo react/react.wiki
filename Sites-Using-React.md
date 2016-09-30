@@ -348,6 +348,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Smyte](https://www.smyte.com/)
 * [Social Tables](https://www.socialtables.com/)
 * [Sonian](http://sonian.com/)
+* [Society6](http://society6.com/)
 * [Southern Railway](https://ticket.southernrailway.com)
 * [Squarespace](http://www.squarespace.com/)
 * [Spark Pay](https://www.sparkpay.com/sellonline)
