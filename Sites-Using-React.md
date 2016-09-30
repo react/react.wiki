@@ -98,6 +98,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Dataminr](http://dataminr.com)
 * [Debitoor Studio for Accountants](https://studio.debitoor.com/)
 * [Deezer](http://deezer.com/)
+* [Deviantart](http://deviantart.com/)
 * [Directly](http://directly.com/)
 * [Disqus](https://disqus.com/) - Moderation and Admin tools
 * [Distiller](http://distiller.io/)
