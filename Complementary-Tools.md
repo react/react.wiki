@@ -249,6 +249,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-pagenav](https://github.com/zxdong262/react-pagenav):** react pagenav component. [[demo](http://html5beta.com/apps/react-pagenav.html)]
   * **[React Amazing Grid](https://github.com/Amazing-Space-Invader/react-amazing-grid)** Flex grid with inline styles.
   * **[Selectivity](https://arendjr.github.io/selectivity/):** Modular and light-weight selection library.
+  * **[react-jogwheel](https://github.com/marionebl/react-jogwheel)**: Take control of your CSS keyframe animations with React
 
 ## Miscellaneous
   * **[react-kefir](https://github.com/rvikmanis/react-kefir):** A library for connecting [Kefir](http://rpominov.github.io/kefir/) streams and observable properties to React components.
