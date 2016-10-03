@@ -347,6 +347,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Shoflo](https://shoflo.tv) 
 * [Sift Science](https://siftscience.com/)
 * [Skill](https://skill.gg/)
+* [Smartprogress](https://smartprogress.do/)
 * [SmugMug](http://www.smugmug.com/)
 * [Smyte](https://www.smyte.com/)
 * [Social Tables](https://www.socialtables.com/)
