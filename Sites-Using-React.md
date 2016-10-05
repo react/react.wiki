@@ -193,6 +193,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [JouwWeb](http://www.jouwweb.nl)
 * [Justickets](https://justickets.in)
 * [Kaidee](https://www.kaidee.com)
+* [KakaoStyle](https://style.kakao.com)
 * [Khan Academy](http://khanacademy.org)
 * [KISSmetrics](http://www.kissmetrics.com)
 * [Klara](http://www.klara.be) - 100% React, mostly server-rendered, some parts fully isomorphic
@@ -483,7 +484,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Gitify](http://www.gitify.io/) - GitHub Notifications on your menu bar
 * [Gomoku](https://github.com/jeantimex/five-in-a-row) - Turn-based multiuser online game made with React and Socket.io
 * [Implisit](https://insights.implisit.com)
-* [KakaoStyle](https://style.kakao.com)
 * [Kitematic](https://kitematic.com/)
 * [Koncept](https://konceptapp.com) - Usability Testing Service on Fully Interactive Prototypes
 * [Mappify](http://mappify.io/app) - Free Geocoding and related services for Australia
