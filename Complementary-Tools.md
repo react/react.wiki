@@ -251,6 +251,11 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[React Amazing Grid](https://github.com/Amazing-Space-Invader/react-amazing-grid)** Flex grid with inline styles.
   * **[Selectivity](https://arendjr.github.io/selectivity/):** Modular and light-weight selection library.
   * **[react-jogwheel](https://github.com/marionebl/react-jogwheel)**: Take control of your CSS keyframe animations with React
+  * **[Wijmo React Interop](http://wijmo.com/blog/how-to-use-wijmo-controls-in-reactjs-apps/)**: How to use Wijmo controls in ReactJS apps.
+  * **[Wijmo FlexGrid for React](http://demos.wijmo.com/5/React/FlexGridIntro/FlexGridIntro/)**: A high-performance datagrid that is small and extensible with ReactJS support.
+  * **[Wijmo FlexChart for React](http://demos.wijmo.com/5/React/FlexChartIntro/FlexChartIntro/)**: A full-featured chart control with ReactJS support.
+  * **[Wijmo Input controls for React](http://demos.wijmo.com/5/React/InputIntro/InputIntro/)**: A set of form input controls (AutoComplete, InputDate, InputNumber, InputMask, etc) with ReactJS support.
+  * **[Wijmo Gauges for React](http://demos.wijmo.com/5/React/GaugeIntro/GaugeIntro/)**: Linear and radial gauges and a bullet graph with ReactJS support.
 
 ## Miscellaneous
   * **[react-kefir](https://github.com/rvikmanis/react-kefir):** A library for connecting [Kefir](http://rpominov.github.io/kefir/) streams and observable properties to React components.
