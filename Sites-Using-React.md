@@ -88,6 +88,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Craftsy](http://www.craftsy.com/)
 * [Creze](https://www.creze.com/)
 * [Crisis Text Line](http://www.crisistextline.org)
+* [Crowdfire](https://www.crowdfireapp.com)
 * [China Telecom Cloud](http://www.ctyun.cn/buy/cloud)
 * [Clash of Clans](https://clashofclans.com)
 * [crontab.guru](http://crontab.guru) - Editor for cron schedules
