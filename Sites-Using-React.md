@@ -18,6 +18,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Angie's List](https://www.angieslist.com)
 * [Airbnb](https://www.airbnb.com/)
 * [AirHelp](https://www.airhelp.com/)
+* [African Exponent](https://www.africanexponent.com/)
 * [Alipay](http://www.alipay.com/)
 * [Andy Tran](http://codepen.andytran.me) - CodePen Profile powered by React
 * [Ant Design](http://ant.design/)
