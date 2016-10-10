@@ -146,6 +146,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Fontenelle Forest](http://www.fontenelleforest.org/)
 * [Fortnox](https://www.fortnox.se/)
 * [fotocasa](http://www.fotocasa.es/)
+* [Freecharge](https://www.freecharge.in/)
 * [Frinkiac - Simpsons' quote search engine](https://frinkiac.com/)  
 * [Free Code Camp](http://www.freecodecamp.com)
 * [FSB.de](http://www.fsb.de) - Search UI
