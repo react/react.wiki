@@ -208,7 +208,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Kongge 空格](http://www.kongge.com)
 * [Laurel & Wolf](https://www.laurelandwolf.com/)
 * [Layer](https://layer.com/)
-* [Leonidas Oy](https://leonidasoy.fi/) - The fast software company.
 * [Learn](https://learn.co/) - A platform for education
 * [Lelivrescolaire](http://www.lelivrescolaire.fr/) - Digital scholar books for french students
 * [Lithium Technologies](http://www.lithium.com/)
@@ -550,6 +549,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [JoliCode](http://jolicode.com/) - Web and mobile agency based in Paris
 * [Lawn Chair](http://lawnchair.io) - Design and software development studio based in New Orleans
 * [Lemanse Oy](http://lemanse.fi) - Quality React trainings, courses and coaching in Finland.
+* [Leonidas Oy](https://leonidasoy.fi/) - The fast software company.
 * [Logo Ping](http://www.logoping.co.uk/) - A logo design, web and app development company in London, UK.
 * [METTLE](https://mettleup.com) - Web development agency building custom solutions for high impact industries. We work in Chicago / Prague / Columbus.
 * [mobileapart](http://www.mobileapart.com) — We create innovative web and mobile digital products for startups and businesses. We proudly use Python/Django and React for our web projects. Visit us at our site or at our offices at Olpe,Germany. 
