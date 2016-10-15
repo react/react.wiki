@@ -10,6 +10,7 @@
 
 ## Open-Source Demos
 
+* **[MoonMail](https://microapps.github.io/MoonMail-UI/#/)** Send email marketing campaigns using your AWS/SES - Serverless architecture + this fully React powered Frontend.
 * **[React Demos](https://github.com/ruanyf/react-demos)** a collection of simple demos of React.js
 * **[Mamba](https://maaamba.herokuapp.com/)** a classical game built with [Flux](https://github.com/facebook/flux), [React.js](https://github.com/facebook/react), and [immutable-js](https://github.com/facebook/immutable-js)
 * **[TodoMVC](http://facebook.github.io/flux/docs/todo-list.html)**
