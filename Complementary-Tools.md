@@ -256,6 +256,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[Wijmo FlexChart for React](http://demos.wijmo.com/5/React/FlexChartIntro/FlexChartIntro/)**: A full-featured chart control with ReactJS support.
   * **[Wijmo Input controls for React](http://demos.wijmo.com/5/React/InputIntro/InputIntro/)**: A set of form input controls (AutoComplete, InputDate, InputNumber, InputMask, etc) with ReactJS support.
   * **[Wijmo Gauges for React](http://demos.wijmo.com/5/React/GaugeIntro/GaugeIntro/)**: Linear and radial gauges and a bullet graph with ReactJS support.
+  * **[Semantic-ui](http://react.semantic-ui.com/)** The official Semantic-UI-React integration, Advanced components and declarative UI.
 
 ## Miscellaneous
   * **[react-kefir](https://github.com/rvikmanis/react-kefir):** A library for connecting [Kefir](http://rpominov.github.io/kefir/) streams and observable properties to React components.
