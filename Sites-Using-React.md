@@ -397,6 +397,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [The New York Times](http://www.nytimes.com/)
 * [The Scribbler](http://scribbler.co)
 * [The Tie Bar](https://www.thetiebar.com)
+* [The Typing Cat](https://thetypingcat.com)
 * [The World If](http://worldif.economist.com)
 * [The Zebra](https://www.thezebra.com)
 * [Ticketbud](https://www.ticketbud.com)
