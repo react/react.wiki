@@ -187,6 +187,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Instacart](https://www.instacart.com/)
 * [Instagram](http://instagram.com/)
 * [Instamojo] (https://instamojo.com/)
+* [INSTANT] (https://instant.cm)
 * [Instructure](http://instructure.com)
 * [Intuit](http://intuit.com)
 * [Invintus](http://invintus.com/)
