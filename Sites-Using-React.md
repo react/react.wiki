@@ -166,6 +166,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Happy Fresh](https://happyfresh.id/) "Online Grocery in 1 Hour - Also available in mobile web soon in 2016!"
 * [Happy Recipe](https://happyrecipe.com/) - The Best Ever Food Recipes
 * [Hashnode](https://hashnode.com) - An open, conversational community of Software Developers
+* [Helix](https://www.helix.com) - Uncover your DNA story
 * [Hexlet](https://hexlet.io/)
 * [Hey Dot](http://heydot.co)
 * [HipChat](https://www.hipchat.com/)
