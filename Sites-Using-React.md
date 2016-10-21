@@ -49,6 +49,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Bloom Perfumery](https://bloomperfume.co.uk/)
 * [BoomTown](http://www.boomtownroi.com/)
 * [Booli](http://www.booli.se/)
+* [BOTTR.me](http://bottr.me/) - Get your personal chat bot
 * [Box](http://www.box.com/)
 * [Brand.ai](https://brand.ai)
 * [Branch Metrics](https://www.branch.io) Using React + [Sprint](https://github.com/BranchMetrics/sprint)
