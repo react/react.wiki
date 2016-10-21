@@ -339,6 +339,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Remind](https://www.remind.com/)
 * [Remix](http://getremix.com/) - Transit planning software
 * [Revelry] (http://www.revelry.co/)
+* [Revieve] (https://www.revieve.com/)
 * [RevUP](http://www.revup.io)
 * [RevoltTV](http://beta.revolt.tv)
 * [Rockefeller Center](http://rockefellercenter.com/)
