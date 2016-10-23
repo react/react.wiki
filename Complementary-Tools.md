@@ -171,6 +171,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-ajax](https://github.com/yuanyan/react-ajax):** Ajax Request Component for React.
   * **[axios](https://github.com/mzabriskie/axios):** Promise based HTTP client for the browser and node.js.
   * **[request](https://github.com/request/request):** Simplified HTTP request client.
+  * **[Apollo](http://dev.apollodata.com/react/):** Easy to set up and use GraphQL client.
 
 ## Testing
 
