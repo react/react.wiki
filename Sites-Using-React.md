@@ -496,6 +496,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [EclecticIQ Platform](https://www.eclecticiq.com/platform.html) - Cyber Threat Intelligence Platform built with React, Flux, Immutable.js, ES6, Webpack
 * [Emporio](http://pliosoft.com/emporio) - Point of sale system whose front-end is entirely made from React components
 * [Firefox Hello - Mozilla](https://blog.mozilla.org/standard8/2015/02/09/firefox-hello-desktop-behind-the-scenes-flux-and-react/)
+* [Flow](https://www.getflow.com) - Simple project management software 
 * [Gitify](http://www.gitify.io/) - GitHub Notifications on your menu bar
 * [Gomoku](https://github.com/jeantimex/five-in-a-row) - Turn-based multiuser online game made with React and Socket.io
 * [Implisit](https://insights.implisit.com)
