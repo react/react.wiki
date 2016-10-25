@@ -39,6 +39,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Beroomers](https://www.beroomers.com) - Find your ideal student home!
 * [BetBetr](https://www.betbetr.com/)
 * [Beyondpad](http://www.beyondpad.com/)
+* [Biblebox](https://www.biblebox.com)
 * [BigDecisions](http://www.bigdecisions.com) - Used React+Flux for calculators.
 * [BigRentz](http://www.bigrentz.com/)
 * [BilletFix](http://www.billetfix.dk) - Simple ticket management system
