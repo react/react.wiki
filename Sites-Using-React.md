@@ -285,6 +285,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Paper by FiftyThree](https://paper.fiftythree.com)
 * [Paperless Post](https://www.paperlesspost.com/)
 * [Parabola](https://parabola.io) - Turn everyone in your organization into an analyst.
+* [Paranor] (http://www.paranor.ch)
 * [Patience](http://www.patience.io/)
 * [Paypal](https://www.paypal-engineering.com/2015/04/27/isomorphic-react-apps-with-react-engine/)
 * [Peach](https://joinpeach.com)
