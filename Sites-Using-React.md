@@ -512,7 +512,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [OutSystems Platform](http://www.outsystems.com/) - Low-code rapid application development platform. Using React in the UI of the IDE.
 * [Piggybank](http://getpiggybank.com) — Chores and Allowance reimagined.
 * [Pixate](http://www.pixate.com) — Mobile Interaction Design Tool
-* [Postman](https://www.getpostman.com/apps) - Create and send any HTTP request using the awesome Postman Builder.
 * [Toto.nl](https://m.toto.nl) - Mobile Web App - only accesible from mobile
 * [Vivaldi Browser](http://www.vivaldi.com)
 * MobileIron Insight ([Google Play](https://play.google.com/store/apps/details?id=com.mobileiron.insight&hl=en), [App Store](https://itunes.apple.com/us/app/mobileiron-insight/id890667964))
