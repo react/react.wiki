@@ -200,7 +200,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [issuu](https://issuu.com/) - digital publishing platform
 * [Itele](http://www.itele.fr/)
 * [Jardins de la Poudrière](http://jardins-poudriere.ch/)
-* [Jekyll Admin](https://github.com/jekyll/jekyll-admin)
+* [Jekyll Admin](https://github.com/jekyll/jekyll-admin) Graphical User Interface for Jekyll
 * [JouwWeb](http://www.jouwweb.nl)
 * [Justickets](https://justickets.in)
 * [Kaidee](https://www.kaidee.com)
