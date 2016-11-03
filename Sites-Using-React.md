@@ -299,6 +299,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Phodphad!](https://phodphad.com/)
 * [Phoenix Robotix](http://www.phoenixrobotix.com/) - Internal Apps
 * [Pinterest](http://www.pinterest.com/)
+* [Pinjam - Pawnstore](https://pinjam.co.id/)
 * [PivotalTracker](https://www.pivotaltracker.com/)
 * [Pixate](https://app.pixate.com/)
 * [Pixsy](https://my.pixsy.com/)
