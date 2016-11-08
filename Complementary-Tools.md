@@ -235,6 +235,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[react-autosuggest](https://github.com/moroshko/react-autosuggest)** WAI-ARIA compliant React autosuggest component
   * **[react-document-title](https://github.com/gaearon/react-document-title)** Declarative, nested, stateful, isomorphic document.title for React
   * **[react-image](https://github.com/yuanyan/react-image):** Like `<img />` and Enhanced Image Component for React.
+  * **[react-intense](https://github.com/brycedorn/react-intense):** A component for viewing large images up close
   * **[react-mq](https://github.com/yuanyan/react-mq):** Easy Media Query Helper for React.
   * **[react-timesheet](https://github.com/yuanyan/react-timesheet):** Visualize your data and events with sexy time sheet component.
   * **[react-switch-button](https://github.com/gfazioli/react-switch-button):** Beautiful React Switch button component
