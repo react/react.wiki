@@ -259,6 +259,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [MortgageHippo](https://www.mortgagehippo.com/)
 * [Motoparking.club](http://www.motoparking.club) ([source code](https://github.com/trashgenerator/motoparking))
 * [Motors.co.uk](http://www.motors.co.uk)
+* [MsgSafe.io](https://www.msgsafe.io) - Privacy enhanced e-communication provider
 * [mtr.guru](http://mtr.guru) - Distributed mtr
 * [Musixmatch](https://www.musixmatch.com)
 * [National Hockey League - NHL](http://www.nhl.com/stats)
