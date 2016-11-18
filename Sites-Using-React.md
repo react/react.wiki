@@ -176,6 +176,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Hexlet](https://hexlet.io/)
 * [Hey Dot](http://heydot.co)
 * [HipChat](https://www.hipchat.com/)
+* [Holiday Extras](http://www.holidayextras.co.uk) - Market leader for travel extras - with airport hotels, airport parking, airport lounges
 * [HomeASAP.com](https://homeasap.com/search) - Slick Home-Search
 * [Hoodoko](http://hoodoko.com/)
 * [Housing.com](https://housing.com)
