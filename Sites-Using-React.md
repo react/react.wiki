@@ -272,6 +272,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Noodles](https://www.getnoodl.es/)
 * [Noxcare](https://noxcare.codemaster.by/)
 * [NoRedInk](https://www.noredink.com/)
+* [Normativka](https://normativka.by/)
 * [NPM Click](http://www.npm.click/)
 * [OkCupid](http://www.okcupid.com/) - Online dating platform
 * [OLDBOY](https://oldboycd.com/) - OLDBOY Creative Development website
