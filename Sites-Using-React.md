@@ -430,6 +430,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Trailer Park Boys](http://trailerparkboys.com/)
 * [Traitify Developer Portal](http://developer.traitify.com/)
 * [trainline](https://www.thetrainline.com/)
+* [TRED] (https://www.tred.com)
 * [Treehouse](https://teamtreehouse.com)
 * [Trucking](https://agency.trucking.kr)
 * [Trulia](http://www.trulia.com/)
