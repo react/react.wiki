@@ -143,6 +143,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [FeedHop](http://feedhop.io/)
 * [Feedly] (http://feedly.com/)
 * [Fictionlog](https://www.Fictionlog.co/) - Fiction publishing platform
+* [FINDoC] (http://www.findoc.co.uk/) - Find doctors in London
 * [Fine Art Biblio] (https://fineartbiblio.com)
 * [FINN](http://www.finn.no/)
 * [Fivhter](https://www.fivhter.com/)
