@@ -427,6 +427,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Tinkoff](https://www.tinkoff.ru/) - Tinkoff Bank is an innovative provider of online financial services operating in Russia through a high-tech branchless platform.
 * [TMdict](http://tmdict.com/en/)
 * [Tonic](https://tonicdev.com)
+* [Top of the Rock](https://www.topoftherocknyc.com/)
 * [Top of the Rock - Buy Tickets](https://www.topoftherocknyc.com/buy-tickets/)
 * [Tourplus](https://www.tourplus.my/en/)
 * [Trailer Park Boys](http://trailerparkboys.com/)
