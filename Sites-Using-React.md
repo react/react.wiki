@@ -209,6 +209,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [JouwWeb](http://www.jouwweb.nl)
 * [Justickets](https://justickets.in)
 * [Kaidee](https://www.kaidee.com)
+* [KakaoStock](https://stock.kakao.com/m) - Kakao Stock for Mobile Web
 * [KakaoStyle](https://style.kakao.com)
 * [Khan Academy](http://khanacademy.org)
 * [KISSmetrics](http://www.kissmetrics.com)
