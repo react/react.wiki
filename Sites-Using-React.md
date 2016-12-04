@@ -417,6 +417,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [The Movie Game](http://themoviega.me)
 * [The New BLK](http://www.thenewblk.com/)
 * [The New York Times](http://www.nytimes.com/)
+* [The Platform](http://theplatform.ai/) - Primeton Cloud
 * [The Scribbler](http://scribbler.co)
 * [The Tie Bar](https://www.thetiebar.com)
 * [The Typing Cat](https://thetypingcat.com)
