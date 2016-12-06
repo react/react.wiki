@@ -189,7 +189,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
 ## UI Components
   * **[Responsive Calendar](https://mobiscroll.com/responsive-calendar)** Responsive Calendar for mobile, tablet and desktop
   * **[Mobile date & time picker control](https://mobiscroll.com/mobile-date-and-time-picker)** Cross platfrom mobile date & time picker control for React.
-  * **[Mobiscroll](https://mobiscroll.com/react)** UI components for mobile web and hybrid apps.
+  * **[Mobiscroll](https://mobiscroll.com)** UI components for mobile web and hybrid apps.
   * **[ag-Grid](https://www.ag-grid.com)** Advanced data grid / data table for React.
   * **[Grommet](http://grommet.io)** The most advanced open source UX framework for enterprise applications.
   * **[React Web](https://github.com/taobaofed/react-web)** A framework for building web apps with React.
