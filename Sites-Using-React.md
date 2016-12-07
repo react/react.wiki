@@ -199,6 +199,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Instamojo] (https://instamojo.com/)
 * [INSTANT] (https://instant.cm) - Add content management to your website in seconds.
 * [Instructure](http://instructure.com)
+* [Intercom](https://www.intercom.com) - Customer Messaging Platform
 * [Intuit](http://intuit.com)
 * [Invintus](http://invintus.com/)
 * [InvoiceWriter](http://www.invoicewriter.net/)
