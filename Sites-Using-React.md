@@ -350,6 +350,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [RedMart](https://www.redmart.com/)
 * [Relax](https://github.com/relax/relax) - New generation CMS on top of React and Node.js
 * [Remind](https://www.remind.com/)
+* [Remindoro Chrome Extension](https://chrome.google.com/webstore/detail/remindoro/njmniggbfobokemdjebnhmbldimkofkc) - Chrome extension to set reminders for stuffs
 * [Remix](http://getremix.com/) - Transit planning software
 * [Revelry] (http://www.revelry.co/)
 * [Revieve] (https://www.revieve.com/)
