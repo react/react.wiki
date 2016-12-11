@@ -16,6 +16,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Aha!](http://www.aha.io/)
 * [Algolia](https://www.algolia.com) - Hosted Search API 
 * [Amaze UI](http://amazeui.org/react/) (in Chinese)
+* [AMC Theatres](https://www.amctheatres.com/)
 * [Angie's List](https://www.angieslist.com)
 * [Airbnb](https://www.airbnb.com/)
 * [AirHelp](https://www.airhelp.com/)
