@@ -380,6 +380,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Shoflo](https://shoflo.tv) 
 * [Sift Science](https://siftscience.com/)
 * [Skill](https://skill.gg/)
+* [Skyscanner](https://www.skyscanner.net/)
 * [SmallHorse](https://smallhorse.ru/)
 * [Smartprogress](https://smartprogress.do/)
 * [SmugMug](http://www.smugmug.com/)
