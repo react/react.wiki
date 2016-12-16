@@ -102,6 +102,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [crontab.guru](http://crontab.guru) - Editor for cron schedules
 * [CustomInk](http://www.customink.com/)
 * [DocsTub.com](https://www.docstub.com/)
+* [Daapr](https://daapr.com/) - Pinterest for published content
 * [Dailymatons.com](http://www.dailymatons.com/)
 * [Dailymotion](http://www.dailymotion.com/)
 * [Dapulse](http://www.dapulse.com/)
@@ -500,6 +501,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Wunderflats](http://wunderflats.com) - Rent a furnished apartment for 1 month or more!
 * [Yahoo](https://www.yahoo.com/)
 * [Yemek.com](http://yemek.com/)
+* [Yorango](https://www.yorango.com/) - Simple, Easy-to-use Cloud Property Management & Listings Software
 * [YPlan](https://www.yplanapp.com/)
 * [YPY一拍一](https://ypy.douban.com/)
 * [Zendesk](http://www.zendesk.com/)
