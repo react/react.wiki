@@ -138,6 +138,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Exotel](http://exotel.in/) - Exotel real time monitoring system.
 * [Expedia](http://www.expedia.com/pictures/) - Expedia Viewfinder Application
 * [EyeEm](https://www.eyeem.com/)
+* [Fabric](http://fabric.qa/) - QA for Creative Industries
 * [Facebook](https://facebook.com/)
 * [Factlink](https://factlink.com/)
 * [Fancy](https://fancy.com/)
