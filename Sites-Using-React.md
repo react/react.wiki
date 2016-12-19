@@ -306,6 +306,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Paranor] (http://www.paranor.ch)
 * [Patience](http://www.patience.io/)
 * [Paypal](https://www.paypal-engineering.com/2015/04/27/isomorphic-react-apps-with-react-engine/)
+* [Paytm](https://paytm.com/)
 * [Peach](https://joinpeach.com)
 * [Percht](http://percht.com) - Get what you want for the lowest price
 * [Perfect Pipeline](http://www.perfectpipeline.com)
