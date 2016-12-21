@@ -50,6 +50,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [BimmerShops](http://www.bimmershops.com)
 * [BlankCursor](https://blankcursor.com/)
 * [Bleacher Report](http://bleacherreport.com)
+* [Blendle](http://blendle.com)
 * [Bloglovin](https://www.bloglovin.com) Bloglovin' uses react and redux for their main experience
 * [Bloom Perfumery](https://bloomperfume.co.uk/)
 * [BoomTown](http://www.boomtownroi.com/)
