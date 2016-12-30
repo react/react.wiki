@@ -126,6 +126,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [DueDil](https://www.duedil.com/)
 * [EasyDataManager](http://www.easydatamanager.com/) - Cloud base database query generator and visualizer
 * [eBay](http://www.ebay.com/)
+* [Ediket](https://www.ediket.com/)
 * [EdSurge](https://www.edsurge.com/)
 * [EF Educational Tours](http://www.eftours.com/)
 * [Electric Cloud](http://electric-cloud.com/)
