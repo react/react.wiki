@@ -277,6 +277,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [MsgSafe.io](https://www.msgsafe.io) - Privacy enhanced e-communication provider
 * [mtr.guru](http://mtr.guru) - Distributed mtr
 * [Musixmatch](https://www.musixmatch.com)
+* [Namely](https://www.namely.com/) - HR for Humans. Payroll, Benefits, and Talent Management Your Employees Will Love.
 * [National Hockey League - NHL](http://www.nhl.com/stats)
 * [NativeAmerica.Travel](https://nativeamerica.travel)
 * [Nbc TV network](http://www.nbc.com/)
