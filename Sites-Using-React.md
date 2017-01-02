@@ -509,6 +509,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Yahoo](https://www.yahoo.com/)
 * [Yemek.com](http://yemek.com/)
 * [Yorango](https://www.yorango.com/) - Simple, Easy-to-use Cloud Property Management & Listings Software
+* [Yostories](https://yostories.com/) - YO!S / Teile deine Geschichten mit der Welt
 * [YPlan](https://www.yplanapp.com/)
 * [YPY一拍一](https://ypy.douban.com/)
 * [Zendesk](http://www.zendesk.com/)
