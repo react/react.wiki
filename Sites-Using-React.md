@@ -479,7 +479,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Upclose](https://upclose.me)
 * [UrbanBound](http://www.urbanbound.com)
 * [Vetcove](https://www.vetcove.com)
-* [VeteriSwiss.ch](https://www.veteriswiss.ch/listings/listings-map/)
+* [VeteriSwiss.ch ](https://www.veteriswiss.ch/listings/listings-map/) - Is a community and marketplace at the same time.
 * [Venmo](https://venmo.com/)
 * [Verbling](https://www.verbling.com/)
 * [Verkkokauppa.com](https://m.verkkokauppa.com/)
