@@ -181,7 +181,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [haoduoshipin](http://haoduoshipin.com/) - Web Dev Videos by happypeter
 * [Happy Fresh](https://happyfresh.id/) "Online Grocery in 1 Hour - Also available in mobile web soon in 2016!"
 * [Happy Recipe](https://happyrecipe.com/) - The Best Ever Food Recipes
-* [Happay](http://v2.happay.in/) - Business Expense Management Solution
+* [Happay](http://www.happay.in/) - Business Expense Management Solution
 * [Hashnode](https://hashnode.com) - An open, conversational community of Software Developers
 * [HAUS](https://www.madeinhaus.com) - Maker of Things for Screens
 * [Headout](https://www.headout.com) - Discover cool experiences and activities
