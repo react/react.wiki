@@ -646,3 +646,4 @@ Building scalable global apps using React including using it ourselves for our o
 * [Zenika](http://www.zenika.com) - Strong references in web applications using React and Node.
 * [Zillow](http://www.zillow.com) - Real Estate Database/Media
 * [Coqtail](http://www.coqtail.com/) — Amsterdam based ecommerce agency.
+* [innFactory](https://www.innFactory.de/) — German Cloud Engineering Company.
