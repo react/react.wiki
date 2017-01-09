@@ -76,6 +76,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Century 21 Asten](http://www.astenonline.com/)
 * [Change Politics](http://www.changepolitics.org/)
 * [Channel](http://channel.io)
+* [Cheeper.io](https://cheeper.io) - Compare Thousands of Consumer Electronic deals at Once 
 * [Chegg](http://www.chegg.com/)
 * [Chute](http://www.getchute.com/)
 * [Chloi Inc](http://chloi.io/)
