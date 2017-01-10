@@ -151,7 +151,7 @@ Gulp, NPM, Browserify, React, Phonegap, Less, Recess, Underscore, JQuery...
   * **[caplet](https://github.com/mojo-js/caplet.js/):** A client/server-side model library.
   * **[ReactFlux](https://github.com/kjda/ReactFlux):** A library for implementing Flux data flow + Code Generation.
   * **[avers](https://github.com/wereHamster/avers):** A modern client-side model abstraction library.
-  * **[astarisx](http://entrendipity.github.io/astarisx/):** Highly Composable MVVM Framework for React with built-in  __pushState router__.
+  * **[astarisx](http://zuudo.github.io/astarisx/):** Highly Composable MVVM Framework for React with built-in  __pushState router__.
   * **[Fluxxor](http://fluxxor.com/):** Fluxxor is a set of tools to facilitate building JavaScript data layers using the Flux architecture by reifying many of the core Flux concepts.
   * **[Ancient Oak](http://github.com/brainshave/ancient-oak):** Immutable data structures library in plain JavaScript.
   * **[Baobab](https://github.com/Yomguithereal/baobab):** Persistent data tree supporting cursors.
