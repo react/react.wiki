@@ -643,6 +643,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [VacuumLabs](http://vacuumlabs.com/) - Building offline-first applications for international customers.
 * [W&Co](http://winfieldco.com/) - We are an interactive design and development studio based in New York City
 * [WalmartLabs/Ecommerce](http://www.walmart.com/) - Save money. Live better.
+* [WhoTalk](https://whotalk.us/) - Chat based SNS system that simply allows N to 1 chatting. 
 * [Xebia](http://www.xebia.com/) - Software Development Done Right
 * [Yeti](http://yeti.co/) - San Francisco design and development team taking digital products from idea to impact.
 * [YLD!](https://yld.io) — Enterprise Digital Transformations based on a solid software engineering approach using React and Node.
