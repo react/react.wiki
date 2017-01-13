@@ -502,6 +502,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [WeWork](https://www.wework.com/)
 * [wehkamp](http://www.wehkamp.com/) - Largest online retailer in The Netherlands
 * [WhatsApp](https://web.whatsapp.com/)
+* [WhoTalk](https://whotalk.us/) - Chat based SNS system that simply allows N to 1 chatting. 
 * [WikiMentions](https://wikimentions.com/)
 * [William Hill Australia](https://williamhill.com.au)
 * [Wired](http://www.wired.com)
@@ -643,7 +644,6 @@ Building scalable global apps using React including using it ourselves for our o
 * [VacuumLabs](http://vacuumlabs.com/) - Building offline-first applications for international customers.
 * [W&Co](http://winfieldco.com/) - We are an interactive design and development studio based in New York City
 * [WalmartLabs/Ecommerce](http://www.walmart.com/) - Save money. Live better.
-* [WhoTalk](https://whotalk.us/) - Chat based SNS system that simply allows N to 1 chatting. 
 * [Xebia](http://www.xebia.com/) - Software Development Done Right
 * [Yeti](http://yeti.co/) - San Francisco design and development team taking digital products from idea to impact.
 * [YLD!](https://yld.io) — Enterprise Digital Transformations based on a solid software engineering approach using React and Node.
