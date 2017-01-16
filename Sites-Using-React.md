@@ -223,6 +223,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Jekyll Admin](https://github.com/jekyll/jekyll-admin) Graphical User Interface for Jekyll
 * [JouwWeb](http://www.jouwweb.nl)
 * [Justickets](https://justickets.in)
+* [jQWidgets React](http://www.jqwidgets.com/react/)
 * [Kaidee](https://www.kaidee.com)
 * [KakaoStock](https://stock.kakao.com/m) - Kakao Stock for Mobile Web
 * [KakaoStyle](https://style.kakao.com)
