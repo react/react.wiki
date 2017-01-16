@@ -425,7 +425,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Syncano](http://www.syncano.com/)
 * [Tabloid.no](http://tabloid.no/) - Norwegian news aggregator site
 * [TakeMeTour](https://www.takemetour.com/)
-* [Talk by Teambition](https://talk.ai)
+* [Talk by Teambition](https://jianliao.com/)
 * [Taskworld] (http://www.taskworld.com)
 * [Taykey](http://www.taykey.com/) - Web components in web apps, New Self-service platform
 * [Taobao淘宝网](http://www.taobao.com/)
