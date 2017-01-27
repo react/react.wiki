@@ -232,6 +232,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [KakaoStyle](https://style.kakao.com)
 * [Khan Academy](http://khanacademy.org)
 * [KISSmetrics](http://www.kissmetrics.com)
+* [KK.no](http://www.kk.no) - Universal React and Redux. Norway's largest online women's magazine.
 * [Klara](http://www.klara.be) - 100% React, mostly server-rendered, some parts fully isomorphic
 * [Klarna](http://www.klarna.com)
 * [Kordio](https://www.kordio.com)
