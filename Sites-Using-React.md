@@ -481,6 +481,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Tylio](https://www.tylio.com/)
 * [Uber] (http://uber.com) - Web App, Support, Clients, 15+ internal apps
 * [Udacity](https://www.udacity.com) - Classroom
+* [Udemy](https://www.udemy.com/courses/) - Courses
 * [UF Showroom] (http://ungforetagsamhet.se/showroom)
 * [Unacademy](https://www.unacademy.in) - Free online courses
 * [Undone](https://www.undone.me)
