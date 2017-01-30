@@ -638,6 +638,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [REVSYS](http://www.revsys.com/) - Builds and scales complex applications with Django and React
 * [RNF Digital](http://rnfdigital.com) - Transforming some of the biggest UK businesses with enterprise-grade mobile apps using React.
 * [Rocket Department](http://rocketdept.com) - IoT startup that helps other companies launch their ideas by providing prototyping services in hardware, web and design.
+* [Rovemap](https://www.rovemap.com) - Custom maps for your projects.
 * [SantiagoLab](http://www.santiagolab.cl) - Building applications in React for Chilean Companies and International Startups alike.
 * [SeatGeek](https://seatgeek.com) – Web and mobile sites are almost exclusively built in React.
 * [Setmine](https://setmine.com) - Listen to sets from music festivals, live shows, & radio mixes.
