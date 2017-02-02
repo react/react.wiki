@@ -370,6 +370,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [React Speed Coding](https://reactspeed.com) - 30+ custom components, 3 single page apps, and 15 ebook chapters.
 * [React.rocks](http://react.rocks)
 * [Recast.AI] (https://recast.ai)
+* [Recoveris] (https://www.recoveris.com/)
 * [Recruiterbox](https://recruiterbox.com)
 * [Recurly](http://recurly.com/)
 * [Reddit](http://www.reddit.com/)
