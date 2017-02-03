@@ -1,4 +1,5 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
+* [vidMash - The Video Mashup App](https://vidmash.net)
 * [The Art Of Ping Pong](http://www.theartofpingpong.co.uk/)
 * [1stdibs](https://www.1stdibs.com/) - Online marketplace for antique furniture, jewelry, fashion, and fine art
 * [Chotot.com](https://chotot.com) - Online Marketplace
