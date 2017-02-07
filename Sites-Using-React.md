@@ -68,6 +68,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [BuyerZone](http://www.buyerzone.com/) BuyerZone's core Request for Quote application is using ReactJS and Redux
 * [C5/mail](https://www.c5mail.com/)
 * [Cache](http://www.trycache.co/)
+* [Call-Em-All](https://www.call-em-all.com/) — The good guys of automated phone and text messaging
 * [Campaign Monitor](http://www.campaignmonitor.com/) Journey Builder feature
 * [Canopy](https://www.canopytax.com/)
 * [Canvas.be](http://www.canvas.be/) - EPG (see tv-gids), several widgets
@@ -265,6 +266,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [marvos.bike](https://marvos.bike) - A bike mashup site of Strava, Youtube, Flickr & Tumblr API's
 * [MaSalledeSport](http://www.masalledesport.com/)
 * [Material 101](http://material101.com/) - Create Google Material art, such as wallpapers.
+* [Material-UI](http://www.material-ui.com/) — Open source combination of Material Design and ReactJS
 * [Mblur](http://mblur.com/)
 * [Meduza](http://meduza.io)
 * [Meituan](http://www.meituan.com)
@@ -471,6 +473,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Tonic](https://tonicdev.com)
 * [Top of the Rock](https://www.topoftherocknyc.com/)
 * [Top of the Rock - Buy Tickets](https://www.topoftherocknyc.com/buy-tickets/)
+* [TourConnect](https://www.tourconnect.com/) — Travel Trade Network & Marketplace
 * [Tourplus](https://www.tourplus.my/en/)
 * [Trailer Park Boys](http://trailerparkboys.com/)
 * [Traitify Developer Portal](http://developer.traitify.com/)
