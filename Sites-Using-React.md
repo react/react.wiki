@@ -170,6 +170,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Freecharge](https://www.freecharge.in/)
 * [Frinkiac - Simpsons' quote search engine](https://frinkiac.com/)  
 * [Free Code Camp](http://www.freecodecamp.com)
+* [friDayPlus](https://m.shoppingplus.friday.tw) - eCommerce, hiiir, inc.
 * [FSB.de](http://www.fsb.de) - Search UI
 * [GeniusBot](http://www.geniusbot.io) - the friendly intergalactic chatbot, built in React and Redux!
 * [Gepur](http://m.gepur.com/) - internet store
