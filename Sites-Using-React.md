@@ -307,6 +307,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Noxcare](https://noxcare.codemaster.by/)
 * [NoRedInk](https://www.noredink.com/)
 * [Normativka](https://normativka.by/)
+* [Notica](https://notica.us/) - Send browser notifications from your terminal
 * [NPM Click](http://www.npm.click/)
 * [OkCupid](http://www.okcupid.com/) - Online dating platform
 * [OLDBOY](https://oldboycd.com/) - OLDBOY Creative Development website
@@ -566,6 +567,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Dodo Point](http://dodopoint.com)
 * [EclecticIQ Platform](https://www.eclecticiq.com/platform.html) - Cyber Threat Intelligence Platform built with React, Flux, Immutable.js, ES6, Webpack
 * [Emporio](http://pliosoft.com/emporio) - Point of sale system whose front-end is entirely made from React components
+* [Exact Resistor Calculator](https://play.google.com/store/apps/details?id=com.exactresistorcalculator) - Recommends resistors to combine in parallel
 * [Ferret](http://ferret.grommet.io/) - Enterprise Virtual Machine Vending (made with [Grommet](https://www.grommet.io/))
 * [Firefox Hello - Mozilla](https://blog.mozilla.org/standard8/2015/02/09/firefox-hello-desktop-behind-the-scenes-flux-and-react/)
 * [Flow](https://www.getflow.com) - Simple project management software 
