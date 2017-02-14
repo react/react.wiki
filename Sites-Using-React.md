@@ -443,6 +443,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Tabloid.no](http://tabloid.no/) - Norwegian news aggregator site
 * [TakeMeTour](https://www.takemetour.com/)
 * [Talk by Teambition](https://jianliao.com/)
+* [Taskade](http://www.taskade.com/) - Make lists, organize your thoughts, and be inspired to get things done.
 * [Taskworld] (http://www.taskworld.com)
 * [Taykey](http://www.taykey.com/) - Web components in web apps, New Self-service platform
 * [Taobao淘宝网](http://www.taobao.com/)
