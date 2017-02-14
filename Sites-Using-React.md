@@ -316,6 +316,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [OORRAA](http://oorraa.com/) - B2B-Platform for wholesale trading
 * [OpenGov](http://opengov.com/)
 * [Organic Valley](http://organicvalley.coop)
+* [OrigamiLogic](https://www.origamilogic.com/)
 * [Orobix](http://www.orobix.com)
 * [Otel.com](https://www.otel.ie)
 * [Outschool](https://outschool.com) - Learning activities for kids in California
