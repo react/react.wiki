@@ -30,3 +30,4 @@
 * **[React/TypeScript Quickstart](https://github.com/jeffschwartz/react-typescript-quickstart/)** Supports project development using React, NPM, TypeScript, ESLint and Webpack.
 * **[react-Cellar](https://github.com/ayxos/react-cellar)** A port of the Coenraets' Wine-cellar example.
 * **[JavaScript Obfuscator](https://javascriptobfuscator.herokuapp.com/)** a micro SPA built with [Redux](https://github.com/reactjs/redux/), [React.js](https://github.com/facebook/react), and [Semantic-UI-React](https://github.com/Semantic-Org/Semantic-UI-React). [Source code](https://github.com/javascript-obfuscator/javascript-obfuscator-ui).
+* **[react-locations](https://github.com/bkirova/react-locations)** A demo app for locations search using the REST Countries API, React and Express.
