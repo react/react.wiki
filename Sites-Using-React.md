@@ -418,7 +418,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Shoflo](https://shoflo.tv)
 * [Shure UK](https://www.shure.co.uk/)
 * [Sift Science](https://siftscience.com/)
-* [Gunnar Siréus](http://www.sireus.se)
+* [Sireus](http://www.sireus.se) - Gunnar Siréus' private home page
 * [Skill](https://skill.gg/)
 * [Skyscanner](https://www.skyscanner.net/)
 * [SmallHorse](https://smallhorse.ru/)
