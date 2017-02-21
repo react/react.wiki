@@ -119,6 +119,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Debitoor Studio for Accountants](https://studio.debitoor.com/)
 * [Deezer](http://deezer.com/)
 * [Delfoo](https://delfoo.com/)
+* [DelfooFresh](https://fresh.delfoo.com/)
 * [Deviantart](http://deviantart.com/)
 * [Directly](http://directly.com/)
 * [Disqus](https://disqus.com/) - Moderation and Admin tools
