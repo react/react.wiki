@@ -30,6 +30,9 @@ go ahead and run the install again, you should be all set now.
 ### Ubuntu
 
 1. Install npm:
+    <br><code>$sudo apt-get install npm</code>
+
+   Install babel
     <br><code>$npm install -g babel</code>
     <br><code>$npm install -g babel-cli</code>
 
@@ -44,8 +47,10 @@ go ahead and run the install again, you should be all set now.
     <br><code>$npm install react-dom --save</code>
 
 4. Install Node JS and check the version of NodeJS that is installed.
+    <br><code>$curl -sL https://deb.nodesource.com/setup_7.x | sudo -E bash -</code>
     <br><code>$sudo apt-get install nodejs</code>
 
 To run webpack, just the 'webpack' command doesn't work with ubuntu. The command needed to run webpack is 'node_modules/.bin/webpack' which has to be run from the module loaders folder which will be created in the folder you are working in.
+Example:
     <br><code>cd module_loaders</code>
     <br><code>$node_modules/.bin/webpack</code>
