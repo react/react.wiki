@@ -29,7 +29,22 @@ go ahead and run the install again, you should be all set now.
 
 ### Ubuntu
 
-1. Install Node JS and check the version of NodeJS that is installed.
-2. Install webpack in global mode
-   npm install -g webpack
-3. To run webpack, just the 'webpack' command doesn't work with ubuntu. The command needed to run webpack is 'node_modules/.bin/webpack'
+1. Install npm:
+   $npm install -g babel
+   $npm install -g babel-cli
+
+2. Create a folder for react and go into it. Type the following command:
+   $npm init
+   
+3. To add dependencies:
+   $npm install webpack --save
+   $npm install webpack-dev-server --save
+
+   $npm install react --save
+   $npm install react-dom --save
+
+4. Install Node JS and check the version of NodeJS that is installed.
+   $sudo apt-get install nodejs
+
+To run webpack, just the 'webpack' command doesn't work with ubuntu. The command needed to run webpack is 'node_modules/.bin/webpack' which has to be run from the module loaders folder which will be created in the folder you are working in.
+   $node_modules/.bin/webpack
