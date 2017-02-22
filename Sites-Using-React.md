@@ -370,7 +370,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Quartet Health](http://www.quartethealth.com/)
 * [Quip](https://quip.com/)
 * [Quizlet](http://quizlet.com/)
-* [Quizowl](http://quizowl.com/) - simple quiz builder site.
+* [Quizowl](http://quizowl.com/) - 100% react. Quiz builder site.
 * [QuizUp](https://quizup.com/en)
 * [Quiqup](https://quiqup.com) - The Quiqup website, currently hybrid with Angular
 * [QianMi千米网] (http://www.qianmi.com)
