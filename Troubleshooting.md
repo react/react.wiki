@@ -47,4 +47,5 @@ go ahead and run the install again, you should be all set now.
     <br><code>$sudo apt-get install nodejs</code>
 
 To run webpack, just the 'webpack' command doesn't work with ubuntu. The command needed to run webpack is 'node_modules/.bin/webpack' which has to be run from the module loaders folder which will be created in the folder you are working in.
+    <br><code>cd module_loaders</code>
     <br><code>$node_modules/.bin/webpack</code>
