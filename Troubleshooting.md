@@ -30,7 +30,7 @@ go ahead and run the install again, you should be all set now.
 ### Ubuntu
 
 1. Install npm:
-   $npm install -g babel
+   <code>$npm install -g babel</code>
    $npm install -g babel-cli
 
 2. Create a folder for react and go into it. Type the following command:
