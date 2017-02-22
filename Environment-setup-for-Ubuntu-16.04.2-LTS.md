@@ -42,6 +42,6 @@ for react
 
 some more babel plugins
 1. $ npm install babel-core
-1. $ npm install babel-loader
-1. $ npm install babel-preset-react
-1. $ npm install babel-preset-es2015
+2. $ npm install babel-loader
+3. $ npm install babel-preset-react
+4. $ npm install babel-preset-es2015
