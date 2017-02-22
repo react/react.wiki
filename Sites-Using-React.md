@@ -664,7 +664,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [Rovemap](https://www.rovemap.com) - Custom maps for your projects.
 * [SantiagoLab](http://www.santiagolab.cl) - Building applications in React for Chilean Companies and International Startups alike.
 * [SeatGeek](https://seatgeek.com) – Web and mobile sites are almost exclusively built in React.
-* [SEED](http://seeddigital.co) - Product Development consultancy, we help startups and fortune 500 companies solve complex business problems using web (React), mobile (React Native) & A.I 
+* [SEED](http://seeddigital.co) - Product Development consultancy based out of Australia, we help startups and fortune 500 companies solve complex business problems using web (React), mobile (React Native) & A.I 
 * [Setmine](https://setmine.com) - Listen to sets from music festivals, live shows, & radio mixes.
 * [Skookum](https://www.skookum.com/)
 * [SOCAR](https://m.socar.kr) - The best car sharing company in the world.
