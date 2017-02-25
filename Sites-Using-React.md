@@ -191,6 +191,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [HackerEarth](https://hackerearth.com/)
 * [HackerOne](https://hackerone.com/)
 * [Hai360](http://h5.hai360.com/)
+* [Handshake](http://joinhandshake.com/) - Help students find a meaningful career, no matter what school they attend
 * [haoduoshipin](http://haoduoshipin.com/) - Web Dev Videos by happypeter
 * [Happy Fresh](https://happyfresh.id/) "Online Grocery in 1 Hour - Also available in mobile web soon in 2016!"
 * [Happy Recipe](https://happyrecipe.com/) - The Best Ever Food Recipes
