@@ -253,6 +253,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Laurel & Wolf](https://www.laurelandwolf.com/)
 * [Layer](https://layer.com/)
 * [Learn](https://learn.co/) - A platform for education
+* [LegalTrek](https://legaltrek.com)
 * [Lemonade](https://lemonade.com)
 * [Lelivrescolaire](http://www.lelivrescolaire.fr/) - Digital scholar books for french students
 * [Lithium Technologies](http://www.lithium.com/)
@@ -316,6 +317,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Normativka](https://normativka.by/)
 * [Notica](https://notica.us/) - Send browser notifications from your terminal
 * [NPM Click](http://www.npm.click/)
+* [NumberPicture](http://numberpicture.com)
 * [OkCupid](http://www.okcupid.com/) - Online dating platform
 * [OLDBOY](https://oldboycd.com/) - OLDBOY Creative Development website
 * [One JiuJitsu and Fitness](http://www.onebjjfitness.com/) - Brazillian Jiu Jitsu Gym in Irvine, CA.
@@ -432,6 +434,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [SmugMug](http://www.smugmug.com/)
 * [Smyte](https://www.smyte.com/)
 * [Social Tables](https://www.socialtables.com/)
+* [Sofia Art Book Fair](http://sofiaartbookfair.com)
 * [Sonian](http://sonian.com/)
 * [Society6](http://society6.com/)
 * [Southern Railway](https://ticket.southernrailway.com)
