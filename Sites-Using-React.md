@@ -542,7 +542,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Webpass](http://www.webpass.net/)
 * [WeWork](https://www.wework.com/)
 * [wehkamp](http://www.wehkamp.com/) - Largest online retailer in The Netherlands
-* [WhatsApp](https://web.whatsapp.com/)
+* [WhatsApp For Web](https://web.whatsapp.com/)
 * [WhoTalk](https://whotalk.us/) - Chat based SNS system that simply allows N to 1 chatting. 
 * [WikiMentions](https://wikimentions.com/)
 * [William Hill Australia](https://williamhill.com.au)
