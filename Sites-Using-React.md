@@ -164,6 +164,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [FINDoC] (http://www.findoc.co.uk/) - Find doctors in London
 * [Fine Art Biblio] (https://fineartbiblio.com)
 * [FINN](http://www.finn.no/)
+* [Fiverr](https://www.fiverr.com/)
 * [Fivhter](https://www.fivhter.com/)
 * [Flexport](https://www.flexport.com)
 * [FlightYogurt](http://flightyogurt.haohcraft.com)
