@@ -104,6 +104,9 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 ## Thailand
 * [React Bangkok](http://www.meetup.com/React-App-Development/)
 
+## Ukraine
+* [React Kyiv](https://www.meetup.com/Kyiv-ReactJS-Meetup)
+
 ## US
 * [Austin ReactJS & Native Meetup, TX](http://www.meetup.com/Austin-ReactJS-Native-Meetup/)
 * [Boston ReactJS](http://www.meetup.com/ReactJS-Boston/)
