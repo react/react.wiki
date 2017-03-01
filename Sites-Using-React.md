@@ -358,6 +358,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Pixsy](https://my.pixsy.com/)
 * [PIXstyleMe](https://styleme.pixnet.net/)
 * [Pixum](https://www.pixum.com/)
+* [Placepark](http://placepark.co/) - a location based social platform
 * [Planning Center Online](http://get.planningcenteronline.com/)
 * [Platzi](https://platzi.com/)
 * [Pleio](https://www.pleio.nl/) - community software for governments
@@ -684,6 +685,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [superhuit](http://superhuit.ch/#!blog) - Passionate Digital Branding Agency who loves working with React & ES6 in Lausanne, Switzerland.
 * [Synapse Studios](https://www.synapsestudios.com/) - Custom web applications designed, developed and tested in Phoenix, Arizona.
 * [TCIT](https://www.tcit.cl) - Software development
+* [The Beaverhead](http://www.thebeaverhead.com/) - Web SPA and Hybrid Mobile Apps software house, London.
 * [Toronto Star](https://www.thestar.com) - The Toronto Star, Toronto's largest newspaper
 * [Tourplus](https://www.tourplus.my/) - A online platform for travelers to discover and plan their trip. 
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
