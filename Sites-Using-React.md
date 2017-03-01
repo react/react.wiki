@@ -616,7 +616,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Weltenbrand](http://www.nzz.ch/international/weltkrieg/weltenbrand-chronik-des-ersten-weltkriegs-1.18331813) – Chronik des Ersten Weltkriegs
 * [Oscars 2016 on Twitter](https://oscarsdata.github.io/) - [source code](https://github.com/ecesena/oscars2016/tree/master/www)
 * [datamaps.co](http://datamaps.co/) - app for creating visualizations with data maps (react, redux and d3) - [source code](https://github.com/caspg/datamaps.co)
-* [Megalytic](https://megalytic.com)
+* [Megalytic](https://megalytic.com) - Report Building / Visualization Tool for Digital Marketers and Agencies
 
 ## Agencies/Consultancies using React
 * [27AE60](http://www.27ae60.com/) — We help startups Design, Build & Ship their applications.
