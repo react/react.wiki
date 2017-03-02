@@ -429,6 +429,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Sentry](http://getsentry.com)
 * [Shoflo](https://shoflo.tv)
 * [Shure UK](https://www.shure.co.uk/)
+* [SidelineSwap](https://sidelineswap.com) - Buy and sell sports equipment
 * [Sift Science](https://siftscience.com/)
 * [SireusRR](http://www.sireus.se) - Gunnar Siréus' private home page
 * [Skill](https://skill.gg/)
