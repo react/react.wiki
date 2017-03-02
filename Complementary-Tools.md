@@ -24,7 +24,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[vim-jsx](https://github.com/mxw/vim-jsx):** Syntax highlighting and indenting for JSX
   * **[JetBrains WebStorm](http://www.jetbrains.com/webstorm/):** Syntax highlighting, code completion, error detection for JSX
   * **[JetBrains IDE Live Templates](https://github.com/Minwe/jetbrains-react):** React live templates for JetBrains editors (e.g. WebStorm, PHPStorm, etc.)
-  * **[vscode](https://code.visualstudio.com/Updates#_languages-javascript)** vscode with Salsa now support JSX/React directly.
+  * **[vscode](https://code.visualstudio.com/updates/vFebruary#_languages-javascript)** vscode with Salsa now support JSX/React directly.
 
 
 ### Build Tools
