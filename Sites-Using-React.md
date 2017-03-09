@@ -294,6 +294,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
  [programmatic](https://github.com/jeff1evesque/machine-learning#programmatic-interface)
  interfaces.
 * [mPATH](http://mpath.com)
+* [MoBerries](https://www.moberries.com) - Career network and on-demand recruitment platform
 * [MobiAgent](https://agent.mobilus.me/web/login)
 * [MobileTopup](https://mobiletopup.com/)
 * [Mogujie.Xiaodian](http://www.xiaodian.com/pc/user/login)
