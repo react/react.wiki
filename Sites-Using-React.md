@@ -311,6 +311,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Nbc TV network](http://www.nbc.com/)
 * [Neighborly](http://neighborly.com/)
 * [NetEase](http://www.163.com/)
+* [Net NOW] (http://webportal.nowonline.com.br/)
 * [Netflix](http://netflix.com/)
 * [Netly](https://netly.online/)
 * [New York Times](https://www.nytimes.com)
