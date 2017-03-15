@@ -160,11 +160,11 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Fancy](https://fancy.com/)
 * [FaithStreet](http://www.faithstreet.com)
 * [FeedHop](http://feedhop.io/)
-* [Feedly] (http://feedly.com/)
+* [Feedly](http://feedly.com/)
 * [Fictionlog](https://www.Fictionlog.co/) - Fiction publishing platform
-* [FINDoC] (http://www.findoc.co.uk/) - Find doctors in London
-* [Find My Past] (http://www.findmypast.co.uk/) - Trace your ancestry
-* [Fine Art Biblio] (https://fineartbiblio.com)
+* [FINDoC](http://www.findoc.co.uk/) - Find doctors in London
+* [Find My Past](http://www.findmypast.co.uk/) - Trace your ancestry
+* [Fine Art Biblio](https://fineartbiblio.com)
 * [FINN](http://www.finn.no/)
 * [Fiverr](https://www.fiverr.com/)
 * [Fivhter](https://www.fivhter.com/)
