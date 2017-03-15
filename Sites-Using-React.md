@@ -104,6 +104,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Coupang Travel](http://travel.coupang.com/) - Overseas hotel real-time booking service
 * [Courser](https://michielvaneerd.github.io/courser/index.html) - Learn languages by creating courses
 * [Coursera](https://www.coursera.org/)
+* [CSS Filters](http://www.cssfilters.co/)
 * [Craftsy](http://www.craftsy.com/)
 * [Creze](https://www.creze.com/)
 * [Crisis Text Line](http://www.crisistextline.org)
