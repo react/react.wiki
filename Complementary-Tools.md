@@ -236,7 +236,7 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[storybook-addon-material-ui](https://github.com/sm-react/storybook-addon-material-ui)** A storybook addon for material-ui
   * **[Ant Design of React](http://github.com/ant-design/ant-design)** An enterprise-class UI design language and React-based implementation.
   * **[react-tappable](https://github.com/JedWatson/react-tappable)** A Tappable React Component that provides native-feeling onTap events for mobile React apps
-  * **[react-tour-guide](https://github.com/jakemmarsh/react-tour-guide)**A ReactJS mixin to give new users a popup-based tour of your application
+  * **[react-tour-guide](https://github.com/jakemmarsh/react-tour-guide)** A ReactJS mixin to give new users a popup-based tour of your application
   * **[react-contentEditable](https://github.com/liamzebedee/reactjs-contenteditable)** Example component for contentEditable elements
   * **[react-dnd](https://github.com/gaearon/react-dnd)** Flexible HTML5 drag-and-drop mixin for React with full DOM control
   * **[react-autosuggest](https://github.com/moroshko/react-autosuggest)** WAI-ARIA compliant React autosuggest component
