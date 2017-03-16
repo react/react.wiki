@@ -639,6 +639,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Apperson Labs](http://www.appersonlabs.com) - We define, design, build, & maintain software that delight our clients and their users utilizing React, ReactNative, & NodeJS.
 * [Bene Studio](http://benestudio.co) - We design and develop applications using ReactNative for mobile and React.js stack for web
 * [BigBinary](http://bigbinary.com) - Ruby on Rails Consultancy, building their App frontend with React and react-rails. Also running a [free screencast series](http://videos.bigbinary.com/categories/react) on React.
+* [Bilue](https://bilue.com.au) - Mobile + Web, Digital Design & Development Consultancy in Sydney. Building web with React and using lots of React Native for mobile on top of Swift & Kotlin.
 * [Birdbrain](http://www.birdbrain.com.au) - Digital agency based in Western Australia specialising in application development using ReactJS, React Native and Redux.
 * [Bletchley Park](http://bletchley.co/) – Design and Engineering
 * [Brave New World](http://bravenew.world/) - Digital Agency based in NS and NY. Our mission is to inspire, guide, and partner with fearless people who are ready to seize opportunity and build the impossible.
