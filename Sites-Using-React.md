@@ -86,6 +86,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Chute](http://www.getchute.com/)
 * [Chloi Inc](http://chloi.io/)
 * [Chaldal Inc](http://chaldal.com/)
+* [charity: water](https://www.charitywater.org/)
 * [Cityme.asia](http://www.cityme.asia/)
 * [Commission Junction](http://www.cj.com/)
 * [ClearStory Data](http://www.clearstorydata.com)
