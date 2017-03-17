@@ -283,6 +283,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Material 101](http://material101.com/) - Create Google Material art, such as wallpapers.
 * [Material-UI](http://www.material-ui.com/) — Open source combination of Material Design and ReactJS
 * [Mblur](http://mblur.com/)
+* [Medigo](https://www.medigo.com) - for internal apps
 * [Meduza](http://meduza.io)
 * [Meituan](http://www.meituan.com)
 * [Maxwell Health](http://www.maxwellhealth.com)
