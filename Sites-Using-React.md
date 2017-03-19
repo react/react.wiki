@@ -463,6 +463,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Studentpark](https://studentpark.pk/) - A platform that connects tutors with students in their vicinity
 * [Studio71](https://studio71.com/us) - A digital media network.
 * [Stylisted](https://stylisted.com/)
+* [Suddi.IO](https://suddi.io)
 * [Superstellar](https://superstellar.com/)
 * [Swipely](https://www.swipely.com/)
 * [Synapse Studios](https://www.synapsestudios.com/)
