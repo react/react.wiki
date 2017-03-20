@@ -221,6 +221,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [ICX](https://i.cx/)
 * [IGN](http://www.ign.com/)
 * [Igniter by Mixpo](http://igniter.co)
+* [iLoveCoding](https://iLoveCoding.org)
 * [IMDb](http://imdb.com)
 * [Imgur](http://imgur.com/)
 * [InfiPLANNER PtP](https://infiplanner.infinetwireless.com) - Cloud-based point-to-point link planning service
