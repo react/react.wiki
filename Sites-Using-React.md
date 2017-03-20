@@ -266,6 +266,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [LikeYOYO](https://likeyoyo.com)
 * [LockedOn](http://www.lockedon.com/)
 * [Locolla](http://www.locolla.com/)
+* [Lokalleads](http://www.lokalleads.com/)
 * [Luxemburger Wort](http://www.wort.lu/)
 * [Lyft](https://www.lyft.com/)
 * [MadMobile](http://madmobile.com/)
