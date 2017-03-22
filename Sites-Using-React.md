@@ -290,6 +290,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Meduza](http://meduza.io)
 * [Meituan](http://www.meituan.com)
 * [Maxwell Health](http://www.maxwellhealth.com)
+* [Medallia](http://www.medallia.com/)
 * [Metod](https://www.metod.io) - A project management platform designed for everyone
 * [Metamug](http://console.metamug.com) -  REST API Container on the cloud.
 * [Minerva Project](http://www.minervaproject.com)
