@@ -84,6 +84,9 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 ## Poland
 * [React.js Warsaw](http://www.meetup.com/React-js-Warsaw/)
 
+## Romania
+* [React.js Bucharest](https://www.meetup.com/react-bucharest/)
+
 ## Singapore
 * [ReactJS Singapore](http://www.meetup.com/ReactJS-Singapore/)
 
