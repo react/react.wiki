@@ -229,6 +229,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [InfiPLANNER PtP](https://infiplanner.infinetwireless.com) - Cloud-based point-to-point link planning service
 * [Inflectra](https://www.inflectra.com)
 * [Inkmonk](https://inkmonk.com)
+* [Instacarma](http://www.instacarma.com/)
 * [Instacart](https://www.instacart.com/)
 * [Instagram](http://instagram.com/)
 * [Instamojo] (https://instamojo.com/)
