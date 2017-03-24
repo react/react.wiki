@@ -251,6 +251,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Kaidee](https://www.kaidee.com)
 * [KakaoStock](https://stock.kakao.com/m) - Kakao Stock for Mobile Web
 * [KakaoStyle](https://style.kakao.com)
+* [Kapwing](https://www.kapwing.com) - Online video meme maker
 * [Khan Academy](http://khanacademy.org)
 * [KISSmetrics](http://www.kissmetrics.com)
 * [KK.no](http://www.kk.no) - Universal React and Redux. Norway's largest online women's magazine.
