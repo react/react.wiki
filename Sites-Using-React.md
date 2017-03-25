@@ -391,6 +391,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [PsychicWorld](https://www.psychicworld.com/)
 * [Pudink](http://www.pudink.com/)
 * [PulseShift](https://pulseshift.com) - Using react to power the Feedback-Driven Enterprise
+* [Qatar Carmatec](http://qatar.carmatec.com)
 * [Quartet Health](http://www.quartethealth.com/)
 * [Quip](https://quip.com/)
 * [Quizlet](http://quizlet.com/)
