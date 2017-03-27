@@ -26,7 +26,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [AirHelp](https://www.airhelp.com/)
 * [African Exponent](https://www.africanexponent.com/) -  Premier source of reliable African and World news
 * [Alipay](http://www.alipay.com/)
-* [American Express] (https://www.americanexpress.com/platinum)
+* [American Express](https://www.americanexpress.com/platinum)
 * [Andy Tran](http://codepen.andytran.me) - CodePen Profile powered by React
 * [Ant Design](http://ant.design/)
 * [AnyList](https://www.anylistapp.com/)
@@ -322,7 +322,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [NativeAmerica.Travel](https://nativeamerica.travel)
 * [Nbc TV network](http://www.nbc.com/)
 * [Neighborly](http://neighborly.com/)
-* {NerdWallet] (http://www.nerdwallet.com/)
+* {NerdWallet](http://www.nerdwallet.com/)
 * [NetEase](http://www.163.com/)
 * [Net NOW] (http://webportal.nowonline.com.br/)
 * [Netflix](http://netflix.com/)
@@ -560,7 +560,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Viva Vlaanderen](https://vivavlaanderen.radio2.be) - Almost 100% isomorphic with Fluxible, launched early 2015
 * [VuHaus](http://www.vuhaus.com/)
 * [Wagon](http://www.wagonhq.com/)
-* [Walmart] (http://www.walmart.com/)
+* [Walmart](http://www.walmart.com/)
 * [WDTio](https://wdt.io/) - watchdog timers for monitoring cron jobs and web servers
 * [Webpass](http://www.webpass.net/)
 * [WeWork](https://www.wework.com/)
