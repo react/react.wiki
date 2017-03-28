@@ -42,6 +42,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Avaza](https://www.avaza.com/)
 * [Ayasan](https://www.ayasan-app.com/)
 * [Backpack](https://backpackbang.com/)
+* [Bare Minimum](https://bareminimum.co/) - College tools to make student life easier
 * [BBC](http://www.bbc.co.uk/)
 * [Benzinga](http://pro.benzinga.com)
 * [Beroomers](https://www.beroomers.com) - Find your ideal student home!
