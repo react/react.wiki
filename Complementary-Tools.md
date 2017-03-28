@@ -190,11 +190,6 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[react-unit](https://github.com/pzavolinsky/react-unit):** a lightweight unit test library for ReactJS with very few (js-only) dependencies.
 
 ## UI Components
-  * **[Color Picker](https://mobiscroll.com/color-picker)** Color picker control with single and multiple select
-  * **[Responsive Calendar](https://mobiscroll.com/responsive-calendar)** Responsive Calendar for mobile, tablet and desktop
-  * **[Mobile date & time picker control](https://mobiscroll.com/mobile-date-and-time-picker)** Cross platfrom mobile date & time picker control for React.
-  * **[Mobiscroll](https://mobiscroll.com/react)** React UI components for mobile web and hybrid apps.
-  * **[ag-Grid](https://www.ag-grid.com)** Advanced data grid / data table for React.
   * **[Grommet](http://grommet.io)** The most advanced open source UX framework for enterprise applications.
   * **[React Web](https://github.com/taobaofed/react-web)** A framework for building web apps with React.
   * **[React Mdl](https://github.com/tleunen/react-mdl)** React Components for Material Design Lite.
@@ -281,6 +276,12 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[react-sigma](https://www.npmjs.com/package/react-sigma)**: Lightweight but powerful library for drawing network graphs
   * **[video-react](https://github.com/video-react/video-react)**: A web video player built for the HTML5 world using React library. 
   * **[recharts](https://github.com/recharts/recharts)**: A composable charting library built on React components. 
+
+## Paid UI Components
+  * **[Color Picker](https://mobiscroll.com/color-picker)** Color picker control with single and multiple select
+  * **[Responsive Calendar](https://mobiscroll.com/responsive-calendar)** Responsive Calendar for mobile, tablet and desktop
+  * **[Mobile date & time picker control](https://mobiscroll.com/mobile-date-and-time-picker)** Cross platfrom mobile date & time picker control for React.
+  * **[ag-Grid](https://www.ag-grid.com)** Advanced data grid / data table for React.
 
 ## Miscellaneous
   * **[react-kefir](https://github.com/rvikmanis/react-kefir):** A library for connecting [Kefir](http://rpominov.github.io/kefir/) streams and observable properties to React components.
