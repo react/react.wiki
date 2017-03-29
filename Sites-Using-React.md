@@ -424,6 +424,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Remind](https://www.remind.com/)
 * [Remindoro Chrome Extension](https://chrome.google.com/webstore/detail/remindoro/njmniggbfobokemdjebnhmbldimkofkc) - Chrome extension to set reminders for stuffs
 * [Remix](http://remix.com/) - Transit planning software
+* [Reuters TV] (http://www.reuters.tv/)
 * [Revelry] (http://www.revelry.co/)
 * [Revieve] (https://www.revieve.com/)
 * [ReviewBot](https://reviewbot.io)
