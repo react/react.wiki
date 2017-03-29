@@ -506,6 +506,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [The Typing Cat](https://thetypingcat.com) - Online touch typing tutor
 * [The World If](http://worldif.economist.com)
 * [The Zebra](https://www.thezebra.com)
+* [Themehouse] (https://www.themehouse.com) - Digital agency
 * [Ticketbud](https://www.ticketbud.com)
 * [Tilt](https://www.tilt.com)
 * [Timber](https://www.timber.io)
