@@ -16,7 +16,7 @@ If you want your project on this list, or think one of these projects should be 
 
   * **[sublime-react](https://github.com/reactjs/sublime-react):** Snippets for React.js / JSX - DEPRECATED in favor of [babel/babel-sublime](https://github.com/babel/babel-sublime)
   * **[babel](https://github.com/babel/babel-sublime):** Snippets, syntax highlighting and optimized color schemes for Sublime Text
-  * **[javascript-react.tmbundle](https://github.com/jjeising/javascript-react.tmbundle)** Syntax and build on save for Textmate
+  * **[javascript-jsx.tmbundle](https://github.com/jjeising/javascript-jsx.tmbundle)** Syntax for Textmate
   * **[web-mode.el](http://web-mode.org):** An autonomous emacs major mode that indents and highlights JSX.  No support for Automatic Semicolon Insertion.
   * **[Atom React.js Support](https://atom.io/packages/react)**
   * **[Atom language-babel](https://atom.io/packages/language-babel)** Support for es2016, JSX and Flow.
