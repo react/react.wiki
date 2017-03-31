@@ -91,6 +91,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Chaldal Inc](http://chaldal.com/)
 * [charity: water](https://www.charitywater.org/)
 * [Chrysler.com](http://www.chrysler.com/)
+* [Citymapper](https://citymapper.com/)
 * [Cityme.asia](http://www.cityme.asia/)
 * [Commission Junction](http://www.cj.com/)
 * [ClearStory Data](http://www.clearstorydata.com)
