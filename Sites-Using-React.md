@@ -90,6 +90,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Chloi Inc](http://chloi.io/)
 * [Chaldal Inc](http://chaldal.com/)
 * [charity: water](https://www.charitywater.org/)
+* [Chrysler.com](http://www.chrysler.com/)
 * [Cityme.asia](http://www.cityme.asia/)
 * [Commission Junction](http://www.cj.com/)
 * [ClearStory Data](http://www.clearstorydata.com)
@@ -133,6 +134,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Disqus](https://disqus.com/) - Moderation and Admin tools
 * [Distiller](http://distiller.io/)
 * [Docker] (http://hub.docker.com)
+* [Dodge.com](http://www.dodge.com/)
 * [Dogeminer](https://dogeminer.se/)
 * [Domain](http://www.domain.com.au/)
 * [Domai.nr](https://domainr.com/)
@@ -165,6 +167,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [FaithStreet](http://www.faithstreet.com)
 * [FeedHop](http://feedhop.io/)
 * [Feedly](http://feedly.com/)
+* [Fiatusa.com](http://www.fiatusa.com/)
 * [Fictionlog](https://www.Fictionlog.co/) - Fiction publishing platform
 * [FINDoC](http://www.findoc.co.uk/) - Find doctors in London
 * [Findmypast](http://www.findmypast.co.uk/) - Trace your ancestry
@@ -247,6 +250,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Jardins de la Poudrière](http://jardins-poudriere.ch/)
 * [Jay Sekulow Live](https://jaysekulowlive.org) - Media and showcase site for Jay Sekulow
 * [Jekyll Admin](https://github.com/jekyll/jekyll-admin) Graphical User Interface for Jekyll
+* [Jeep.com](http://www.jeep.com/)
 * [JouwWeb](http://www.jouwweb.nl)
 * [Justickets](https://justickets.in)
 * [jQWidgets React](http://www.jqwidgets.com/react/)
@@ -408,6 +412,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Rally Software](http://www.rallydev.com/)
 * [Rakuten Taiwan](http://www.rakuten.com.tw/)
 * [Ralph Lauren](http://m.ralphlauren.com/)
+* [Ramtrucks.com](http://www.ramtrucks.com/)
 * [Rapid7](http://www.rapid7.com/)
 * [RDT54](http://rdt54.ch/)
 * [React Components](http://devarchy.com/react-components) - Catalog of React components / libraries.
