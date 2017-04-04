@@ -8,6 +8,7 @@
 * **[Thinking in React using ES2015](https://github.com/code0wl/react-example-es2015)** Include the thinking in React example using latest technologies so late beginners can use ECMAScript 2015 by example.
 * **[Universal-routed-flux-demo](https://github.com/pierreavizou/universal-routed-flux-demo)** A skeleton to get started building universal flux applications, with Reactjs, React Router and es6.
 * **[Awesome React Boilerplates](https://habd.as/awesome-react-boilerplates)** A collection of the best open source React skeletons for use in creating new React apps
+* **[Serverless Stack Tutorial](http://serverless-stack.com)** Step-by-step instructions with screenshots and complete code samples for creating a React.js single page CRUD app hosted on S3 and served out from CloudFront. Over 50 tutorials that take you all the way from creating your AWS account to setting up your React.js app with your own domain.
 
 ## Open-Source Demos
 
