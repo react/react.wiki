@@ -16,7 +16,7 @@
 * **[MoonMail](https://microapps.github.io/MoonMail-UI/#/)** Send email marketing campaigns using your AWS/SES - Serverless architecture + this fully React powered Frontend.
 * **[React Demos](https://github.com/ruanyf/react-demos)** a collection of simple demos of React.js
 * **[Mamba](https://maaamba.herokuapp.com/)** a classical game built with [Flux](https://github.com/facebook/flux), [React.js](https://github.com/facebook/react), and [immutable-js](https://github.com/facebook/immutable-js)
-* **[TodoMVC](http://facebook.github.io/flux/docs/todo-list.html)**
+* **[TodoMVC](https://github.com/tastejs/todomvc/tree/gh-pages/examples/react)**
 * **[Khan Academy question editor](https://github.com/khan/perseus)** (Browse their GitHub account for many more production apps!)
 * **[github-issue-viewer](https://github.com/jaredly/github-issues-viewer)**
 * **[hn-react](https://github.com/prabirshrestha/hn-react)** Dead-simple Hacker News client.
