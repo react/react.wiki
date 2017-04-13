@@ -124,6 +124,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Dailymatons.com](http://www.dailymatons.com/)
 * [Dailymotion](http://www.dailymotion.com/)
 * [Dapulse](http://www.dapulse.com/)
+* [Darwinex](https://www.darwinex.com/)
 * [Datadog](http://www.datadog.com/)
 * [Dataminr](http://dataminr.com)
 * [Debitoor Studio for Accountants](https://studio.debitoor.com/)
