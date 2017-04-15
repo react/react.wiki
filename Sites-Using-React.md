@@ -703,6 +703,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [Object Partners](https://www.objectpartners.com) - Full stack consultancy. We provide [ReactJS Training](https://objectpartners.com/training/reactjsworkshop). Sponsor of [React Chicago](http://www.meetup.com/React-Chicago) and [React Minneapolis](http://www.meetup.com/React-Minneapolis-Meetup/). Offices in Minneapolis, Omaha & Chicago.
 * [Osedea] (https://osedea.com) - Digital agency based in Montreal (Canada) specializing in application development using React and React Native for startups to large organizations.
 * [Pliosoft](http://www.pliosoft.com) - We build sites and admin pages using react for our customers and our own products. 
+* [Prototype Interactive](http://prototype.net/) - Prototype is an Interactive Agency based in Dubai Media City specialized in designing and developing digital solutions.
 * [Rangle.io](http://rangle.io) - We are JavaScript Experts Rewriting the Web
 * [Railslove](http://railslove.com) - We love building web applications!
 * [Razorfish Germany](https://www.razorfish.de/en) - Razorfish is the world leader in helping global brands drive business transformation and a pioneer of marketing in the digital age.
