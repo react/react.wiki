@@ -345,6 +345,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Notica](https://notica.us/) - Send browser notifications from your terminal
 * [NPM Click](http://www.npm.click/)
 * [NumberPicture](http://numberpicture.com)
+* [NxtShare](https://nxtshare.co.in)
 * [OkCupid](http://www.okcupid.com/) - Online dating platform
 * [OLDBOY](https://oldboycd.com/) - OLDBOY Creative Development website
 * [One JiuJitsu and Fitness](http://www.onebjjfitness.com/) - Brazillian Jiu Jitsu Gym in Irvine, CA.
