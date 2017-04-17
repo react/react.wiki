@@ -746,4 +746,4 @@ Building scalable global apps using React including using it ourselves for our o
 * [StationFive](http://www.stationfive.com.au/) - We build beautiful modern, fast and highly scalable web and mobile applications with a strong focus on core software engineering principles. React/Redux/Node/PHP/Laravel/ReactNative
 * [RailsCarma](http://www.railscarma.com)- We are industry veterans using and implementing Ruby on Rails from its nascent stages for development, training, deploying and contributing back to the Rails Community.
 * [Sam Garg](http://samgarg.me) - Freelance Front-end developer/contrator, building websites and apps for my clients using React/Redux
-* [Deccan Games](https://www.deccanrummy.com) - Play Rummy game anywhere any time
+* [DeccanRummy](https://www.deccanrummy.com) - Play Rummy game anywhere any time
