@@ -203,6 +203,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [GreenMile](http://greenmile.com/en/home-en/)
 * [Grommet](https://www.grommet.io/) - UX Framework for Enterprise Apps
 * [Guidebook](http://guidebook.com/ "Guidebook (in 2015 version of their CMS)")
+* [Guilded](http://www.guilded.gg/) - find, manage, and challenge gaming teams
 * [GumGum](http://gumgum.com/) - Applied Computer Vision (Internal and emerging projects)
 * [Gusto](https://gusto.com/)
 * [HackerEarth](https://hackerearth.com/)
