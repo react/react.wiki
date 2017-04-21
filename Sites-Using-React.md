@@ -455,6 +455,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Sauspiel](https://www.sauspiel.de/)
 * [Savvy](https://savvy.is)
 * [生洋網路 SAYA Network Co., Ltd.](https://www.rtb.com.tw)
+* [Second Story](https://secondstory.com/)
 * [SEEK Company Reviews](https://www.seek.com.au/companies/)
 * [SellerCrowd](http://www.sellercrowd.com/)
 * [Segment](http://segment.social) 
