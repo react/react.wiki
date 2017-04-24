@@ -120,7 +120,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Clash of Clans](https://clashofclans.com)
 * [crontab.guru](http://crontab.guru) - Editor for cron schedules
 * [CustomInk](http://www.customink.com/)
-* [DashThis](http://www.dashthis.com/)
+* [DashThis](http://www.dashthis.com/) - Cut your PPC, SEM & SEO reporting time in half. Gather all your marketing data in one automated report.
 * [DocsTub.com](https://www.docstub.com/)
 * [Daapr](https://daapr.com/) - Pinterest for published content
 * [Dailymatons.com](http://www.dailymatons.com/)
