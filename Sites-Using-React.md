@@ -31,7 +31,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Andy Tran](http://codepen.andytran.me) - CodePen Profile powered by React
 * [Ant Design](http://ant.design/)
 * [AnyList](https://www.anylistapp.com/)
-* [Appointment Reminder] (http://appointmentreminder.info)
+* [Appointment Reminder](http://appointmentreminder.info)
 * [ARTE](https://www.arte.tv/guide/en/) - Video site for the ARTE french/german TV channel
 * [Asana](https://www.asana.com/)
 * [Assembly](https://assembly.com/)
