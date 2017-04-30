@@ -125,7 +125,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Daapr](https://daapr.com/) - Pinterest for published content
 * [Dailymatons.com](http://www.dailymatons.com/)
 * [Dailymotion](http://www.dailymotion.com/)
-* [Daniel-Volquardsen](https://daniel-volquardsen)
+* [Daniel-Volquardsen](https://daniel-volquardsen.de)
 * [Dapulse](http://www.dapulse.com/)
 * [Darwinex](https://www.darwinex.com/)
 * [Datadog](http://www.datadog.com/)
