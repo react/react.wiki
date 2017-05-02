@@ -1,5 +1,11 @@
-## Examples
+## Simple Examples
 
+* **[Calculator](https://github.com/ahfarmer/calculator)** A full-screen, mobile-friendly calculator app similar to the iOS calculator.
+* **[Emoji Search](https://github.com/ahfarmer/emoji-search)** A sample app for searching emojis.
+
+## Complex Examples
+
+* **[RealWorld example app](https://github.com/gothinkster/react-redux-realworld-example-app)** A blog engine example built with React and Redux.
 * **[Annon Dashboard](https://github.com/Nebo15/gateway.web)** Configuration interface and dashboard for Open-Source API Gateway.
 * **[MoonMail](https://microapps.github.io/MoonMail-UI/#/)** Send email marketing campaigns using your AWS/SES - Serverless architecture + this fully React powered Frontend.
 * **[React Demos](https://github.com/ruanyf/react-demos)** a collection of simple demos of React.js
