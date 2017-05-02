@@ -1,13 +1,8 @@
 ## Sample Code
 
-* **[React one-hour email](https://github.com/petehunt/react-one-hour-email)** Goes step-by-step from a static HTML mock to an interactive email reader, written in just one hour!
 * **[React Starter Kit](http://www.reactstarterkit.com/)** A skeleton project for building isomorphic web applications on top of React, Flux, Express.js (for SSR), Gulp, Webpack (see [source code](https://github.com/kriasoft/react-starter-kit), [demo](http://demo.reactstarterkit.com/))
-* **[React server rendering example](https://github.com/mhart/react-server-example)** Demonstrates how to use React's server rendering capabilities.
-* **[React tutorials and sample code for starter](https://github.com/yiminghe/learning-react)** Include some articles and sample code for starter.
-* **[Thinking in React using ES2015](https://github.com/code0wl/react-example-es2015)** Include the thinking in React example using latest technologies so late beginners can use ECMAScript 2015 by example.
-* **[Universal-routed-flux-demo](https://github.com/pierreavizou/universal-routed-flux-demo)** A skeleton to get started building universal flux applications, with Reactjs, React Router and es6.
-* **[Awesome React Boilerplates](https://habd.as/awesome-react-boilerplates)** A collection of the best open source React skeletons for use in creating new React apps
 * **[Serverless Stack Tutorial](http://serverless-stack.com)** Step-by-step instructions with screenshots and complete code samples for creating a React.js single page CRUD app hosted on S3 and served out from CloudFront. Over 50 tutorials that take you all the way from creating your AWS account to setting up your React.js app with your own domain.
+* **[Awesome React Boilerplates](https://habd.as/awesome-react-boilerplates)** A collection of the best open source React skeletons for use in creating new React apps
 
 ## Open-Source Demos
 
