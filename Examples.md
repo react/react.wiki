@@ -1,6 +1,5 @@
 ## Sample Code
 
-* **[React starter kit](https://facebook.github.io/react/downloads.html)** Includes several examples which you can [view online in our GitHub repository](https://github.com/facebook/react/tree/master/examples/).
 * **[React one-hour email](https://github.com/petehunt/react-one-hour-email)** Goes step-by-step from a static HTML mock to an interactive email reader, written in just one hour!
 * **[React Starter Kit](http://www.reactstarterkit.com/)** A skeleton project for building isomorphic web applications on top of React, Flux, Express.js (for SSR), Gulp, Webpack (see [source code](https://github.com/kriasoft/react-starter-kit), [demo](http://demo.reactstarterkit.com/))
 * **[React server rendering example](https://github.com/mhart/react-server-example)** Demonstrates how to use React's server rendering capabilities.
