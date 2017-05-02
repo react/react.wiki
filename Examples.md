@@ -1,10 +1,4 @@
-## Sample Code
-
-* **[React Starter Kit](http://www.reactstarterkit.com/)** A skeleton project for building isomorphic web applications on top of React, Flux, Express.js (for SSR), Gulp, Webpack (see [source code](https://github.com/kriasoft/react-starter-kit), [demo](http://demo.reactstarterkit.com/))
-* **[Serverless Stack Tutorial](http://serverless-stack.com)** Step-by-step instructions with screenshots and complete code samples for creating a React.js single page CRUD app hosted on S3 and served out from CloudFront. Over 50 tutorials that take you all the way from creating your AWS account to setting up your React.js app with your own domain.
-* **[Awesome React Boilerplates](https://habd.as/awesome-react-boilerplates)** A collection of the best open source React skeletons for use in creating new React apps
-
-## Open-Source Demos
+## Examples
 
 * **[Annon Dashboard](https://github.com/Nebo15/gateway.web)** Configuration interface and dashboard for Open-Source API Gateway.
 * **[MoonMail](https://microapps.github.io/MoonMail-UI/#/)** Send email marketing campaigns using your AWS/SES - Serverless architecture + this fully React powered Frontend.
