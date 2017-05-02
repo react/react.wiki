@@ -2,24 +2,21 @@ React is a small library that does one thing well. Here's a list of tools we've 
 
 If you want your project on this list, or think one of these projects should be removed, [feel free to edit this page](https://github.com/facebook/react/wiki/Complementary-Tools/_edit).
 
-## Official Tools
+## Debugging
 
   * **[React Developer Tools](https://github.com/facebook/react-devtools):** an extension available for [Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi), [Firefox](https://addons.mozilla.org/firefox/addon/react-devtools/), and as a [standalone app](https://github.com/facebook/react-devtools/tree/master/packages/react-devtools) that allows you to inspect the React component hierarchy in the Chrome Developer Tools.
 
-## Debugging
+## Component Workbenches
 
-  * **[React Storybook](https://github.com/kadirahq/react-storybook):** Develop and design React UI components without an app.
-  * **[Atellier](http://scup.github.io/atellier/):** The smartest way to share interactive components with your team.
-  * **[React Inspector](https://github.com/xyc/react-inspector):** Power of Browser DevTools inspectors right inside your React app
-  * **[Pretty Diff](http://prettydiff.com):** a beautifier that supports JSX and can auto-detect it apart from JavaScript. It provides some minimal level of scope analysis by generating a colorful HTML result to identify variables against the scope where they are declared.
-  * **[patternplate](https://github.com/sinnerschrader/patternplate)**: platform for pattern and component library development using React.
+  * **[React Storybook](https://github.com/kadirahq/react-storybook):** UI component development environment for React.
+  * **[React Styleguidist](https://github.com/styleguidist/react-styleguidist):** Style guide generator & component workbench for React.
+  * **[patternplate](https://github.com/sinnerschrader/patternplate)**: A platform for pattern and component library development using React.
 
 ## JSX Integrations
 
 ### Editor Integration
 
-  * **[sublime-react](https://github.com/reactjs/sublime-react):** Snippets for React.js / JSX - DEPRECATED in favor of [babel/babel-sublime](https://github.com/babel/babel-sublime)
-  * **[babel](https://github.com/babel/babel-sublime):** Snippets, syntax highlighting and optimized color schemes for Sublime Text
+  * **[babel-sublime](https://github.com/babel/babel-sublime):** Snippets, syntax highlighting and optimized color schemes for Sublime Text
   * **[javascript-jsx.tmbundle](https://github.com/jjeising/javascript-jsx.tmbundle)** Syntax for Textmate
   * **[web-mode.el](http://web-mode.org):** An autonomous emacs major mode that indents and highlights JSX.  No support for Automatic Semicolon Insertion.
   * **[Atom React.js Support](https://atom.io/packages/react)**
@@ -288,6 +285,7 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[ag-Grid](https://www.ag-grid.com)** Advanced data grid / data table for React.
 
 ## Miscellaneous
+  * **[react-inspector](https://github.com/xyc/react-inspector):** Use DevTools-like object inspectors inside your React app.
   * **[react-kefir](https://github.com/rvikmanis/react-kefir):** A library for connecting [Kefir](http://rpominov.github.io/kefir/) streams and observable properties to React components.
   * **[react-bacon](https://github.com/jamesmacaulay/react-bacon):** provides a mixin for using [Bacon.js](https://github.com/baconjs/bacon.js) with React components.
   * **[react-mixin-manager](https://github.com/jhudson8/react-mixin-manager):** A manager for named mixins which allows for defined dependencies (and auto-inclusion of those dependencies), overrideable mixins (3rd party mixins can expose core functionality to be overrideable), and mixin groupings (use a single name to represent a set of mixins)
