@@ -1,7 +1,7 @@
 **General and React Internals**
 
  - [JSConf Rethinking Best Practices - Pete Hunt (video 40min)](http://youtu.be/DgVS-zXgMTk)
- - [Be Predictable, Not Correct. - Pete Hunt (video 33min)](http://youtu.be/h3KksH8gfcQ)
+ - [A Cartoon Intro to React Fiber by Lin Clark (video 30min)](https://www.youtube.com/watch?v=ZCuYPiUIONs)
  - [Stoyan Stefanov - Introduction to React (video 50min)](http://youtu.be/SMMRJif5QW0)
  - [Developing User Interfaces With React - Super VanJS (video 29min)](http://youtu.be/1OeXsL5mr4g)
  - [Introduction to React.js - Facebook Seattle (video 80min)](http://youtu.be/XxVg_s8xAms)
