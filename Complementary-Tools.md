@@ -2,11 +2,15 @@ React is a small library that does one thing well. Here's a list of tools we've 
 
 If you want your project on this list, or think one of these projects should be removed, [feel free to edit this page](https://github.com/facebook/react/wiki/Complementary-Tools/_edit).
 
+## Official Tools
+
+  * **[React Developer Tools](https://github.com/facebook/react-devtools):** an extension available for [Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi), [Firefox](https://addons.mozilla.org/firefox/addon/react-devtools/), and as a [standalone app](https://github.com/facebook/react-devtools/tree/master/packages/react-devtools) that allows you to inspect the React component hierarchy in the Chrome Developer Tools.
+
 ## Debugging
+
   * **[React Storybook](https://github.com/kadirahq/react-storybook):** Develop and design React UI components without an app.
   * **[Atellier](http://scup.github.io/atellier/):** The smartest way to share interactive components with your team.
   * **[React Inspector](https://github.com/xyc/react-inspector):** Power of Browser DevTools inspectors right inside your React app
-  * **[React Developer Tools](https://github.com/facebook/react-devtools):** an extension available for [Chrome](https://chrome.google.com/webstore/detail/react-developer-tools/fmkadmapgofadopljbjfkapdkoienihi) and [Firefox](https://addons.mozilla.org/firefox/addon/react-devtools/) that allows you to inspect the React component hierarchy in the Chrome Developer Tools.
   * **[Pretty Diff](http://prettydiff.com):** a beautifier that supports JSX and can auto-detect it apart from JavaScript. It provides some minimal level of scope analysis by generating a colorful HTML result to identify variables against the scope where they are declared.
   * **[patternplate](https://github.com/sinnerschrader/patternplate)**: platform for pattern and component library development using React.
 
