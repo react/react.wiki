@@ -710,6 +710,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [NZ Digital](https://www.nzdigital.co.nz/) - A digital marketing agency that’s serious about achieving client results online. We create digital products using Node.js and React 
 * [Oblicum](http://oblicum.com/react.html) - React Training all around Europe and in Colombia by Rick Beerendonk.
 * [Object Partners](https://www.objectpartners.com) - Full stack consultancy. We provide [ReactJS Training](https://objectpartners.com/training/reactjsworkshop). Sponsor of [React Chicago](http://www.meetup.com/React-Chicago) and [React Minneapolis](http://www.meetup.com/React-Minneapolis-Meetup/). Offices in Minneapolis, Omaha & Chicago.
+* [OK GROW!](https://www.okgrow.com) - Full-stack JavaScript consulting in Toronto, CANADA.  React Native, GraphQL/Apollo, Node.js, Meteor.js
 * [Osedea] (https://osedea.com) - Digital agency based in Montreal (Canada) specializing in application development using React and React Native for startups to large organizations.
 * [Pliosoft](http://www.pliosoft.com) - We build sites and admin pages using react for our customers and our own products. 
 * [Prototype Interactive](http://prototype.net/) - Prototype is an Interactive Agency based in Dubai Media City specialized in designing and developing digital solutions.
