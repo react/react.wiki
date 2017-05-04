@@ -312,6 +312,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Metamug](http://console.metamug.com) -  REST API Container on the cloud.
 * [Minerva Project](http://www.minervaproject.com)
 * [MineWhat](http://www.minewhat.com) - Retail platform for merchandising intelligence
+* [Mixfont](https://www.mixfont.com) - A modern font generator
 * [MixTube](https://mixtube.co)
 * [ML Frontend](https://github.com/jeff1evesque/machine-learning) -
  provides dataset management, and SVM / SVR fitting + prediction through
