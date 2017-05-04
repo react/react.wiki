@@ -223,6 +223,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Helix](https://www.helix.com) - Uncover your DNA story
 * [Hexlet](https://hexlet.io/)
 * [Hey Dot](http://heydot.co)
+* [Hey Habit](http://heyhabit.com)
 * [HipChat](https://www.hipchat.com/)
 * [Holiday Extras](http://www.holidayextras.co.uk) - Market leader for travel extras - with airport hotels, airport parking, airport lounges
 * [HomeASAP.com](https://homeasap.com/search) - Slick Home-Search
