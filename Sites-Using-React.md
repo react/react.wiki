@@ -17,6 +17,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [ADN](http://adn.agency/)
 * [AdRoll](http://adroll.com) - AdRoll Prospecting UI, [component library](http://tech.adroll.com/blog/frontend/2015/11/12/rollup-react-and-npm-at-adroll.html)
 * [Afterclasse](http://www.afterclasse.fr/) - Educational website for french students
+* [Agence Belle Epoque](https://agence-belle-epoque.fr/)
 * [AgileMD](https://www.agilemd.com)
 * [Aha!](http://www.aha.io/)
 * [Algolia](https://www.algolia.com) - Hosted Search API 
