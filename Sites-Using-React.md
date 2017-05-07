@@ -337,6 +337,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Namely](https://www.namely.com/) - HR for Humans. Payroll, Benefits, and Talent Management Your Employees Will Love.
 * [National Hockey League - NHL](http://www.nhl.com/stats)
 * [NativeAmerica.Travel](https://nativeamerica.travel)
+* [Naukri.com](https://www.naukri.com) - Naukri.com is an Indian job portal operating in India founded in March 1997
 * [Nbc TV network](http://www.nbc.com/)
 * [Neighborly](http://neighborly.com/)
 * {NerdWallet](http://www.nerdwallet.com/)
