@@ -1,5 +1,4 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
-* [] www.brijendranag.com
 * [afnity.com](https://www.afnity.com)
 * [Helpme.com.np Online Marketplace in Nepal](http://helpme.com.np)
 * [Kiwi.com](https://kiwi.com)
