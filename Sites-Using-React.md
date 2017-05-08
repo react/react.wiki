@@ -71,7 +71,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Branch Metrics](https://www.branch.io) Using React + [Sprint](https://github.com/BranchMetrics/sprint)
 * [Brainfock](https://github.com/Brainfock/Brainfock)
 * [Brigade](https://www.brigade.com/)
-* [BrutMaas.Net](https://www.brutmaas.net/)
+* [BrutMaas.Net](https://brutmaas.net/) - Salary Calculation, Minimum Wage and Severance Payment Calculation app in Turkey
 * [BuyerZone](http://www.buyerzone.com/) BuyerZone's core Request for Quote application is using ReactJS and Redux
 * [C5/mail](https://www.c5mail.com/)
 * [Cache](http://www.trycache.co/)
@@ -471,6 +471,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Shure UK](https://www.shure.co.uk/)
 * [SidelineSwap](https://sidelineswap.com) - Buy and sell sports equipment
 * [Sift Science](https://siftscience.com/)
+* [Simpux](https://simpux.com/) - Solutions to Internet & Mobile Projects via User Experience
 * [SireusRR](http://www.sireus.se) - Gunnar Siréus' private home page
 * [Skill](https://skill.gg/)
 * [Skyscanner](https://www.skyscanner.net/)
