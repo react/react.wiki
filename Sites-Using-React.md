@@ -456,6 +456,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Room & Board](http://www.roomandboard.com/)
 * [Routes](http://www.routes.guide/)
 * [Rotaville Rota Software](https://rotaville.com/)
+* [rsg-components docs](https://rsg-group.github.io/rsg-components/)
 * [rtbl](http://rtbl.co/)
 * [Solshal](http://www.solshal.com)
 * [Salesforce](https://www.youtube.com/watch?v=xSGuffp0o6E)
