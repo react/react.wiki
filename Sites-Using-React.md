@@ -140,7 +140,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Directly](http://directly.com/)
 * [Disqus](https://disqus.com/) - Moderation and Admin tools
 * [Distiller](http://distiller.io/)
-* [Docker] (http://hub.docker.com)
+* [Docker](http://hub.docker.com)
 * [Dodge.com](http://www.dodge.com/)
 * [Dogeminer](https://dogeminer.se/)
 * [Domain](http://www.domain.com.au/)
@@ -248,8 +248,8 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Instacarma](http://www.instacarma.com/)
 * [Instacart](https://www.instacart.com/)
 * [Instagram](http://instagram.com/)
-* [Instamojo] (https://instamojo.com/)
-* [INSTANT] (https://instant.cm) - Add content management to your website in seconds.
+* [Instamojo](https://instamojo.com/)
+* [INSTANT](https://instant.cm) - Add content management to your website in seconds.
 * [Instructure](http://instructure.com)
 * [Intercom](https://www.intercom.com) - Customer Messaging Platform
 * [Intuit](http://intuit.com)
@@ -343,7 +343,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Neighborly](http://neighborly.com/)
 * {NerdWallet](http://www.nerdwallet.com/)
 * [NetEase](http://www.163.com/)
-* [Net NOW] (http://webportal.nowonline.com.br/)
+* [Net NOW](http://webportal.nowonline.com.br/)
 * [Netflix](http://netflix.com/)
 * [Netly](https://netly.online/)
 * [New York Times](https://www.nytimes.com)
@@ -376,7 +376,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Paper by FiftyThree](https://paper.fiftythree.com)
 * [Paperless Post](https://www.paperlesspost.com/)
 * [Parabola](https://parabola.io) - Turn everyone in your organization into an analyst.
-* [Paranor] (http://www.paranor.ch)
+* [Paranor](http://www.paranor.ch)
 * [Patience](http://www.patience.io/)
 * [Paypal](https://www.paypal-engineering.com/2015/04/27/isomorphic-react-apps-with-react-engine/)
 * [Paytm](https://paytm.com/)
@@ -400,7 +400,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Platzi](https://platzi.com/)
 * [Pleio](https://www.pleio.nl/) - community software for governments
 * [Podio](https://podio.com/)
-* [Polymi](https://www.polymi.com) - Create banners for [Facebook Mobile App Installs] (https://www.polymi.com/#!/projects/558235fada90df12005870c0/creative-templates), [Twitter Mobile App Installs] (https://www.polymi.com/#!/projects/558235f8da90df12005870bf/creative-templates) and more
+* [Polymi](https://www.polymi.com) - Create banners for [Facebook Mobile App Installs](https://www.polymi.com/#!/projects/558235fada90df12005870c0/creative-templates), [Twitter Mobile App Installs](https://www.polymi.com/#!/projects/558235f8da90df12005870bf/creative-templates) and more
 * [PONDUS](http://pondus.de/en/homepage/)
 * [Posiq](http://www.posiq.net/)
 * [Postman](https://www.getpostman.com/)
@@ -421,7 +421,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Quizowl](http://quizowl.com/) - 100% react. Quiz builder site.
 * [QuizUp](https://quizup.com/en)
 * [Quiqup](https://quiqup.com) - The Quiqup website, currently hybrid with Angular
-* [QianMi千米网] (http://www.qianmi.com)
+* [QianMi千米网](http://www.qianmi.com)
 * [R7 Esportes](http://esportes.r7.com/automobilismo/f1/2015/agenda) - Automobilismo
 * [Rackspace Cloud Control Panel](https://mycloud.rackspace.com/)
 * [Radio 1 (Belgium)](https://www.radio1.be) - 100% React, mostly server-rendered, some parts fully isomorphic
@@ -434,8 +434,8 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [React Components](http://devarchy.com/react-components) - Catalog of React components / libraries.
 * [React Speed Coding](https://reactspeed.com) - 30+ custom components, 3 single page apps, and 15 ebook chapters.
 * [React.rocks](http://react.rocks)
-* [Recast.AI] (https://recast.ai)
-* [Recoveris] (https://www.recoveris.com/)
+* [Recast.AI](https://recast.ai)
+* [Recoveris](https://www.recoveris.com/)
 * [Recruiterbox](https://recruiterbox.com)
 * [Recurly](http://recurly.com/)
 * [Reddit](http://www.reddit.com/)
@@ -445,9 +445,9 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Remind](https://www.remind.com/)
 * [Remindoro Chrome Extension](https://chrome.google.com/webstore/detail/remindoro/njmniggbfobokemdjebnhmbldimkofkc) - Chrome extension to set reminders for stuffs
 * [Remix](http://remix.com/) - Transit planning software
-* [Reuters TV] (http://www.reuters.tv/)
-* [Revelry] (http://www.revelry.co/)
-* [Revieve] (https://www.revieve.com/)
+* [Reuters TV](http://www.reuters.tv/)
+* [Revelry](http://www.revelry.co/)
+* [Revieve](https://www.revieve.com/)
 * [ReviewBot](https://reviewbot.io)
 * [RevUP](http://www.revup.io)
 * [RevoltTV](http://beta.revolt.tv)
@@ -511,7 +511,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Talk by Teambition](https://jianliao.com/)
 * [Employee Time Clock by Tanda](https://www.tanda.co/)
 * [Taskade](http://www.taskade.com/) - Make lists, organize your thoughts, and be inspired to get things done.
-* [Taskworld] (http://www.taskworld.com)
+* [Taskworld](http://www.taskworld.com)
 * [Taykey](http://www.taykey.com/) - Web components in web apps, New Self-service platform
 * [Taobao淘宝网](http://www.taobao.com/)
 * [Tazo Tea](http://www.tazo.com/)
@@ -552,7 +552,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Traitify Developer Portal](http://developer.traitify.com/)
 * [trainline](https://www.thetrainline.com/)
 * [Traveloka](https://www.traveloka.com) - No. 1 Online Travel Agent in SEA
-* [TRED] (https://www.tred.com)
+* [TRED](https://www.tred.com)
 * [Treehouse](https://teamtreehouse.com)
 * [Trucking](https://agency.trucking.kr)
 * [Truffls](https://truffls.com)
@@ -564,15 +564,15 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Twitter - Fabric](https://get.fabric.io)
 * [Twitter Mobile](https://mobile.twitter.com/home)
 * [Tylio](https://www.tylio.com/)
-* [Uber] (http://uber.com) - Web App, Support, Clients, 15+ internal apps
+* [Uber](http://uber.com) - Web App, Support, Clients, 15+ internal apps
 * [Udacity](https://www.udacity.com) - Classroom
 * [Udemy](https://www.udemy.com/courses/) - Courses
-* [UF Showroom] (http://ungforetagsamhet.se/showroom)
+* [UF Showroom](http://ungforetagsamhet.se/showroom)
 * [Unacademy](https://www.unacademy.in) - Free online courses
 * [Undone](https://www.undone.me)
-* [Uniqlo] (https://m.uniqlo.com/us/) – US mobile site
-* [Uniregistry] (http://uniregistry.com)
-* [University of Cincinnati] (http://www.uc.edu/catalyst)
+* [Uniqlo](https://m.uniqlo.com/us/) – US mobile site
+* [Uniregistry](http://uniregistry.com)
+* [University of Cincinnati](http://www.uc.edu/catalyst)
 * [Unverschämt](http://unverschaemt.net)
 * [Upclose](https://upclose.me)
 * [UrbanBound](http://www.urbanbound.com)
@@ -618,7 +618,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [YPY一拍一](https://ypy.douban.com/)
 * [Zendesk](http://www.zendesk.com/)
 * [Zugata](https://app.zugata.com/)
-* [Zvooq] (http://www.zvooq.ru)
+* [Zvooq](http://www.zvooq.ru)
 * [Zignal](http://zignal.co/) - Community generated mobile network coverage maps.
 * [Ziyue](http://ziyue.io/) - 子阅
 * [NSCC Manager](https://www.nsccmanager.com) - Manage USNSCC Units
@@ -722,7 +722,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [Oblicum](http://oblicum.com/react.html) - React Training all around Europe and in Colombia by Rick Beerendonk.
 * [Object Partners](https://www.objectpartners.com) - Full stack consultancy. We provide [ReactJS Training](https://objectpartners.com/training/reactjsworkshop). Sponsor of [React Chicago](http://www.meetup.com/React-Chicago) and [React Minneapolis](http://www.meetup.com/React-Minneapolis-Meetup/). Offices in Minneapolis, Omaha & Chicago.
 * [OK GROW!](https://www.okgrow.com) - Full-stack JavaScript consulting and training in Toronto, CANADA.  React, React Native, GraphQL/Apollo, Node.js, Meteor.js
-* [Osedea] (https://osedea.com) - Digital agency based in Montreal (Canada) specializing in application development using React and React Native for startups to large organizations.
+* [Osedea](https://osedea.com) - Digital agency based in Montreal (Canada) specializing in application development using React and React Native for startups to large organizations.
 * [Pliosoft](http://www.pliosoft.com) - We build sites and admin pages using react for our customers and our own products. 
 * [Prototype Interactive](http://prototype.net/) - Prototype is an Interactive Agency based in Dubai Media City specialized in designing and developing digital solutions.
 * [Rangle.io](http://rangle.io) - We are JavaScript Experts Rewriting the Web
