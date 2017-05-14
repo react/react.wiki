@@ -159,7 +159,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [ENCODE](https://www.encodeproject.org/) - Encyclopedia of DNA Elements ([source code](https://github.com/ENCODE-DCC/encoded))
 * [EP Newshub](http://www.epnewshub.eu/) - European Parliament real time news aggregator
 * [Eten Canarias](http://etenluxury.com/)
-* [Evand](https://evand.ir/)
+* [Evand](https://evand.com/) - Online tools for event organizers & Iran events makrketplace
 * [Eventradr](http://eventradr.com/) - Event aggregator
 * [Everplans Web App](https://webapps.everplans.com/#/auth/sign_in)
 * [EveryDollar](http://everydollar.com/)
