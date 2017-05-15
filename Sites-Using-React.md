@@ -311,6 +311,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Meituan](http://www.meituan.com)
 * [Maxwell Health](http://www.maxwellhealth.com)
 * [Medallia](http://www.medallia.com/)
+* [MedicalGuru](http://www.medicalguru.com.sg/)
 * [Metod](https://www.metod.io) - A project management platform designed for everyone
 * [Metamug](http://console.metamug.com) -  REST API Container on the cloud.
 * [Minerva Project](http://www.minervaproject.com)
