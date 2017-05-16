@@ -27,6 +27,9 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 ## China
 * [Beijing ReactJS Meetup](http://www.meetup.com/Beijing-ReactJS-Meetup/)
 
+## Colombia
+* [React Medellin](https://www.meetup.com/React-Medellin/)
+
 ## Denmark
 * [Copenhagen React Meetup](http://www.meetup.com/Copenhagen-React-Meetup/)
 * [Aalborg React & React Native Meetup](https://www.meetup.com/Aalborg-React-React-Native-Meetup/)
