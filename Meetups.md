@@ -47,6 +47,9 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 * [React Berlin](http://www.meetup.com/React-Berlin/)
 * [ReactJS Meetup Munich](http://www.meetup.com/ReactJS-Meetup-Munich/)
 
+## Greece
+* [Thessaloniki ReactJS Meetup](https://www.meetup.com/Thessaloniki-ReactJS-Meetup/)
+
 ## Hong Kong
 * [Hong Kong ReactJS](http://www.meetup.com/Hong-Kong-ReactJS-Meetup/)
 
