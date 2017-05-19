@@ -289,8 +289,8 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[ExtReact Charts](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/charts)** for 2D and 3D Charts such as pie, bar, column, line, and scatter, box plots, candlesticks, and radar graphs.
   * **[ExtReact D3](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/d3)** for D3 trees, sunbursts, heatmaps that update in real time as data changes.
   * **[ExtReact Form](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/components/forms)** for input masking, data validation, keyboard navigation, and focus management.
- * **[ExtReact List](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/components/lists)** for grouping, indexing, paging, multiple swipe actions using an accordion or stepper design. 
- * **[ExtReact Tabs](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/components/tabs)** for flipping between multiple views - can be closeable and disabled.
+  * **[ExtReact List](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/components/lists)** for grouping, indexing, paging, multiple swipe actions using an accordion or stepper design. 
+  * **[ExtReact Tabs](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/components/tabs)** for flipping between multiple views - can be closeable and disabled.
 
 ## Miscellaneous
   * **[react-inspector](https://github.com/xyc/react-inspector):** Use DevTools-like object inspectors inside your React app.
