@@ -281,6 +281,15 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[Responsive Calendar](https://mobiscroll.com/responsive-calendar)** Responsive Calendar for mobile, tablet and desktop
   * **[Mobile date & time picker control](https://mobiscroll.com/mobile-date-and-time-picker)** Cross platfrom mobile date & time picker control for React.
   * **[ag-Grid](https://www.ag-grid.com)** Advanced data grid / data table for React.
+  * ** [ExtReact Grid](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/grids) to display, sort, group, edit data and export to Excel, CSV, TSV, and other formats.
+  * ** [ExtReact Tree](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/trees) to display hierarchical data with column resizing, sorting, filtering, and cell editing, as well as drag and drop.
+  * ** [ExtReact Pivot Grid](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/grids/pivotgrid) to explore and aggregate multidimensional data with multiple aggregation methods such as sum, count, average, and export to Excel.
+  * ** [ExtReact Calendar](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/calendar) to digest and visualize event data based on timeframe, with time zone support, as well as drag and resize validations.
+  * ** [ExtReact Charts](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/charts) for 2D and 3D Charts such as pie, bar, column, line, and scatter, box plots, candlesticks, and radar graphs.
+  * ** [ExtReact D3](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/d3) for D3 trees, sunbursts, heatmaps that update in real time as data changes.
+  * ** [ExtReact Form](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/components/forms) for input masking, data validation, keyboard navigation, and focus management.
+ * ** [ExtReact List](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/components/lists) for grouping, indexing, paging, multiple swipe actions using an accordion or stepper design. 
+ * ** [ExtReact Tabs](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/components/tabs) for flipping between multiple views - can be closeable and disabled.
 
 ## Miscellaneous
   * **[react-inspector](https://github.com/xyc/react-inspector):** Use DevTools-like object inspectors inside your React app.
