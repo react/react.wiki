@@ -276,6 +276,8 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[video-react](https://github.com/video-react/video-react)**: A web video player built for the HTML5 world using React library. 
   * **[recharts](https://github.com/recharts/recharts)**: A composable charting library built on React components. 
 
+* **[react-validate-framework](https://github.com/MinJieLiu/react-validate-framework)**: A lightweight and extensible React validation component.
+
 ## Paid UI Components
   * **[Color Picker](https://mobiscroll.com/color-picker)** Color picker control with single and multiple select
   * **[Responsive Calendar](https://mobiscroll.com/responsive-calendar)** Responsive Calendar for mobile, tablet and desktop
