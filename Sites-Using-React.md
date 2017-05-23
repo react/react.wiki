@@ -719,6 +719,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [Leonidas Oy](https://leonidasoy.fi/) - The fast software company.
 * [Linnovate](http://www.linnovate.net) - React and fullstack development services from the creators of mean.io
 * [Logo Ping](http://www.logoping.co.uk/) - A logo design, web and app development company in London, UK.
+* [Lyfboat](https://www.lyfboat.com) - For backend apps.
 * [METTLE](https://mettleup.com) - Web development agency building custom solutions for high impact industries. We work in Chicago / Prague / Columbus.
 * [mobileapart](http://www.mobileapart.com) — We create innovative web and mobile digital products for startups and businesses. We proudly use Python/Django and React for our web projects. Visit us at our site or at our offices at Olpe,Germany. 
 * [Namespace OÜ](http://namespace.ee) - Full stack software development studio from Estonia. We build prototypes and business software in Django and React.
