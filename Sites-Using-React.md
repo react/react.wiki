@@ -82,6 +82,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Canopy](https://www.canopytax.com/)
 * [Canvas.be](http://www.canvas.be/) - EPG (see tv-gids), several widgets
 * [Capital One/LevelMoney](https://www.levelmoney.com)
+* [Carbook](https://carbook.ua/garages) - The guide in the world of car services and repairs
 * [Carmatec](https://www.carmatec.com)
 * [Casalova](https://www.casalova.ca/)
 * [CaseManagement](http://cause-management.herokuapp.com/)
