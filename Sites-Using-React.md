@@ -41,7 +41,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Assertible](https://assertible.com) - QA for the Web
 * [Atlassian](https://www.atlassian.com/)
 * [Atoto.cz](https://www.atoto.cz/)
-* [Augmify.com](https://www.augmify.com) - A provocative creative agency focused on imagining and building highly-interactive digital user experiences
+* [Augmify](https://www.augmify.com) - A provocative creative agency focused on imagining and building highly-interactive digital user experiences
 * [Automattic](http://ma.tt/2015/11/dance-to-calypso/)
 * [Avant](https://www.avant.com/)
 * [Avaza](https://www.avaza.com/)
