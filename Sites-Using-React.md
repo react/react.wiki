@@ -149,6 +149,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Docker](http://hub.docker.com)
 * [Dodge.com](http://www.dodge.com/)
 * [Dogeminer](https://dogeminer.se/)
+* [Dohasooq](https://www.dohasooq.com)
 * [Domain](http://www.domain.com.au/)
 * [Domai.nr](https://domainr.com/)
 * [Dropbox](https://www.dropbox.com/)
