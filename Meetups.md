@@ -6,6 +6,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 * [React Melbourne](http://www.meetup.com/React-Melbourne/)
 * [React Native Sydney](http://www.meetup.com/React-Native-Sydney/)
 * [React Sydney](http://www.meetup.com/React-Sydney/)
+* [React & React Native Gold Coast](http://www.meetup.com/Gold-Coast-React-Meetup/)
 
 ## Austria
 * [Vienna ReactJS Meetup](http://www.meetup.com/Vienna-ReactJS-Meetup/)
