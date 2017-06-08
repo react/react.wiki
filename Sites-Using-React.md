@@ -408,7 +408,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Planning Center Online](http://get.planningcenteronline.com/)
 * [Platzi](https://platzi.com/)
 * [Pleio](https://www.pleio.nl/) - community software for governments
-* [Pluralsight](https://www.pluralsight.com) - What do you want to learn
+* [192.168.0.1](http://19216801ip.com) - Guides about login router
 * [Podio](https://podio.com/)
 * [Polymi](https://www.polymi.com) - Create banners for [Facebook Mobile App Installs](https://www.polymi.com/#!/projects/558235fada90df12005870c0/creative-templates), [Twitter Mobile App Installs](https://www.polymi.com/#!/projects/558235f8da90df12005870bf/creative-templates) and more
 * [PONDUS](http://pondus.de/en/homepage/)
@@ -432,7 +432,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [QuizUp](https://quizup.com/en)
 * [Quiqup](https://quiqup.com) - The Quiqup website, currently hybrid with Angular
 * [QianMi千米网](http://www.qianmi.com)
-* [R7 Esportes](http://esportes.r7.com/automobilismo/f1/2015/agenda) - Automobilismo
+* [Router Login](https://routerlogin.pro/) - Default login and passwords
 * [Rackspace Cloud Control Panel](https://mycloud.rackspace.com/)
 * [Radio 1 (Belgium)](https://www.radio1.be) - 100% React, mostly server-rendered, some parts fully isomorphic
 * [Rally Software](http://www.rallydev.com/)
