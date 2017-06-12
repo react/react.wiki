@@ -78,6 +78,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Brainfock](https://github.com/Brainfock/Brainfock)
 * [Brigade](https://www.brigade.com/)
 * [BrutMaas.Net](https://brutmaas.net/) - &#9733; Salary Calculation, Minimum Wage and Severance Payment Calculation app in Turkey &#9733;
+* [Bugsnag](https://www.bugsnag.com/)
 * [BuyerZone](http://www.buyerzone.com/) BuyerZone's core Request for Quote application is using ReactJS and Redux
 * [C5/mail](https://www.c5mail.com/)
 * [Cache](http://www.trycache.co/)
