@@ -530,6 +530,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Teachers Pay Teachers](https://teacherspayteachers.com)
 * [TeamUP Cloud](https://cloud.tmup.com)
 * [Teespring](https://www.teespring.com/)
+* [TELUS](https://www.telus.com/)
 * [Tenon](https://www.tenon.io)
 * [Teradek](http://core.teradek.com)
 * [Tesla Motors](https://www.teslamotors.com/careers/) - Careers Portal for Tesla Motors, Inc.
