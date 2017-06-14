@@ -57,6 +57,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 ## India
 * [ReactJS Bangalore](https://www.meetup.com/ReactJS-Bangalore/)
 * [React Training](https://www.meetup.com/react-training/)
+* [React Guntur](https://www.meetup.com/react-training/)
 
 ## Indonesia
 * [React ID](http://www.meetup.com/react-id)
