@@ -157,7 +157,7 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[Baobab](https://github.com/Yomguithereal/baobab):** Persistent data tree supporting cursors.
   * **[mori](https://github.com/swannodette/mori):** Immutable data structures from Clojure ported to JavaScript.
   * **[Immutable](https://github.com/facebook/immutable-js):** Immutable data structures designed to be more JavaScript-y than Mori
-  * ** [Elsa](https://github.com/JonAbrams/elsa): ** A Babel plugin that makes your arrays and objects immutable by default… and gives them super powers!
+  * **[Elsa](https://github.com/JonAbrams/elsa):** A Babel plugin that makes your arrays and objects immutable by default… and gives them super powers!
   * **[Morearty.js](https://github.com/Tvaroh/moreartyjs):** Features similar to Om but for plain ol' Javascript. Built on Immutable.
   * **[FFlux](https://github.com/Kureev/fflux):** Flux-based architecture library with immutable data support
   * **[Reflux](https://github.com/spoike/refluxjs):** An event-based implementation of the Flux architecture that integrates with React components.
