@@ -62,7 +62,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Billogram](https://www.billogram.com)
 * [BimmerShops](http://www.bimmershops.com)
 * [BitBucket](https://bitbucket.org/account/signin/) - Code, Manage, Collaborate
-* [Bitly] (https://app.bitly.com) - URL Shortener and Link Management Platform
+* [Bitly](https://app.bitly.com) - URL Shortener and Link Management Platform
 * [BlankCursor](https://blankcursor.com/)
 * [Bleacher Report](http://bleacherreport.com)
 * [Blendle](http://blendle.com)
