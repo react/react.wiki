@@ -526,6 +526,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [TakeMeTour](https://www.takemetour.com/)
 * [Talk by Teambition](https://jianliao.com/)
 * [Employee Time Clock by Tanda](https://www.tanda.co/)
+* [Tarangson](https://tarangson.com/)
 * [Taskade](http://www.taskade.com/) - Make lists, organize your thoughts, and be inspired to get things done.
 * [Taskworld](http://www.taskworld.com)
 * [Taykey](http://www.taykey.com/) - Web components in web apps, New Self-service platform
