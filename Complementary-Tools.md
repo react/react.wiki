@@ -266,11 +266,11 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[Wijmo Input controls for React](http://demos.wijmo.com/5/React/InputIntro/InputIntro/)**: A set of form input controls (AutoComplete, InputDate, InputNumber, InputMask, etc) with ReactJS support.
   * **[Wijmo Gauges for React](http://demos.wijmo.com/5/React/GaugeIntro/GaugeIntro/)**: Linear and radial gauges and a bullet graph with ReactJS support.
 
-* **[jQWidgets for React](http://www.jqwidgets.com/jquery-widgets-documentation/documentation/react/react.htm)**: How to use jQWidgets in ReactJS apps.
-* **[jQWidgets Grid for React](http://www.jqwidgets.com/react/react-grid/index.htm)**: Grid component ready for enterprise applications.
-* **[jQWidgets Chart for React](http://www.jqwidgets.com/react/react-chart/index.htm)**: Chart component ready for enterprise applications.
-* **[jQWidgets React UI Components](http://www.jqwidgets.com/react/)**: 60+ UI Components for React - Grids, Charts, Gauges, Buttons and Actions, Editors, Navigation, Lists, Layouts, Scheduling.
-* **[Semantic-ui](http://react.semantic-ui.com/)**: The official Semantic-UI-React integration, Advanced components and declarative UI.
+  * **[jQWidgets for React](http://www.jqwidgets.com/jquery-widgets-documentation/documentation/react/react.htm)**: How to use jQWidgets in ReactJS apps.
+  * **[jQWidgets Grid for React](http://www.jqwidgets.com/react/react-grid/index.htm)**: Grid component ready for enterprise applications.
+  * **[jQWidgets Chart for React](http://www.jqwidgets.com/react/react-chart/index.htm)**: Chart component ready for enterprise applications.
+  * **[jQWidgets React UI Components](http://www.jqwidgets.com/react/)**: 60+ UI Components for React - Grids, Charts, Gauges, Buttons and Actions, Editors, Navigation, Lists, Layouts, Scheduling.
+  * **[Semantic-ui](http://react.semantic-ui.com/)**: The official Semantic-UI-React integration, Advanced components and declarative UI.
   * **[markdown-to-jsx](https://www.npmjs.com/package/markdown-to-jsx)**: compiles markdown into safe React JSX without using dangerous escape hatches
   * **[chartify](https://github.com/kirillstepkin/chartify)**: Ultra lightweight and customizable React.js chart component
   * **[react-sigma](https://www.npmjs.com/package/react-sigma)**: Lightweight but powerful library for drawing network graphs
