@@ -90,7 +90,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Capital One/LevelMoney](https://www.levelmoney.com)
 * [Carbook](https://carbook.ua/garages) - The guide in the world of car services and repairs
 * [Carmatec](https://www.carmatec.com)
-* [Catchup Nigeria](https://catchup.ng)
+* [Catchup Nigeria](https://catchup.ng) - News aggregator for Nigeria
 * [Casalova](https://www.casalova.ca/)
 * [CaseManagement](http://cause-management.herokuapp.com/)
 * [Century 21 Asten](http://www.astenonline.com/)
