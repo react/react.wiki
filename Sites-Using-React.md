@@ -292,6 +292,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Laurel & Wolf](https://www.laurelandwolf.com/)
 * [Layer](https://layer.com/)
 * [Learn](https://learn.co/) - A platform for education
+* [Laftel](https://laftel.net) - Animation recommendation & streaming platform
 * [LegalTrek](https://legaltrek.com)
 * [Lemonade](https://lemonade.com)
 * [Lelivrescolaire](http://www.lelivrescolaire.fr/) - Digital scholar books for french students
