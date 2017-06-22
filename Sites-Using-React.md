@@ -359,7 +359,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Naukri.com](https://www.naukri.com) - Naukri.com is an Indian job portal operating in India founded in March 1997
 * [Nbc TV network](http://www.nbc.com/)
 * [Neighborly](http://neighborly.com/)
-* {NerdWallet](http://www.nerdwallet.com/)
+* [NerdWallet](http://www.nerdwallet.com/)
 * [NetEase](http://www.163.com/)
 * [Net NOW](http://webportal.nowonline.com.br/)
 * [Netflix](http://netflix.com/)
