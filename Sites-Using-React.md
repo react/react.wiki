@@ -658,6 +658,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Brainfock](http://brainfock.org/)
 * [Budgetlio](https://www.budgetlio.com/) - Budget planner
 * [Buildicus](http://buildicus.com) - A website builder with a concierge service. We build websites for people using our app. Front end completely built using React
+* [candis](https://github.com/achillesrasquinha/candis) - A data mining suite for DNA Microarrays
 * [Clustter](http://www.clustter.in) - News Aggregator
 * [ctlmngr](https://ctlmngr.herokuapp.com/) ([source code](https://github.com/passy/ctlmngr))
 * [Diaporama Maker](https://github.com/gre/diaporama-maker)
