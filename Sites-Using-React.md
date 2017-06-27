@@ -600,6 +600,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Uniregistry](http://uniregistry.com)
 * [University of Cincinnati](http://www.uc.edu/catalyst)
 * [Unverschämt](http://unverschaemt.net)
+* [Upbeat: Software-powered PR firm](https://www.upbeatpr.com): Our client dashboard is proudly built using React and Redux!
 * [Upclose](https://upclose.me)
 * [UrbanBound](http://www.urbanbound.com)
 * [Vetcove](https://www.vetcove.com)
