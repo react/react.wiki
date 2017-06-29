@@ -151,6 +151,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [DelfooFresh](https://fresh.delfoo.com/) - eCommerce Store for Fresh Products
 * [Deviantart](http://deviantart.com/)
 * [Directly](http://directly.com/)
+* [Discord](http://discord.gg/)
 * [Disqus](https://disqus.com/) - Moderation and Admin tools
 * [Distiller](http://distiller.io/)
 * [DICOM Standard Browser](https://dicom.innolitics.com)
