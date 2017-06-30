@@ -605,6 +605,8 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Upbeat: Software-powered PR firm](https://www.upbeatpr.com): Our client dashboard is proudly built using React and Redux!
 * [Upclose](https://upclose.me)
 * [UrbanBound](http://www.urbanbound.com)
+* [ValuePenguin](https://www.valuepenguin.com/)
+* [ValuePenguin Software](https://software.valuepenguin.com/)
 * [Vetcove](https://www.vetcove.com)
 * [VeteriSwiss.ch ](https://www.veteriswiss.ch/listings/listings-map/) - Is a community and marketplace at the same time.
 * [Venmo](https://venmo.com/)
