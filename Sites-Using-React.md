@@ -605,6 +605,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Upbeat: Software-powered PR firm](https://www.upbeatpr.com): Our client dashboard is proudly built using React and Redux!
 * [Upclose](https://upclose.me)
 * [UrbanBound](http://www.urbanbound.com)
+* [V2®](https://www.v2.com/) - The world's No. 1 volume online retailer of electronic cigarettes.
 * [ValuePenguin](https://www.valuepenguin.com/)
 * [ValuePenguin Software](https://software.valuepenguin.com/)
 * [Vetcove](https://www.vetcove.com)
