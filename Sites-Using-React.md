@@ -808,3 +808,4 @@ Building scalable global apps using React including using it ourselves for our o
 * [Sam Garg](http://samgarg.me) - Freelance Front-end developer/contrator, building websites and apps for my clients using React/Redux
 
 * [Pooya](http://tutiran.com) - Learning site
+* [Thao Am](http://thaoam.com) - Thao Am
