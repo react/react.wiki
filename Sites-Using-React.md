@@ -696,6 +696,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Vivaldi Browser](http://www.vivaldi.com)
 * MobileIron Insight ([Google Play](https://play.google.com/store/apps/details?id=com.mobileiron.insight&hl=en), [App Store](https://itunes.apple.com/us/app/mobileiron-insight/id890667964))
 * VuHaus ([Google Play](https://play.google.com/store/apps/details?id=com.vuhaus.mobile&hl=en), [App Store](https://itunes.apple.com/us/app/vuhaus-come-in.-see-the-music./id984534957?mt=8))
+* [Yarduna](http://www.yarduna.com) - Art and Fashion news
 
 
 ## Data Visualizations
@@ -809,4 +810,3 @@ Building scalable global apps using React including using it ourselves for our o
 
 * [Pooya](http://tutiran.com) - Learning site
 * [Thao Am](http://thaoam.com) - Thao Am
-* [Yarduna](http://www.yarduna.com) - Art and Fashion news
