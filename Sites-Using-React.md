@@ -656,6 +656,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Zignal](http://zignal.co/) - Community generated mobile network coverage maps.
 * [Ziyue](http://ziyue.io/) - 子阅
 * [NSCC Manager](https://www.nsccmanager.com) - Manage USNSCC Units
+* [Yarduna](http://www.yarduna.com) - Art and Fashion news
 
 ## Apps
 
@@ -696,8 +697,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Vivaldi Browser](http://www.vivaldi.com)
 * MobileIron Insight ([Google Play](https://play.google.com/store/apps/details?id=com.mobileiron.insight&hl=en), [App Store](https://itunes.apple.com/us/app/mobileiron-insight/id890667964))
 * VuHaus ([Google Play](https://play.google.com/store/apps/details?id=com.vuhaus.mobile&hl=en), [App Store](https://itunes.apple.com/us/app/vuhaus-come-in.-see-the-music./id984534957?mt=8))
-* [Yarduna](http://www.yarduna.com) - Art and Fashion news
-
 
 ## Data Visualizations
 
