@@ -809,3 +809,4 @@ Building scalable global apps using React including using it ourselves for our o
 
 * [Pooya](http://tutiran.com) - Learning site
 * [Thao Am](http://thaoam.com) - Thao Am
+* [Yarduna](http://www.yarduna.com) - Art and Fashion news
