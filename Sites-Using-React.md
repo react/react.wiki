@@ -55,7 +55,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Benzinga](http://pro.benzinga.com)
 * [Beroomers](https://www.beroomers.com) - Find your ideal student home!
 * [BetBetr](https://www.betbetr.com/)
-* [BECK Friends](https://www.beckfriends.com/)
+* [BECK Friends](https://www.beckfriends.com/) - Send Anything Anywhere, Earn as you travel!
 * [Beyondpad](http://www.beyondpad.com/)
 * [Biblebox](https://www.biblebox.com)
 * [BigDecisions](http://www.bigdecisions.com) - Used React+Flux for calculators.
