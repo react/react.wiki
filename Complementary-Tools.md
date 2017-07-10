@@ -223,6 +223,7 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[react-treeview](https://github.com/chenglou/react-treeview):** Easy, light, flexible tree view.
   * **[react-multiselect](https://github.com/neodon/react-multiselect):** Filter and select from a list of items.
   * **[react-date-picker](https://github.com/Hacker0x01/react-datepicker):** A simple and reusable datepicker component for React.
+  * **[react-dates](https://github.com/OpusCapita/react-dates):** Date-inputs + date-picker
   * **[react-textarea-autosize](https://github.com/andreypopp/react-textarea-autosize):** Like `<textarea />` but resizes automatically to fit all its content.
   * **[react-growable-textarea](https://github.com/mschipperheyn/react-growable-textarea):** Resizes `<textarea />` to fit all its content using a css shim (no javascript calculations).
   * **[react-input-autosize](https://github.com/JedWatson/react-input-autosize):** Like `<input />` but resizes automatically to fit all its content.
