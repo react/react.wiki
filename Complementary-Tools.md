@@ -10,6 +10,7 @@ If you want your project on this list, or think one of these projects should be 
 
   * **[React Storybook](https://github.com/kadirahq/react-storybook):** UI component development environment for React.
   * **[React Styleguidist](https://github.com/styleguidist/react-styleguidist):** Style guide generator & component workbench for React.
+  * **[React Showroom](https://github.com/OpusCapita/react-showroom-client):** React based components catalog which provides you with markdown documentation and live examples
   * **[patternplate](https://github.com/sinnerschrader/patternplate)**: A platform for pattern and component library development using React.
 
 ## JSX Integrations
