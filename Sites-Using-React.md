@@ -161,7 +161,6 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Digikala](http://digikala.com/) - Digikala is the biggest ecommerce startup in Iran
 * [DICOM Standard Browser](https://dicom.innolitics.com)
 * [Docker](http://hub.docker.com)
-* [Dropbox](https://www.dropbox.com/)
 * [Docto.com.au](http://www.docto.com.au/) - Online Doctor Hospital Australia 
 * [Dogeminer](https://dogeminer.se/)
 * [Dohasooq](https://www.dohasooq.com)
