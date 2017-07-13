@@ -288,6 +288,10 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[Mobile date & time picker control](https://mobiscroll.com/mobile-date-and-time-picker)** Cross platfrom mobile date & time picker control for React.
   * **[Mobiscroll for React](https://mobiscroll.com/react)** React UI Components for progressive web apps and hybrid apps.
   * **[ag-Grid](https://www.ag-grid.com)** Advanced data grid / data table for React.
+* **[jQWidgets React components](http://www.jqwidgets.com/react/)**: Enterprise Ready 70+ UI Components
+  * **[jQWidgets React Grid](http://www.jqwidgets.com/react/react-grid/index.htm)** to display, edit, filter, sort, group, and export to Excel, PDF, HTML, CSV, TSV.
+  * **[jQWidgets React Chart](http://www.jqwidgets.com/react/react-chart/index.htm)** Charting component with Pie, Line, Spline, Area, Funnel, Spider, Polar, Bubble, Scatter, OHLC and other charts.
+  * **[jQWidgets React Scheduler](http://www.jqwidgets.com/react/react-scheduler/index.htm)** Scheduling component with day, week, month, timeline and agenda views.
 * **[ExtReact components](https://www.sencha.com/products/extreact//)**: 115+ Ready-to-Use UI Components
   * **[ExtReact Grid](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/grids)** to display, sort, group, edit data and export to Excel, CSV, TSV, and other formats.
   * **[ExtReact Tree](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/trees)** to display hierarchical data with column resizing, sorting, filtering, and cell editing, as well as drag and drop.
