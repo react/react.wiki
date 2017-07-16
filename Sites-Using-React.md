@@ -45,6 +45,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Atlassian](https://www.atlassian.com/)
 * [Atoto.cz](https://www.atoto.cz/)
 * [Augmify](https://www.augmify.com) - A provocative creative agency focused on imagining and building highly-interactive digital user experiences
+* [Auth0](https://auth0.com)
 * [Automattic](http://ma.tt/2015/11/dance-to-calypso/)
 * [Automte](https://www.automte.com/)
 * [AutoTrader UK](http://www.autotrader.co.uk/)
