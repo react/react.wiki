@@ -655,6 +655,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Yostories.com](https://yostories.com/) - YO!S / Teile deine Geschichten mit der Welt
 * [YPlan](https://www.yplanapp.com/)
 * [YPY一拍一](https://ypy.douban.com/)
+* [Zapier](https://zapier.com) - Easy automation for busy people.
 * [Zendesk](http://www.zendesk.com/)
 * [Zugata](https://app.zugata.com/)
 * [Zvooq](http://www.zvooq.ru)
