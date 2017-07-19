@@ -179,6 +179,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Elephas - 亚洲象](http://www.elephas.cc)
 * [EMEX](https://energymarketexchange.com/)
 * [ENCODE](https://www.encodeproject.org/) - Encyclopedia of DNA Elements ([source code](https://github.com/ENCODE-DCC/encoded))
+* [English Accents Map](https://www.englishaccentsmap.com/)
 * [EP Newshub](http://www.epnewshub.eu/) - European Parliament real time news aggregator
 * [Eten Canarias](http://etenluxury.com/)
 * [Evand](https://evand.com/) - Online tools for event organizers & Iran events makrketplace
