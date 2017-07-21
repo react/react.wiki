@@ -1,4 +1,5 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
+* [Spending-division](https://github.com/multivoltage/spending-division) - calculate right sum given a total cost based on partecipants on each things
 * [SPIN Admin/Dashboard Theme](http://spin.webkom.co/react) - The only template in the world based entirely on ReactJS
 * [Xronograph](http://www.xronograph.com)
 * [Scorebat - Live Football](http://www.scorebat.com)
