@@ -606,7 +606,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Udacity](https://www.udacity.com) - Classroom
 * [Udemy](https://www.udemy.com/courses/) - Courses
 * [UF Showroom](http://ungforetagsamhet.se/showroom)
-* [Unacademy](https://www.unacademy.in) - Free online courses
+* [Unacademy](https://unacademy.com) - India’s largest learning platform
 * [Undone](https://www.undone.me)
 * [Uniqlo](https://m.uniqlo.com/us/) – US mobile site
 * [Uniregistry](http://uniregistry.com)
