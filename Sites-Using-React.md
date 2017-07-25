@@ -407,7 +407,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Panally](http://panally.com)
 * [Paper by FiftyThree](https://paper.fiftythree.com)
 * [Paperless Post](https://www.paperlesspost.com/)
-* [PaperOak](https://www.paperoak.com/)
+* [PaperOak](https://www.paperoak.com/) - For those who love to read
 * [Parabola](https://parabola.io) - Turn everyone in your organization into an analyst.
 * [Paranor](http://www.paranor.ch)
 * [Patience](http://www.patience.io/)
