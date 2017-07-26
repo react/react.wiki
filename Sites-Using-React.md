@@ -346,6 +346,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Minerva Project](http://www.minervaproject.com)
 * [MineWhat](http://www.minewhat.com) - Retail platform for merchandising intelligence
 * [Mixfont](https://www.mixfont.com) - A modern font generator
+* [Mixmax](https://www.mixmax.com) - Powerful analytics, automation, and enhancements for your outbound communications.
 * [MixTube](https://mixtube.co)
 * [ML Frontend](https://github.com/jeff1evesque/machine-learning) -
  provides dataset management, and SVM / SVR fitting + prediction through
