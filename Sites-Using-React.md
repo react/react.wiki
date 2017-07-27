@@ -221,6 +221,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Free Code Camp](http://www.freecodecamp.com)
 * [friDayPlus](https://m.shoppingplus.friday.tw) - eCommerce, hiiir, inc.
 * [FSB.de](http://www.fsb.de) - Search UI
+* [GALus](http://www.galusdev.com) - We help to boost corporate growth through tech tools.
 * [GeniusBot](http://www.geniusbot.io) - the friendly intergalactic chatbot, built in React and Redux!
 * [Gepur](http://m.gepur.com/) - internet store
 * [GetStack](http://getstack.io/)
