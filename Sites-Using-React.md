@@ -28,6 +28,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Aha!](http://www.aha.io/)
 * [Algolia](https://www.algolia.com) - Hosted Search API 
 * [Amaze UI](http://amazeui.org/react/) (in Chinese)
+* [Americanas](https://www.americanas.com.br/)
 * [AMC Theatres](https://www.amctheatres.com/)
 * [Angie's List](https://www.angieslist.com)
 * [Airbnb](https://www.airbnb.com/)
@@ -538,6 +539,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Studentpark](https://studentpark.pk/) - A platform that connects tutors with students in their vicinity
 * [Studio71](https://studio71.com/us) - A digital media network.
 * [Stylisted](https://stylisted.com/)
+* [Submarino](https://www.submarino.com.br/)
 * [Suddi.IO](https://suddi.io)
 * [Superstellar](https://superstellar.com/)
 * [Swipely](https://www.swipely.com/)
