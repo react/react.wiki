@@ -8,7 +8,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Accio](https://myaccio.com)
 * [Adazzle](http://www.adazzle.com/)
 * [AddThis](http://www.addthis.com/)
-* [admin-on-rest](https://marmelab.com/admin-on-rest/) A frontend framework for building admin SPAs on top of REST services, using React and Material Design [github](https://github.com/marmelab/admin-on-rest), [demo](https://github.com/marmelab/admin-on-rest-demo)
+* [admin-on-rest](https://marmelab.com/admin-on-rest/) A frontend framework for building admin SPAs on top of REST services, using React and Material Design [github](https://github.com/marmelab/admin-on-rest), [demo](https://marmelab.com/admin-on-rest-demo/)
 * [ADN](http://adn.agency/)
 * [AdRoll](http://adroll.com) - AdRoll Prospecting UI, [component library](http://tech.adroll.com/blog/frontend/2015/11/12/rollup-react-and-npm-at-adroll.html)
 * [afnity.com](https://www.afnity.com)
