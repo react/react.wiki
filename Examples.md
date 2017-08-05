@@ -6,5 +6,6 @@ _If you add a project, please commit to keeping it up to date with the latest ve
 * **[Emoji Search](https://github.com/ahfarmer/emoji-search)** Simple React app for searching emoji 
 * **[Github Battle App](https://github.com/ReactTraining/react-fundamentals/tree/hosting)** Battle two Github users and see the most popular Github projects for any language
 * **[React Powered Hacker News Client](https://github.com/insin/react-hn)** A React & react-router-powered implementation of Hacker News using its Firebase API.
+* **[Pokedex](https://github.com/alik0211/pokedex)** The list of pokemons with live search
 * **[Progressive Web Tetris](https://github.com/skidding/flatris)** Besides a beautiful, mobile-friendly implementation of Tetris, this project is a playground for integrating and experimenting with web technologies.
 * **[Product Comparison Page](https://github.com/Rhymond/product-compare-react)** Simple Product Compare page built in React
