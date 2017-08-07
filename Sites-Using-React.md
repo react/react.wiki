@@ -644,6 +644,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [VuHaus](http://www.vuhaus.com/)
 * [Wagon](http://www.wagonhq.com/)
 * [Walmart](http://www.walmart.com/)
+* [wegobazaar](https://www.wegobazaar.com/) - Online marketplace in Iran
 * [WDTio](https://wdt.io/) - watchdog timers for monitoring cron jobs and web servers
 * [Webpass](http://www.webpass.net/)
 * [wehkamp](http://www.wehkamp.com/) - Largest online retailer in The Netherlands
