@@ -19,6 +19,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 * [ReactBH - Belo Horizonte](http://www.meetup.com/reactbh/)
 * [ReactSP - São Paulo](http://www.meetup.com/pt-BR/ReactJS-SP/)
 * [São Paulo React Native Meetup](http://www.meetup.com/Sao-Paulo-React-Native-Meetup/)
+* [React Rio - Rio de Janeiro](https://www.meetup.com/pt-BR/React-Rio-de-Janeiro/)
 
 ## Canada
 * [ReactJS Toronto, ON](http://www.meetup.com/ReactJS-Toronto/)
