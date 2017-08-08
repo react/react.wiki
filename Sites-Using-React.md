@@ -294,6 +294,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Kaidee](https://www.kaidee.com)
 * [KakaoStock](https://stock.kakao.com/m) - Kakao Stock for Mobile Web
 * [KakaoStyle](https://style.kakao.com)
+* [KanteCloud](https://kantelabs.github.io/KanteCloud)
 * [Kapwing](https://www.kapwing.com) - Online video meme maker
 * [Khan Academy](http://khanacademy.org)
 * [KISSmetrics](http://www.kissmetrics.com)
