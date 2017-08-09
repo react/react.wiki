@@ -302,6 +302,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [KK.no](http://www.kk.no) - Universal React and Redux. Norway's largest online women's magazine.
 * [Klara](http://www.klara.be) - 100% React, mostly server-rendered, some parts fully isomorphic
 * [Klarna](http://www.klarna.com)
+* [Kogan](https://www.kogan.com)
 * [Kongge 空格](http://www.kongge.com)
 * [Kordio](https://www.kordio.com)
 * [Kupibilet](https://www.kupibilet.ru/)
