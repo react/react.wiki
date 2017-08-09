@@ -218,7 +218,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [friDayPlus](https://m.shoppingplus.friday.tw) - eCommerce, hiiir, inc.
 * [Frinkiac - Simpsons' quote search engine](https://frinkiac.com/)  
 * [FSB.de](http://www.fsb.de) - Search UI
-* [FUJITSU K5 Playground](http://playground.cloud.global.fujitsu.com) - A Single Page Application and Backend For Frontends development tool for developers.
+* [FUJITSU K5 Playground](https://playground.cloud.global.fujitsu.com) - A Single Page Application and Backend For Frontends development tool for developers.
 * [GALus](http://www.galusdev.com) - We help to boost corporate growth through tech tools.
 * [GeekHub](http://geekhub.ru/)
 * [GeniusBot](http://www.geniusbot.io) - the friendly intergalactic chatbot, built in React and Redux!
