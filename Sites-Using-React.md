@@ -231,6 +231,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Grammarly](https://www.grammarly.com/)
 * [GreenMile](http://greenmile.com/en/home-en/)
 * [Grommet](https://www.grommet.io/) - UX Framework for Enterprise Apps
+* [Guaranicard](http://www.plataformacomercial.guaranicard.com.py)
 * [Guidebook](http://guidebook.com/ "Guidebook (in 2015 version of their CMS)")
 * [Guilded](http://www.guilded.gg/) - find, manage, and challenge gaming teams
 * [GumGum](http://gumgum.com/) - Applied Computer Vision (Internal and emerging projects)
