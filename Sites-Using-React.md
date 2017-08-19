@@ -833,4 +833,4 @@ Building scalable global apps using React including using it ourselves for our o
 
 * [Pooya](http://tutiran.com) - Learning site
 * [Thao Am](http://thaoam.com) - Thao Am
-* [Copart](https://www.copart.com) -  Copart is a global leader in online vehicle auctions
+* [Copart](https://www.copart.com) -  Global leader in online vehicle auctions
