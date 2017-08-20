@@ -271,6 +271,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Imgur](http://imgur.com/)
 * [InfiPLANNER PtP](https://infiplanner.infinetwireless.com) - Cloud-based point-to-point link planning service
 * [Inflectra](https://www.inflectra.com)
+* [Initab](https://chrome.google.com/webstore/detail/initab/igmbdimmfbpdplpahpapkploofmgaipl) - Chrome 'new tab' extension for software developers
 * [Inkmonk](https://inkmonk.com)
 * [Instacarma](http://www.instacarma.com/)
 * [Instacart](https://www.instacart.com/)
