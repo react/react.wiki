@@ -84,6 +84,10 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 ## Nigeria
 * [Lagos ReactJS Meetup](http://www.meetup.com/Lagos-ReactJS-Meetup/)
 
+## Norway
+* [ReactJS Norway](http://reactjsnorway.com/)
+* [ReactJS Oslo](https://www.meetup.com/ReactJS-Oslo-Meetup/)
+
 ## Peru
 * [ReactJS Lima](http://www.meetup.com/ReactJS-Peru/)
 
