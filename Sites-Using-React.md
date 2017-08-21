@@ -306,6 +306,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Klara](http://www.klara.be) - 100% React, mostly server-rendered, some parts fully isomorphic
 * [Klarna](http://www.klarna.com)
 * [Kogan](https://www.kogan.com)
+* [Kolay](https://www.kolay.fr/)
 * [Kongge 空格](http://www.kongge.com)
 * [Kordio](https://www.kordio.com)
 * [Kupibilet](https://www.kupibilet.ru/)
