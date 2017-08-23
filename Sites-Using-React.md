@@ -120,6 +120,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [CockroachDB](http://www.cockroachlabs.com/) - Horizontally scalable and ACID compliant database
 * [Codecademy](http://www.codecademy.com/)
 * [codecheck](https://app.code-check.io/)
+* [Coinbine](https://coinbine.com) - Realtime cryptocurrency dashboard and chat
 * [Colorado Flat Fee Real Estate](http://coloradoflatfeerealty.com/) Denver Colorado
 * [Commission Junction](http://www.cj.com/)
 * [Commonlounge](https://www.commonlounge.com)
