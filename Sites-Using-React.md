@@ -103,6 +103,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [charity: water](https://www.charitywater.org/)
 * [Cheeper.io](https://cheeper.io) - Compare Thousands of Consumer Electronic deals at Once 
 * [Chegg](http://www.chegg.com/)
+* [Chen Min's Personal Website](https://iceberglet.github.io/)
 * [China Telecom Cloud](http://www.ctyun.cn/buy/cloud)
 * [Chloi Inc](http://chloi.io/)
 * [Chotot Xe](https://xe.chotot.com) - Vehicle marketplace
