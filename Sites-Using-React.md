@@ -90,6 +90,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Campaign Monitor](http://www.campaignmonitor.com/) Journey Builder feature
 * [Canopy](https://www.canopytax.com/)
 * [Canvas.be](http://www.canvas.be/) - EPG (see tv-gids), several widgets
+* [Cape Grace Hotel](https://www.capegrace.com) - Luxury 5 Star Hotel in Cape Town
 * [Capital One/LevelMoney](https://www.levelmoney.com)
 * [Carbook](https://carbook.ua/garages) - The guide in the world of car services and repairs
 * [Carmatec](https://www.carmatec.com)
