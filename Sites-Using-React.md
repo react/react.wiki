@@ -328,6 +328,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Locolla](http://www.locolla.com/)
 * [Lokalleads](http://www.lokalleads.com/)
 * [LottoYear](https://lottoyear.com/) – Service for playing the best world lottery online (react+redux)
+* [Love Triedi](http://lovetrivedi.com/) - Personal website (react+redux+react-router+canvas)
 * [Luxemburger Wort](http://www.wort.lu/)
 * [Lyft](https://www.lyft.com/)
 * [MadMobile](http://madmobile.com/)
