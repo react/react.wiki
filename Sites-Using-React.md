@@ -652,6 +652,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Visual Studio Team Services / Microsoft Team Foundation Server](https://www.visualstudio.com/en-us/products/visual-studio-team-services-vs.aspx) - Parts of the products UI is in React. ( Pull Request View, Builds View )
 * [VisualSnip](https://visualsnip.com) - VSCode Snippet Editor
 * [Viva Vlaanderen](https://vivavlaanderen.radio2.be) - Almost 100% isomorphic with Fluxible, launched early 2015
+* [Vevo](https://www.vevo.com/)
 * [VuHaus](http://www.vuhaus.com/)
 * [Wagon](http://www.wagonhq.com/)
 * [Walmart](http://www.walmart.com/)
