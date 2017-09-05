@@ -322,7 +322,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [LegalTrek](https://legaltrek.com)
 * [Lelivrescolaire](http://www.lelivrescolaire.fr/) - Digital scholar books for french students
 * [Lemonade](https://lemonade.com)
-* [Lernito](http://lernito.com) - Learning Platform For K12 Education
+* [Lernito](http://app.lernito.com) - Learning Platform For K12 Education
 * [LikeYOYO](https://likeyoyo.com)
 * [Lithium Technologies](http://www.lithium.com/)
 * [LockedOn](http://www.lockedon.com/)
