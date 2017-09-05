@@ -402,6 +402,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [NSCC Manager](https://www.nsccmanager.com) - Manage USNSCC Units
 * [NumberPicture](http://numberpicture.com)
 * [NxtShare](https://nxtshare.co.in)
+* [Lernito] (http://lernito.com) - Learning Platform For K12 Education
 * [OkCupid](http://www.okcupid.com/) - Online dating platform
 * [OLDBOY](https://oldboycd.com/) - OLDBOY Creative Development website
 * [One JiuJitsu and Fitness](http://www.onebjjfitness.com/) - Brazillian Jiu Jitsu Gym in Irvine, CA.
