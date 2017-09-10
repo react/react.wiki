@@ -309,6 +309,9 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[ExtReact List](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/components/lists)** for grouping, indexing, paging, multiple swipe actions using an accordion or stepper design. 
   * **[ExtReact Tabs](http://examples.sencha.com/ExtReact/6.5.0/kitchensink/#/components/tabs)** for flipping between multiple views - can be closeable and disabled.
 
+## Internationalization / Localization
+* **[react-localize-redux](https://github.com/ryandrewjohnson/react-localize-redux)** - Localization library for React/Redux.
+
 ## Miscellaneous
   * **[react-inspector](https://github.com/xyc/react-inspector):** Use DevTools-like object inspectors inside your React app.
   * **[react-kefir](https://github.com/rvikmanis/react-kefir):** A library for connecting [Kefir](http://rpominov.github.io/kefir/) streams and observable properties to React components.
