@@ -850,3 +850,4 @@ Building scalable global apps using React including using it ourselves for our o
 * [Thao Am](http://thaoam.com) - Thao Am
 * [Copart](https://www.copart.com) -  Global leader in online vehicle auctions
 * [kishoreyarram](https://kishoreyarram.github.io/my-portfolio/) - Simple UI Portfolio
+* [Vijay Kolar](https://vijaykolar.github.io/my-portfolio/) -  UI Portfolio
