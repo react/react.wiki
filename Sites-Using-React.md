@@ -610,6 +610,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Tonic](https://tonicdev.com)
 * [Top of the Rock - Buy Tickets](https://www.topoftherocknyc.com/buy-tickets/)
 * [Top of the Rock](https://www.topoftherocknyc.com/)
+* [Toronto Star](https://www.thestar.com) - The Toronto Star, Toronto's largest newspaper
 * [TourConnect](https://www.tourconnect.com/) — Travel Trade Network & Marketplace
 * [Tourplus](https://www.tourplus.my/en/)
 * [Tracktl](https://app.tracktl.com/) - Social Jukebox made in Paris
@@ -830,7 +831,6 @@ Building scalable global apps using React including using it ourselves for our o
 * [Synapse Studios](https://www.synapsestudios.com/) - Custom web applications designed, developed and tested in Phoenix, Arizona.
 * [TCIT](https://www.tcit.cl) - Software development
 * [The Beaverhead](http://www.thebeaverhead.com/) - Web SPA and Hybrid Mobile Apps software house, London.
-* [Toronto Star](https://www.thestar.com) - The Toronto Star, Toronto's largest newspaper
 * [Tourplus](https://www.tourplus.my/) - A online platform for travelers to discover and plan their trip. 
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
 * [ustwo](https://www.ustwo.com/) - A digital product studio (NYC, London, Malmo, Sydney)
