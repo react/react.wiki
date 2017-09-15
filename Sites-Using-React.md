@@ -790,6 +790,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [iSeatz](http://iseatz.com) - Building booking engines for Fortune 100 companies.
 * [JetThoughts](http://www.jetthoughts.com) - Ruby on Rails Consultancy, building their App frontend with React and react-rails.
 * [JoliCode](http://jolicode.com/) - Web and mobile agency based in Paris
+* [Label A](https://labela.nl/) - Label A develops functional and sexy apps and sites. Dummy-proof and high-tech, with a focus on mobile and cloud technologies. We have offices in Rotterdam and Amsterdam.
 * [Lawn Chair](http://lawnchair.io) - Design and software development studio based in New Orleans
 * [Lemanse Oy](http://lemanse.fi) - Quality React trainings, courses and coaching in Finland.
 * [Leonidas Oy](https://leonidasoy.fi/) - The fast software company.
