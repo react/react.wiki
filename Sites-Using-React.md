@@ -384,6 +384,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [mPATH](http://mpath.com)
 * [MsgSafe.io](https://www.msgsafe.io) - Privacy enhanced e-communication provider
 * [mtr.guru](http://mtr.guru) - Distributed mtr
+* [MuleSoft Anypoint Platform](https://anypoint.mulesoft.com)
 * [Musixmatch](https://www.musixmatch.com)
 * [Namely](https://www.namely.com/) - HR for Humans. Payroll, Benefits, and Talent Management Your Employees Will Love.
 * [National Hockey League - NHL](http://www.nhl.com/stats)
