@@ -137,6 +137,7 @@ Do you have a local React.js meetup? Add it here! (keep the list alphabetical th
 * [React DC - Washington, DC](http://www.meetup.com/React-DC/)
 * [React Indy - Indianapolis­, IN](http://www.meetup.com/React-indy-Indianapolis-ReactJS-Meetup/)
 * [React Los Angeles Meetup, CA](http://www.meetup.com/ReactLA/)
+* [React Miami - Miami, FL](https://www.meetup.com/React-Miami/)
 * [React Native Los Angeles, CA](http://www.meetup.com/React-Native-Los-Angeles/)
 * [React Native NYC](http://www.meetup.com/React-Native-NYC/)
 * [React Native San Francisco](http://www.meetup.com/React-Native-San-Francisco/)
