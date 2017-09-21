@@ -534,6 +534,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [SireusRR](http://www.sireus.se) - Gunnar Siréus' private home page
 * [Skill](https://skill.gg/)
 * [Skyscanner](https://www.skyscanner.net/)
+* [Slashpanda](https://slashpanda.com/)
 * [SmallHorse](https://smallhorse.ru/) - Распродажи и аукционы от 1 рубля
 * [Smartprogress](https://smartprogress.do/)
 * [SmugMug](http://www.smugmug.com/)
