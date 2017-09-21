@@ -859,3 +859,4 @@ Building scalable global apps using React including using it ourselves for our o
 * [Copart](https://www.copart.com) -  Global leader in online vehicle auctions
 * [kishoreyarram](https://kishoreyarram.github.io/my-portfolio/) - Simple UI Portfolio
 * [Vijay Kolar](https://vijaykolar.github.io/) -  UI Portfolio
+* [Galatia](http://galatia.reactjs.world) - A real world demonstration of flight search system using React + Redux + Express
