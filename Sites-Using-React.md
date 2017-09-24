@@ -301,6 +301,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Jay Sekulow Live](https://jaysekulowlive.org) - Media and showcase site for Jay Sekulow
 * [Jeep.com](http://www.jeep.com/)
 * [Jekyll Admin](https://github.com/jekyll/jekyll-admin) Graphical User Interface for Jekyll
+* [Jideon](http://jideon.com)
 * [JouwWeb](http://www.jouwweb.nl)
 * [jQWidgets React](http://www.jqwidgets.com/react/)
 * [Jusbrasil](https://www.jusbrasil.com.br)
