@@ -533,6 +533,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [SidelineSwap](https://sidelineswap.com) - Buy and sell sports equipment
 * [Sift Science](https://siftscience.com/)
 * [Simpux](https://simpux.com/) - &#9733; Solutions to Internet & Mobile Projects via User Experience &#9733;
+* [Sinc](https://sinc.business/) - Staff management for small business
 * [SireusRR](http://www.sireus.se) - Gunnar Siréus' private home page
 * [Skill](https://skill.gg/)
 * [Skyscanner](https://www.skyscanner.net/)
