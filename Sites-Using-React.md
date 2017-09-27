@@ -1,5 +1,5 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
-* [adnorml](https://adnorml.com) - A digital agency that loves REACT.
+* [Adnorml](https://adnorml.com) - A digital agency that loves REACT.
 * [typitap](https://typitap.com) - Online type racing game
 * [192.168.0.1](http://19216801ip.com) - Guides about login router
 * [1stdibs](https://www.1stdibs.com/) - Online marketplace for antique furniture, jewelry, fashion, and fine art
