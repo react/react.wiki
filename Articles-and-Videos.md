@@ -19,5 +19,5 @@
 **Free Courses**
   - [React Training's React Fundamentals](https://reacttraining.com/online/react-fundamentals)
   - [LearnCode.academy's React JS Tutorial](https://www.youtube.com/watch?v=MhkGQAoc7bc)
-  - [Interactive React Screencasts on Scrimba](https://scrimba.com/topic-react)
+  - [Interactive React Screencasts on Scrimba](https://scrimba.com/topic-react)[Page not found]
  
