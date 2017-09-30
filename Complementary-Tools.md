@@ -195,7 +195,7 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[react-unit](https://github.com/pzavolinsky/react-unit):** a lightweight unit test library for ReactJS with very few (js-only) dependencies.
 
 ## UI Components
-    * **[Amaze UI React](https://github.com/amazeui/amazeui-react) (in Chinese):** [Amaze UI](https://github.com/allmobilize/amazeui) components built with React.
+  * **[Amaze UI React](https://github.com/amazeui/amazeui-react) (in Chinese):** [Amaze UI](https://github.com/allmobilize/amazeui) components built with React.
   * **[Ant Design of React](http://github.com/ant-design/ant-design)** An enterprise-class UI design language and React-based implementation.
   * **[Belle](https://github.com/nikgraf/belle/):** Configurable React Components with great UX
   * **[Elemental UI](http://elemental-ui.com):** A UI toolkit for React websites and apps, themeable and composed of individually packaged components
@@ -210,7 +210,7 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[React-TimeAgo](https://www.npmjs.org/package/react-timeago)** A minimal live updating Time Ago component that smartly converts any time to a 'ago' or 'from now' format and keeps it updated.
 
 
-* **[ReactToolbox](http://react-toolbox.com)** React Toolbox is a set of React components that implements Google Material Design specification. It's built on top of some the trendiest proposals like CSS Modules (written in SASS), Webpack and ES6. The library harmoniously integrates with your Webpack workflow and it's easily customizable and very flexible.
+  * **[ReactToolbox](http://react-toolbox.com)** React Toolbox is a set of React components that implements Google Material Design specification. It's built on top of some the trendiest proposals like CSS Modules (written in SASS), Webpack and ES6. The library harmoniously integrates with your Webpack workflow and it's easily customizable and very flexible.
   * **[Selectivity](https://arendjr.github.io/selectivity/):** Modular and light-weight selection library.
   * **[Semantic-ui](http://react.semantic-ui.com/)**: The official Semantic-UI-React integration, Advanced components and declarative UI.
   * **[Topcoat UI Components](https://github.com/kjda/react-topui):** Topcoat UI Components built with react.
@@ -280,7 +280,7 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
   * **[react-treeview](https://github.com/chenglou/react-treeview):** Easy, light, flexible tree view.
   * **[react-twitter-typeahead](https://github.com/erikschlegel/React-Twitter-Typeahead):** React auto-suggestion component
   * **[react-uwp](https://www.react-uwp.com)** A set of React Components that Implement Microsoft's UWP Design & Fluent Design..
-* **[react-validate-framework](https://github.com/MinJieLiu/react-validate-framework)**: A lightweight and extensible React validation component.
+  * **[react-validate-framework](https://github.com/MinJieLiu/react-validate-framework)**: A lightweight and extensible React validation component.
   * **[reactstrap](https://reactstrap.github.io/):** Simple Bootstrap 4 components built with [tether](http://tether.io/)
   * **[recharts](https://github.com/recharts/recharts)**: A composable charting library built on React components. 
   * **[storybook-addon-material-ui](https://github.com/sm-react/storybook-addon-material-ui)** A storybook addon for material-ui
