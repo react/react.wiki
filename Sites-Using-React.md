@@ -247,6 +247,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Grommet](https://www.grommet.io/) - UX Framework for Enterprise Apps
 * [Guaranicard](http://www.plataformacomercial.guaranicard.com.py)
 * [Guidebook](http://guidebook.com/ "Guidebook (in 2015 version of their CMS)")
+* [Guild Wars 2 Armory](https://gw2armory.com)
 * [Guilded](http://www.guilded.gg/) - find, manage, and challenge gaming teams
 * [GumGum](http://gumgum.com/) - Applied Computer Vision (Internal and emerging projects)
 * [Gusto](https://gusto.com/)
