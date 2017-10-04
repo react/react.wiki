@@ -29,6 +29,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [American Express](https://www.americanexpress.com/platinum)
 * [Americanas](https://www.americanas.com.br/)
 * [Andy Tran](http://codepen.andytran.me) - CodePen Profile powered by React
+* [angeloocana.com](https://angeloocana.com) [(source)](https://github.com/angeloocana/angeloocana)
 * [Angie's List](https://www.angieslist.com)
 * [Ant Design](http://ant.design/)
 * [AnyList](https://www.anylistapp.com/)
@@ -611,6 +612,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [The World If](http://worldif.economist.com)
 * [The Zebra](https://www.thezebra.com)
 * [Themehouse](https://www.themehouse.com) - Digital agency
+* [Tic Tac Toe AI](https://tic-tac-toe-ai.surge.sh) [(source)](https://github.com/angeloocana/tic-tac-toe-ai)
 * [Ticketbud](https://www.ticketbud.com)
 * [Tilt](https://www.tilt.com)
 * [Timber](https://www.timber.io)
