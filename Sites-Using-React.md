@@ -844,6 +844,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [Studio None](http://studionone.com.au) - A team of curious thinkers and meticulous doers with a focus on the experience at every step of the process.
 * [superhuit](http://superhuit.ch/#!blog) - Passionate Digital Branding Agency who loves working with React & ES6 in Lausanne, Switzerland.
 * [Synapse Studios](https://www.synapsestudios.com/) - Custom web applications designed, developed and tested in Phoenix, Arizona.
+* [Talio](https://www.talio.io) - Custom tailored, on-site engineering bootcamps with an emphasis on React and React Native
 * [TCIT](https://www.tcit.cl) - Software development
 * [The Beaverhead](http://www.thebeaverhead.com/) - Web SPA and Hybrid Mobile Apps software house, London.
 * [Tourplus](https://www.tourplus.my/) - A online platform for travelers to discover and plan their trip. 
