@@ -235,7 +235,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [FSB.de](http://www.fsb.de) - Search UI
 * [FUJITSU K5 Playground](https://playground.cloud.global.fujitsu.com) - A Single Page Application and Backend For Frontends development tool for developers.
 * [GALus](http://www.galusdev.com) - We help to boost corporate growth through tech tools.
-* [Galvanize](https://galvanize.com/) - We are a web dev and data science education company. We also have members and and coworking spaces :)
+* [Galvanize](http://galvanize.com/) - We are a web dev and data science education company. We also have members and and coworking spaces :)
 * [Garfo](https://marcosvcloures.github.io/garfo) - Online Graph Algorithm Visualizer.
 * [GeekHub](http://geekhub.ru/)
 * [GeniusBot](http://www.geniusbot.io) - the friendly intergalactic chatbot, built in React and Redux!
