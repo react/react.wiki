@@ -873,3 +873,4 @@ Building scalable global apps using React including using it ourselves for our o
 * [kishoreyarram](https://kishoreyarram.github.io/my-portfolio/) - Simple UI Portfolio
 * [Vijay Kolar](https://vijaykolar.github.io/) -  UI Portfolio
 * [Galatia](http://galatia.reactjs.world) - A real world demonstration of flight search system using React + Redux + Express
+* [DigiMantra](http://digimantralabs.com) - We build sites using React
