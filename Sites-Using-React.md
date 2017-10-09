@@ -129,7 +129,8 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [CockroachDB](http://www.cockroachlabs.com/) - Horizontally scalable and ACID compliant database
 * [Codecademy](http://www.codecademy.com/)
 * [codecheck](https://app.code-check.io/)
-* [Coinbine](https://coinbine.com) - Realtime cryptocurrency dashboard and chat
+* [Coinbine](https://coinbine.com) - Realtime cryptocurrency da
+shboard and chat
 * [Colorado Flat Fee Real Estate](http://coloradoflatfeerealty.com/) Denver Colorado
 * [Commission Junction](http://www.cj.com/)
 * [Commonlounge](https://www.commonlounge.com)
@@ -472,6 +473,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Postman](https://www.getpostman.com/)
 * [PowerReviews](http://www.powerreviews.com/)
 * [Practo HealthFeed](https://www.practo.com/healthfeed)
+* [Prefer](https://prefer.com)
 * [Prism Skylabs](https://prism.com/)
 * [Procore](https://procore.com/)
 * [ProductBoard](http://www.productboard.com/)
