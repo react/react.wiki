@@ -473,7 +473,7 @@ shboard and chat
 * [Postman](https://www.getpostman.com/)
 * [PowerReviews](http://www.powerreviews.com/)
 * [Practo HealthFeed](https://www.practo.com/healthfeed)
-* [Prefer](https://prefer.com)
+* [Prefer](https://prefer.com) - Prefer connects people and service professionals through trusted referrals.
 * [Prism Skylabs](https://prism.com/)
 * [Procore](https://procore.com/)
 * [ProductBoard](http://www.productboard.com/)
