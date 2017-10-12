@@ -492,6 +492,7 @@ shboard and chat
 * [QuizUp](https://quizup.com/en)
 * [Rackspace Cloud Control Panel](https://mycloud.rackspace.com/)
 * [Radio 1 (Belgium)](https://www.radio1.be) - 100% React, mostly server-rendered, some parts fully isomorphic
+* [Radio-Canada (CBC/Société Radio-Canada)] (http://ici.radio-canada.ca)
 * [Rakuten Taiwan](http://www.rakuten.com.tw/)
 * [Rally Software](http://www.rallydev.com/)
 * [Ralph Lauren](http://m.ralphlauren.com/)
