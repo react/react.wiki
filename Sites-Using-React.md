@@ -715,6 +715,7 @@ shboard and chat
 * [YPlan](https://www.yplanapp.com/)
 * [YPY一拍一](https://ypy.douban.com/)
 * [Zapier](https://zapier.com) - Easy automation for busy people.
+* [Zevent.cbrplx](https://zevent.cbrplx.io/)
 * [Zendesk](http://www.zendesk.com/)
 * [Zignal](http://zignal.co/) - Community generated mobile network coverage maps.
 * [Ziyue](http://ziyue.io/) - 子阅
