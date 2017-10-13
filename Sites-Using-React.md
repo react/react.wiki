@@ -719,6 +719,7 @@ shboard and chat
 * [Zignal](http://zignal.co/) - Community generated mobile network coverage maps.
 * [Ziyue](http://ziyue.io/) - 子阅
 * [Zugata](https://app.zugata.com/)
+* [Zuto](https://zuto.com)
 * [Zvooq](http://www.zvooq.ru)
 * [生洋網路 SAYA Network Co., Ltd.](https://www.rtb.com.tw)
 
