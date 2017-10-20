@@ -28,6 +28,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [AMC Theatres](https://www.amctheatres.com/)
 * [American Express](https://www.americanexpress.com/platinum)
 * [Americanas](https://www.americanas.com.br/)
+* [Amplitude](https://amplitude.com)
 * [Andy Tran](http://codepen.andytran.me) - CodePen Profile powered by React
 * [angeloocana.com](https://angeloocana.com) [(source)](https://github.com/angeloocana/angeloocana)
 * [Angie's List](https://www.angieslist.com)
