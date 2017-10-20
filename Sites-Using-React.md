@@ -301,7 +301,7 @@ shboard and chat
 * [Instructure](http://instructure.com)
 * [Intercom](https://www.intercom.com) - Customer Messaging Platform
 * [Intuit](http://intuit.com)
-* [Invintus](http://invintus.com/)
+* [Invintus](http://invintus.com/) – Live Webcasting Platform
 * [InvoiceWriter](http://www.invoicewriter.net/)
 * [Iodine](http://www.iodine.com/)
 * [issuu](https://issuu.com/) - digital publishing platform
