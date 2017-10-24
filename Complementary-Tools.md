@@ -13,6 +13,7 @@ If you want your project on this list, or think one of these projects should be 
   * **[React Showroom](https://github.com/OpusCapita/react-showroom-client):** React based components catalog which provides you with markdown documentation and live examples
   * **[patternplate](https://github.com/sinnerschrader/patternplate)**: A platform for pattern and component library development using React.
   * **[UiZoo.js](https://github.com/myheritage/UiZoo.js)**: Auto-generated component development environment by the JSDoc of React components.
+  * **[Neutrino React components preset](https://github.com/eliperelman/neutrino-preset-react-components/)**: Create generic React components and previewing them without the need to embed in an application. Plays nicely with other Neutrino middleware, so you can build, test, preview, and publish multiple React components from a single repository.
 
 ## JSX Integrations
 
