@@ -125,6 +125,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [ClearStory Data](http://www.clearstorydata.com)
 * [Cloudcraft](https://cloudcraft.co) - Smart cloud architecture diagrams
 * [CloudFlare](http://www.cloudflare.com/)
+* [CloudWaitress](https://www.cloudwaitress.com/)
 * [CMN.com](http://www.cmn.com/)
 * [cNow](https://preview.c9users.io/joshuagollaher/angauthjoshua/app/index.html?_c9_id=livepreview1&_c9_host=https://ide.c9.io) - Joshua Gollaher's Chat App
 * [CockroachDB](http://www.cockroachlabs.com/) - Horizontally scalable and ACID compliant database
