@@ -354,4 +354,4 @@ to help other developers find pre-built components.
   * **[ReactQuestionnaire](https://github.com/kouryuu/react-questionnaire):** Simple react components for building a questionnaire or survey.
   * **[renderjs.io](http://renderjs.io):** SEO for Reactjs. Service for making reactjs application crawlable and shareable.
   * **[K5 Showcase](https://showcase.cloud.global.fujitsu.com):** Sample applications for React.js and Flux.
-  * **[The React newsletter](http://theproblemsolver.nl/TheReactNewsletter/Subscribe)** Weekly React newsletter to keep you up to date.
+  * **[The React newsletter](http://theproblemsolver.nl/TheReactNewsletter/Subscribe):** Weekly React newsletter to keep you up to date.
