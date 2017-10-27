@@ -575,6 +575,7 @@ shboard and chat
 * [Stampsy](http://stampsy.com/)
 * [Staple](https://staple.jp) - Realtime expense management from Tokyo
 * [Stayzilla](https://www.stayzilla.com/?source="ghreact") - Explore 30000+ Homestays & Resorts in India
+* [Steemit](https://steemit.com/) - The social application web front-end to the Steem Blockchain
 * [Storehouse](https://www.storehouse.co/)
 * [Storenvy](https://www.storenvy.com/)
 * [Storylog](https://www.storylog.co/) - Social writing platform
