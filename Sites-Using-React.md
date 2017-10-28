@@ -76,6 +76,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [BlankCursor](https://blankcursor.com/)
 * [Bleacher Report](http://bleacherreport.com)
 * [Blendle](http://blendle.com)
+* [Bloc](www.bloc.io) - Development Bootcamp who teaches react
 * [Bloglovin](https://www.bloglovin.com) Bloglovin' uses react and redux for their main experience
 * [Bloom Perfumery](https://bloomperfume.co.uk/)
 * [bocrangsuthammy](http://bocrangsuthammy.com.vn/) - Upholster porcelain aesthetic
