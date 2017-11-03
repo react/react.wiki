@@ -804,6 +804,7 @@ shboard and chat
 * [dis//til](http://distil.agency) - Ecommerce agency in Sydney specialising in web and mobile app development using React.js and ReactNative.
 * [Dreams & Creations](http://www.dreamsandcreations.be) - Technical Creative Studio in Ghent, Belgium
 * [EffectiveUI](http://www.effectiveui.com) - Creating transformational digital products, experiences and insights for the Fortune 500 and ambitious innovators
+* [Elegant Seagulls](https://www.elegantseagulls.com/) -A creative agency based in Marquette, MI.
 * [ElifTech](http://www.eliftech.com) - Software development using modern technology like react.js and node.js.
 * [Formidable Labs](http://formidablelabs.com) - Building applications in React for Fortune 5 companies and startups alike. Also contributing to React OSS with [Radium](https://github.com/FormidableLabs/radium) and [Biff](https://github.com/FormidableLabs/biff)
 * [FullStack Labs] (https://fullstacklabs.co) We build web and mobile apps with React / React Native for leading startups and Fortune 500 companies. Organizer of Reacto...React.js meetup in Sacramento. 
