@@ -220,6 +220,7 @@ shboard and chat
 * [FINDoC](http://www.findoc.co.uk/) - Find doctors in London
 * [Fine Art Biblio](https://fineartbiblio.com)
 * [FINN](http://www.finn.no/)
+* [Firehose Project](http://www.thefirehoseproject.com)
 * [Fiverr](https://www.fiverr.com/)
 * [Fivhter](https://www.fivhter.com/)
 * [Fletcher](http://fletcher.mx)
