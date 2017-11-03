@@ -467,7 +467,6 @@ shboard and chat
 * [Pixum](https://www.pixum.com/)
 * [Placepark](http://placepark.co/) - a location based social platform
 * [Planday](http://www.planday.com/) - Powerful employee scheduling software
-* [Planet Argon](https://www.planetargon.com/) - Web agency specializing in React.js + Ruby on Rails
 * [Planning Center Online](http://get.planningcenteronline.com/)
 * [Platzi](https://platzi.com/)
 * [Pleio](https://www.pleio.nl/) - community software for governments
@@ -835,6 +834,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [Object Partners](https://www.objectpartners.com) - Full stack consultancy. We provide [ReactJS Training](https://objectpartners.com/training/reactjsworkshop). Sponsor of [React Chicago](http://www.meetup.com/React-Chicago) and [React Minneapolis](http://www.meetup.com/React-Minneapolis-Meetup/). Offices in Minneapolis, Omaha & Chicago.
 * [OK GROW!](https://www.okgrow.com) - Full-stack JavaScript consulting and training in Toronto, CANADA.  React, React Native, GraphQL/Apollo, Node.js, Meteor.js
 * [Osedea](https://osedea.com) - Digital agency based in Montreal (Canada) specializing in application development using React and React Native for startups to large organizations.
+* [Planet Argon](https://www.planetargon.com/) - Portland-based web development and design agency specializing in React.js + Ruby on Rails applications
 * [Pliosoft](http://www.pliosoft.com) - We build sites and admin pages using react for our customers and our own products. 
 * [Prototype Interactive](http://prototype.net/) - Prototype is an Interactive Agency based in Dubai Media City specialized in designing and developing digital solutions.
 * [Rangle.io](http://rangle.io) - We are JavaScript Experts Rewriting the Web
