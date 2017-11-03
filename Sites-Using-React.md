@@ -467,6 +467,7 @@ shboard and chat
 * [Pixum](https://www.pixum.com/)
 * [Placepark](http://placepark.co/) - a location based social platform
 * [Planday](http://www.planday.com/) - Powerful employee scheduling software
+* [Planet Argon](https://www.planetargon.com/) - Web agency specializing in React.js + Ruby on Rails
 * [Planning Center Online](http://get.planningcenteronline.com/)
 * [Platzi](https://platzi.com/)
 * [Pleio](https://www.pleio.nl/) - community software for governments
