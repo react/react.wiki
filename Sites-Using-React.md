@@ -148,6 +148,7 @@ shboard and chat
 * [Coupang Travel](http://travel.coupang.com/) - Overseas hotel real-time booking service
 * [Courser](https://michielvaneerd.github.io/courser/index.html) - Learn languages by creating courses
 * [Coursera](https://www.coursera.org/)
+* [Cowboy Trail Rides](http://cowboytrailrides.com/) - Reservation System
 * [Craftsy](http://www.craftsy.com/)
 * [Creze](https://www.creze.com/)
 * [Crisis Text Line](http://www.crisistextline.org)
@@ -273,6 +274,7 @@ shboard and chat
 * [Headout](https://www.headout.com) - Discover cool experiences and activities
 * [Helix](https://www.helix.com) - Uncover your DNA story
 * [Helpme.com.np Online Marketplace in Nepal](http://helpme.com.np)
+* [Herlinda Technology Consulting](http://h7cs.com)
 * [Hexlet](https://hexlet.io/)
 * [Hey Dot](http://heydot.co)
 * [Hey Habit](http://heyhabit.com)
