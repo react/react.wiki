@@ -132,6 +132,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [cNow](https://preview.c9users.io/joshuagollaher/angauthjoshua/app/index.html?_c9_id=livepreview1&_c9_host=https://ide.c9.io) - Joshua Gollaher's Chat App
 * [CockroachDB](http://www.cockroachlabs.com/) - Horizontally scalable and ACID compliant database
 * [Codecademy](http://www.codecademy.com/)
+* [Coderplex](https://coderplex.org/) - On a mission to improve the state of tech in India
 * [codecheck](https://app.code-check.io/)
 * [Coinbine](https://coinbine.com) - Realtime cryptocurrency da
 shboard and chat
