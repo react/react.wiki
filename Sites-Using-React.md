@@ -867,6 +867,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [Talio](https://www.talio.io) - Custom tailored, on-site engineering bootcamps with an emphasis on React and React Native
 * [TCIT](https://www.tcit.cl) - Software development
 * [The Beaverhead](http://www.thebeaverhead.com/) - Web SPA and Hybrid Mobile Apps software house, London.
+* [The Spoon](https://thespoon.co/) - Code artists from Ukraine delivering custom web applications internationally.
 * [Tourplus](https://www.tourplus.my/) - A online platform for travelers to discover and plan their trip. 
 * [Trabian](https://www.trabian.com/) - Online banking for credit unions
 * [ustwo](https://www.ustwo.com/) - A digital product studio (NYC, London, Malmo, Sydney)
