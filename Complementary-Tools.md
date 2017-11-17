@@ -316,6 +316,10 @@ An Universal ReactJS/Redux Boilerplate with Babel, Webpack 2, Webpack backend bu
 ## Internationalization / Localization
 * **[react-localize-redux](https://github.com/ryandrewjohnson/react-localize-redux)** - Localization library for React/Redux.
 
+## Static Code Analysis for React
+  * **[DeepScan](https://deepscan.io):** A static code analyzer for JavaScript, TypeScript and React. It has [more than 30 rules](https://deepscan.io/docs/rules/#react) specialized for React. Its main focus is finding runtime errors and quality issues rather than coding conventions.
+  * **[ESLint](http://eslint.org):** A pluggable JavaScript linter that natively supports JSX syntax. Be sure to download [eslint-plugin-react](https://npmjs.com/package/eslint-plugin-react) for React-specific rules.
+
 ## Miscellaneous
   * **[react-inspector](https://github.com/xyc/react-inspector):** Use DevTools-like object inspectors inside your React app.
   * **[react-kefir](https://github.com/rvikmanis/react-kefir):** A library for connecting [Kefir](http://rpominov.github.io/kefir/) streams and observable properties to React components.
