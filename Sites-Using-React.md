@@ -705,6 +705,7 @@ shboard and chat
 * [WeWork](https://www.wework.com/)
 * [WhatsApp For Web](https://web.whatsapp.com/)
 * [WhoTalk](https://whotalk.us/) - Chat based SNS system that simply allows N to 1 chatting. 
+* [WidgetBot](https://widgetbot.io/) - HTML Widgets for extending your Discord Server to your Website.
 * [WikiMentions](https://wikimentions.com/)
 * [William Hill Australia](https://williamhill.com.au)
 * [Wired](http://www.wired.com)
