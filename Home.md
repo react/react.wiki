@@ -1,3 +1,2 @@
-[[react-logo-1000-transparent.png|align=center]]
-
-<!-- test -->
+This wiki's content has been moved to the new ReactJS.org website: 
+https://reactjs.org/
