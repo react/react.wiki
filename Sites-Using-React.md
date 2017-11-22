@@ -698,6 +698,7 @@ shboard and chat
 * [VuHaus](http://www.vuhaus.com/)
 * [Wagon](http://www.wagonhq.com/)
 * [Walmart](http://www.walmart.com/)
+* [Wayfair](https://www.wayfair.com/)
 * [wegobazaar](https://www.wegobazaar.com/) - Online marketplace in Iran
 * [WDTio](https://wdt.io/) - watchdog timers for monitoring cron jobs and web servers
 * [Webpass](http://www.webpass.net/)
