@@ -651,7 +651,7 @@ shboard and chat
 * [Traitify Developer Portal](http://developer.traitify.com/)
 * [Traveloka](https://www.traveloka.com) - No. 1 Online Travel Agent in SEA
 * [TRED](https://www.tred.com)
-* [TREEBO](https://www.treebo.com) - India's top budget hotel chain
+* [Treebo](https://www.treebo.com) - India's top budget hotel chain
 * [Treehouse](https://teamtreehouse.com)
 * [Trucking](https://agency.trucking.kr)
 * [Truffls](https://truffls.com)
