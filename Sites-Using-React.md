@@ -1,4 +1,7 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
+
+* [Nulis](https://nulis.io) - A tree text editor for writers
+* [Helix](https://helix.startuplab.io) - A habit tracking app that will help you develop and maintain a superior lifestyle
 * [Adnorml](https://adnorml.com) - A digital agency that loves REACT.
 * [typitap](https://typitap.com) - Online type racing game
 * [192.168.0.1](http://19216801ip.com) - Guides about login router
