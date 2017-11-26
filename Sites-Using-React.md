@@ -792,6 +792,7 @@ shboard and chat
 * [Megalytic](https://megalytic.com) - Report Building / Visualization Tool for Digital Marketers and Agencies
 
 ## Agencies/Consultancies using React
+* [StartupLab](https://startuplab.io) - We combine stunning design and advanced technology to help entrepreneurs and small businesses to create and grow online projects. 
 * [27AE60](http://www.27ae60.com/) — We help startups Design, Build & Ship their applications.
 * [500Tech](http://500tech.com) - Israel's leading React & Angular consultancy
 * [650Apps](http://650apps.com) - Silicon Valley based product design software development firm. Clients range from Global Fortune 100 Companies to award-winning startups
