@@ -900,3 +900,4 @@ Building scalable global apps using React including using it ourselves for our o
 * [Galatia](http://galatia.reactjs.world) - A real world demonstration of flight search system using React + Redux + Express
 * [DigiMantra](http://digimantralabs.com) - We build sites using React
 * [Lifees](http://www.lifees.com)- We will change sites to using React
+* [Tipe](https://tipe.io/)- Next Generation API-first CMS. Create your content with powerful editing tools and access it from anywhere with a GraphQL or REST API. Stop letting your CMS decide how you build your apps.
