@@ -33,6 +33,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [American Express](https://www.americanexpress.com/platinum)
 * [Americanas](https://www.americanas.com.br/)
 * [Amplitude](https://amplitude.com)
+* [Anas Profile](https://anastue.com) - Anas's profile - Powered by React
 * [Andy Tran](http://codepen.andytran.me) - CodePen Profile powered by React
 * [angeloocana.com](https://angeloocana.com) [(source)](https://github.com/angeloocana/angeloocana)
 * [Angie's List](https://www.angieslist.com)
