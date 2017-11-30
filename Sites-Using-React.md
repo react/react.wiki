@@ -1,8 +1,5 @@
 If you use React, don't be shy – [edit this page!](https://github.com/facebook/react/wiki/Sites-Using-React/_edit)
 
-* [Nulis](https://nulis.io) - A tree text editor for writers
-* [Helix](https://helix.startuplab.io) - A habit tracking app that will help you develop and maintain a superior lifestyle
-* [Adnorml](https://adnorml.com) - A digital agency that loves REACT.
 * [typitap](https://typitap.com) - Online type racing game
 * [192.168.0.1](http://19216801ip.com) - Guides about login router
 * [1stdibs](https://www.1stdibs.com/) - Online marketplace for antique furniture, jewelry, fashion, and fine art
@@ -13,6 +10,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Accio](https://myaccio.com)
 * [Adazzle](http://www.adazzle.com/)
 * [AddThis](http://www.addthis.com/)
+* [Adnorml](https://adnorml.com) - A digital agency that loves REACT.
 * [admin-on-rest](https://marmelab.com/admin-on-rest/) A frontend framework for building admin SPAs on top of REST services, using React and Material Design [github](https://github.com/marmelab/admin-on-rest), [demo](https://marmelab.com/admin-on-rest-demo/)
 * [ADN](http://adn.agency/)
 * [AdRoll](http://adroll.com) - AdRoll Prospecting UI, [component library](http://tech.adroll.com/blog/frontend/2015/11/12/rollup-react-and-npm-at-adroll.html)
@@ -213,6 +211,7 @@ shboard and chat
 * [EveryDollar](http://everydollar.com/)
 * [Exotel](http://exotel.in/) - Exotel real time monitoring system.
 * [Expedia](http://www.expedia.com/pictures/) - Expedia Viewfinder Application
+* [Exply](https://www.exply.io) - Self-service BI and analytics solution for JIRA, Tempo, etc.
 * [EyeEm](https://www.eyeem.com/)
 * [Fabric](http://fabric.qa/) - QA for Creative Industries
 * [Facebook](https://facebook.com/)
@@ -436,6 +435,7 @@ shboard and chat
 * [NOWTV - Help](https://help.nowtv.com)
 * [NPM Click](http://www.npm.click/)
 * [NSCC Manager](https://www.nsccmanager.com) - Manage USNSCC Units
+* [Nulis](https://nulis.io) - A tree text editor for writers
 * [NumberPicture](http://numberpicture.com)
 * [NxtShare](https://nxtshare.co.in)
 * [OkCupid](http://www.okcupid.com/) - Online dating platform
