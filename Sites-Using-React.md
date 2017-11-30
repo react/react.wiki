@@ -432,7 +432,7 @@ shboard and chat
 * [Normativka](https://normativka.by/)
 * [Notica](https://notica.us/) - Send browser notifications from your terminal
 * [Noxcare](https://noxcare.codemaster.by/)
-* [NOWTV](nowtv.com) - Watch the latest movies, tv shows, live sports and kids entertainment live and on demand.
+* [NOWTV](https://nowtv.com) - Watch the latest movies, tv shows, live sports and kids entertainment live and on demand.
 * [NOWTV - Help](https://help.nowtv.com)
 * [NPM Click](http://www.npm.click/)
 * [NSCC Manager](https://www.nsccmanager.com) - Manage USNSCC Units
