@@ -411,7 +411,7 @@ shboard and chat
 * [MuleSoft Anypoint Platform](https://anypoint.mulesoft.com)
 * [Musixmatch](https://www.musixmatch.com)
 * [Namely](https://www.namely.com/) - HR for Humans. Payroll, Benefits, and Talent Management Your Employees Will Love.
-* [Naruth Kongurai] - Website of Naruth Kongurai, a web developer (Front-End), a mobile developer, and a technology writer
+* [Naruth Kongurai](http://www.naruthkongurai.com/) - Website of Naruth Kongurai, a web developer (Front-End), a mobile developer, and a technology writer
 * [National Hockey League - NHL](http://www.nhl.com/stats)
 * [NativeAmerica.Travel](https://nativeamerica.travel)
 * [Naukri.com](https://www.naukri.com) - Naukri.com is an Indian job portal operating in India founded in March 1997
