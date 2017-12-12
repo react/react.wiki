@@ -245,6 +245,7 @@ shboard and chat
 * [Frinkiac - Simpsons' quote search engine](https://frinkiac.com/)  
 * [FSB.de](http://www.fsb.de) - Search UI
 * [FUJITSU K5 Playground](https://playground.cloud.global.fujitsu.com) - A Single Page Application and Backend For Frontends development tool for developers.
+* [Fusemachines](https://www.fusemachines.com) - Making Artificial Intelligence accessible to everyone through education, software & services
 * [GALus](http://www.galusdev.com) - We help to boost corporate growth through tech tools.
 * [Galvanize](http://galvanize.com/) - We are a web dev and data science education company. We also have members and and coworking spaces :)
 * [Garfo](https://marcosvcloures.github.io/garfo) - Online Graph Algorithm Visualizer.
