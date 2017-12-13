@@ -517,7 +517,7 @@ shboard and chat
 * [Ralph Lauren](http://m.ralphlauren.com/)
 * [Ramtrucks.com](http://www.ramtrucks.com/)
 * [Rapid7](http://www.rapid7.com/)
-* [Rapido] (http://www.rapido.bike/) Rapido - India's Bike Taxi App | Book a bike taxi in India
+* [Rapido](http://www.rapido.bike/) Rapido - India's Bike Taxi App | Book a bike taxi in India
 * [RDT54](http://rdt54.ch/)
 * [React Components](http://devarchy.com/react-components) - Catalog of React components / libraries.
 * [React Speed Coding](https://reactspeed.com) - 30+ custom components, 3 single page apps, and 15 ebook chapters.
