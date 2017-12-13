@@ -22,6 +22,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Airbnb](https://www.airbnb.com/)
 * [AirCTO](https://www.aircto.com/)
 * [AirHelp](https://www.airhelp.com/)
+* [Air New Zealand](https://www.airnewzealand.co.nz/)
 * [Algolia](https://www.algolia.com) - Hosted Search API 
 * [Alipay](http://www.alipay.com/)
 * [Amaze UI](http://amazeui.org/react/) (in Chinese)
