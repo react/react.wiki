@@ -664,6 +664,7 @@ shboard and chat
 * [TRED](https://www.tred.com)
 * [Treebo](https://www.treebo.com) - India's top budget hotel chain
 * [Treehouse](https://teamtreehouse.com)
+* [Troops](https://troops.ai) - Troops brings Salesforce and Customer Intelligence To Slack.
 * [Trucking](https://agency.trucking.kr)
 * [Truffls](https://truffls.com)
 * [Trulia](http://www.trulia.com/)
