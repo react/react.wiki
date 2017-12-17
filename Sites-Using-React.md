@@ -59,6 +59,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Ayasan](https://www.ayasan-app.com/)
 * [Backpack](https://backpackbang.com/)
 * [BailFacile](https://www.bailfacile.fr/) - Services for landlords
+* [Bandwidth-Hero](https://bandwidth-hero.com/) - Data compression browser extension
 * [Bare Minimum](https://bareminimum.co/) - College tools to make student life easier
 * [BBC](http://www.bbc.co.uk/)
 * [BECK Friends](https://www.beckfriends.com/) - Send Anything Anywhere, Earn as you travel!
