@@ -162,7 +162,6 @@ shboard and chat
 * [CSS Filters](http://www.cssfilters.co/)
 * [CustomInk](http://www.customink.com/)
 * [Daapr](https://daapr.com/) - Pinterest for published content
-* [Dailymatons.com](http://www.dailymatons.com/)
 * [Dailymotion](http://www.dailymotion.com/)
 * [Daniel-Volquardsen](https://daniel-volquardsen.de)
 * [Dapulse](http://www.dapulse.com/)
@@ -867,7 +866,6 @@ Building scalable global apps using React including using it ourselves for our o
 * [Prototype Interactive](http://prototype.net/) - Prototype is an Interactive Agency based in Dubai Media City specialized in designing and developing digital solutions.
 * [Rangle.io](http://rangle.io) - We are JavaScript Experts Rewriting the Web
 * [Railslove](http://railslove.com) - We love building web applications!
-* [Razorfish Germany](https://www.razorfish.de/en) - Razorfish is the world leader in helping global brands drive business transformation and a pioneer of marketing in the digital age.
 * [Red Badger](http://red-badger.com) - Currently building three m-m websites for clients using React, including the worlds largest online grocery store.
 * [Redradix](http://redradix.com) - We help you have a better business through the use of technology. React/Flux/Redflow/Node/Clojure/ClojureScript/Rails.
 * [Revelry Labs](http://revelry.co/) - Building web applications in React for clients ranging from startups to large publicly traded companies 
