@@ -289,6 +289,7 @@ shboard and chat
 * [Holiday Extras](http://www.holidayextras.co.uk) - Market leader for travel extras - with airport hotels, airport parking, airport lounges
 * [HomeASAP.com](https://homeasap.com/search) - Slick Home-Search
 * [Hoodoko](http://hoodoko.com/)
+* [Hornbach](https://www.hornbach.de/)
 * [HotelQuickly](http://hotelquickly.com/) - Make last-minute booking simple and stress-free
 * [Housing.com](https://housing.com)
 * [Html2CoffeeReact](http://html2coffee-react.domachine.de)
