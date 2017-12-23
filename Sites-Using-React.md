@@ -176,6 +176,7 @@ shboard and chat
 * [DelfooFresh](https://fresh.delfoo.com/) - eCommerce Store for Fresh Products
 * [Deviantart](http://deviantart.com/)
 * [Dfyoo - 笛风假期](http://dfyoo.com)
+* [Dibs Technology Inc](https://www.ondibs.com/)
 * [DICOM Standard Browser](https://dicom.innolitics.com)
 * [Digikala](http://digikala.com/) - Digikala is the biggest ecommerce startup in Iran
 * [Directly](http://directly.com/)
