@@ -479,6 +479,7 @@ shboard and chat
 * [Phoenix Robotix](http://www.phoenixrobotix.com/) - Internal Apps
 * [Pingtiger](https://pingtiger.com/)
 * [Pinjam.co.id](https://pinjam.co.id/) - first online pawnshop in indonesia
+* [Pinpo](https://pinpo.fr/)
 * [Pinterest](http://www.pinterest.com/)
 * [PivotalTracker](https://www.pivotaltracker.com/)
 * [Pixate](https://app.pixate.com/)
