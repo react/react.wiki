@@ -602,6 +602,7 @@ shboard and chat
 * [Storenvy](https://www.storenvy.com/)
 * [Storylog](https://www.storylog.co/) - Social writing platform
 * [Strikingly](https://www.strikingly.com/)
+* [Strut](https://strutbranding.com/)
 * [Studentpark](https://studentpark.pk/) - A platform that connects tutors with students in their vicinity
 * [Studio71](https://studio71.com/us) - A digital media network.
 * [Stylisted](https://stylisted.com/)
