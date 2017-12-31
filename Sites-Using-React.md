@@ -715,6 +715,7 @@ shboard and chat
 * [Viva Vlaanderen](https://vivavlaanderen.radio2.be) - Almost 100% isomorphic with Fluxible, launched early 2015
 * [Vevo](https://www.vevo.com/)
 * [VuHaus](http://www.vuhaus.com/)
+* [Wander](https://www.wanderapp.me/)
 * [Wagon](http://www.wagonhq.com/)
 * [Walmart](http://www.walmart.com/)
 * [Wayfair](https://www.wayfair.com/) - The largest online retailer of home goods, furniture, and décor
