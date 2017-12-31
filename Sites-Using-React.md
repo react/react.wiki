@@ -258,7 +258,7 @@ shboard and chat
 * [Glassbreakers](https://www.glassbreakers.co)
 * [Glip Mobile](https://glip.com/)
 * [GLSL.io](https://glsl.io/)
-* [GoGuardian] (admin.goguardian.com)
+* [GoGuardian](admin.goguardian.com)
 * [Grammarly](https://www.grammarly.com/)
 * [GreenMile](http://greenmile.com/en/home-en/)
 * [Grommet](https://www.grommet.io/) - UX Framework for Enterprise Apps
