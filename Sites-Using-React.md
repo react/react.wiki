@@ -18,7 +18,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Afterclasse](http://www.afterclasse.fr/) - Educational website for french students
 * [Agence Belle Epoque](https://agence-belle-epoque.fr/)
 * [AgileMD](https://www.agilemd.com)
-* [Aha!](http://www.aha.io/)
+* [Aha!](http://www.aha.io/) - understand solution where you should go.
 * [Air New Zealand](https://www.airnewzealand.co.nz/)
 * [Airbnb](https://www.airbnb.com/)
 * [AirCTO](https://www.aircto.com/)
