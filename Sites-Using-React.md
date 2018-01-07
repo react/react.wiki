@@ -519,7 +519,7 @@ shboard and chat
 * [Quizlet](http://quizlet.com/)
 * [Quizowl](http://quizowl.com/) - 100% react. Quiz builder site.
 * [QuizUp](https://quizup.com/en)
-* [Quran.com][https://quran.com] - [Source](https://github.com/quran/quran.com-frontend)
+* [Quran.com](https://quran.com) - [Source](https://github.com/quran/quran.com-frontend)
 * [Rackspace Cloud Control Panel](https://mycloud.rackspace.com/)
 * [Radio 1 (Belgium)](https://www.radio1.be) - 100% React, mostly server-rendered, some parts fully isomorphic
 * [Radio-Canada](http://ici.radio-canada.ca)
