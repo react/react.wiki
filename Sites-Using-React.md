@@ -28,6 +28,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Amaze UI](http://amazeui.org/react/) (in Chinese)
 * [Amazon Video](https://www.amazon.com/Star-Wars-Hope-Mark-Hamill/dp/B00VN0DLRA/) (<~~~ e.g. Star Wars)
 * [AMC Theatres](https://www.amctheatres.com/)
+* [Ameba Mobile](https://ameblo.jp/ca-seo) - Also available in desktop(PC) site soon.
 * [American Express](https://www.americanexpress.com/platinum)
 * [Americanas](https://www.americanas.com.br/)
 * [Amplitude](https://amplitude.com)
