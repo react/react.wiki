@@ -92,6 +92,7 @@ If you use React, don't be shy – [edit this page!](https://github.com/facebook
 * [Boundless](http://boundless.js.org/) - accessible, battle-tested, infinitely composable react components
 * [Box](http://www.box.com/)
 * [Brainfock](https://github.com/Brainfock/Brainfock)
+* [Brainhub](https://brainhub.eu/) - Landing page for a remote React development team
 * [Branch Metrics](https://www.branch.io) Using React + [Sprint](https://github.com/BranchMetrics/sprint)
 * [Brand.ai](https://brand.ai)
 * [Brigade](https://www.brigade.com/)
