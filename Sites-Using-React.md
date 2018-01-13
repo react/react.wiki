@@ -501,6 +501,7 @@ shboard and chat
 * [Platzi](https://platzi.com/)
 * [Pleio](https://www.pleio.nl/) - community software for governments
 * [Podio](https://podio.com/)
+* [Pododesk](https://pododesk.net/)
 * [Polymi](https://www.polymi.com) - Create banners for [Facebook Mobile App Installs](https://www.polymi.com/#!/projects/558235fada90df12005870c0/creative-templates), [Twitter Mobile App Installs](https://www.polymi.com/#!/projects/558235f8da90df12005870bf/creative-templates) and more
 * [PONDUS](http://pondus.de/en/homepage/)
 * [Posiq](http://www.posiq.net/)
