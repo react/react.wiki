@@ -245,6 +245,7 @@ shboard and chat
 * [FlightYogurt](http://flightyogurt.haohcraft.com)
 * [Flipboard](https://flipboard.com)
 * [Flipkart](https://www.flipkart.com/)
+* [Flirtbox Dating App](https://www.flirtbox.co.uk/) - test suite for JSON backend
 * [fly365.com](https://fly365.com)
 * [Fontenelle Forest](http://www.fontenelleforest.org/)
 * [Fortnox](https://www.fortnox.se/)
