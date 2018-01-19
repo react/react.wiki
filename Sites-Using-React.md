@@ -153,6 +153,7 @@ shboard and chat
 * [ConciergeAuctions - Luxury Realestate](https://www.conciergeauctions.com/)
 * [Conversocial](http://www.conversocial.com/)
 * [Collaborizm](http://collaborizm.com/)
+* [Comparamejor](https://comparamejor.com/)
 * [Cotap](https://www.cotap.com/)
 * [Coupang Travel](http://travel.coupang.com/) - Overseas hotel real-time booking service
 * [Courser](https://michielvaneerd.github.io/courser/index.html) - Learn languages by creating courses
