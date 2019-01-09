@@ -909,6 +909,7 @@ Building scalable global apps using React including using it ourselves for our o
 * [superhuit](http://superhuit.ch/#!blog) - Passionate Digital Branding Agency who loves working with React & ES6 in Lausanne, Switzerland.
 * [Synapse Studios](https://www.synapsestudios.com/) - Custom web applications designed, developed and tested in Phoenix, Arizona.
 * [Talio](https://www.talio.io) - Custom tailored, on-site engineering bootcamps with an emphasis on React and React Native
+* [Taskade](http://taskade.com/) - Real-time collaborative task manager
 * [TCIT](https://www.tcit.cl) - Software development
 * [The Beaverhead](http://www.thebeaverhead.com/) - Web SPA and Hybrid Mobile Apps software house, London.
 * [The Spoon](https://thespoon.co/) - Code artists from Eastern Europe delivering custom web applications for startups and tech companies.
