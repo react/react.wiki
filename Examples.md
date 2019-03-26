@@ -1,1 +1,0 @@
-This content has been moved to the ReactJS.org website: https://reactjs.org/community/examples.html
